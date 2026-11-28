@@ -1,0 +1,134 @@
+# Kaya
+
+<img src="../../assets/pcs/Avatar.Kaya.webp" alt="Kaya portréja" width="300" align="right">
+
+*Battle Master harcos, tiefling, Guard háttérrel.*
+
+| | |
+| --- | --- |
+| **Kaszt** | [Fighter](https://5e.tools/classes.html#fighter_xphb) 8 ([Battle Master](https://5e.tools/classes.html#fighter_xphb,state:sub_battle%20master_xphb=b1)) |
+| **Faj** | [Tiefling](https://5e.tools/races.html#tiefling_xphb) (Abyssal legacy) |
+| **Háttér** | [Guard](https://5e.tools/backgrounds.html#guard_xphb) |
+| **Alignment** | Lawful Neutral |
+| **Hit** | – |
+| **Alkat** | Medium |
+| **Külső** | – |
+| **XP** | 40,000 |
+
+
+**Előtörténet:** [Kaya előtörténete](kaya-elotortenet.md)
+
+<br clear="right">
+
+---
+
+## Harci adatok
+
+| | |
+| --- | --- |
+| **AC** | 21 |
+| **Initiative** | +4 |
+| **HP** | 68 (Hit Dice: 8d10) |
+| **Speed** | 30 ft. |
+| **Proficiency Bonus** | +3 |
+| **Senses** | Darkvision 60 ft.; Passive Perception 13 |
+| **Passive Insight / Investigation** | 13 / 19 |
+| **Védelmek** | Resistance: Poison |
+
+| | Score | Mod | Save |
+| --- | --- | --- | --- |
+| STR | 18 | +4 | +7 ● |
+| DEX | 12 | +1 | +1 |
+| CON | 14 | +2 | +5 ● |
+| INT | 16 | +3 | +3 |
+| WIS | 10 | +0 | +0 |
+| CHA | 10 | +0 | +0 |
+
+● = jártas (proficient), ●● = expertise, ½ = Jack of All Trades
+
+**Skills**
+
+| Skill | | Bónusz | Skill | | Bónusz |
+| --- | --- | --- | --- | --- | --- |
+| Acrobatics (DEX) |  | +1 | Medicine (WIS) |  | +0 |
+| Animal Handling (WIS) |  | +0 | Nature (INT) |  | +3 |
+| Arcana (INT) |  | +3 | **Perception** (WIS) | ● | +3 |
+| **Athletics** (STR) | ● | +7 | Performance (CHA) |  | +0 |
+| Deception (CHA) |  | +0 | Persuasion (CHA) |  | +0 |
+| History (INT) |  | +3 | Religion (INT) |  | +3 |
+| **Insight** (WIS) | ● | +3 | Sleight of Hand (DEX) |  | +1 |
+| Intimidation (CHA) |  | +0 | Stealth (DEX) |  | +1 |
+| **Investigation** (INT) | ●● | +9 | **Survival** (WIS) | ● | +3 |
+
+**Jártasságok**
+
+- **Armor:** Heavy Armor, Light Armor, Medium Armor, Shields
+- **Weapons:** Martial Weapons, Simple Weapons
+- **Tools:** Dice Set, Leatherworker's Tools
+- **Languages:** Common, Dwarvish, Elvish
+
+**Támadások**
+
+| Név | Találat | Sebzés | Megjegyzés |
+| --- | --- | --- | --- |
+| [Morningstar of Warning](https://5e.tools/items.html#morningstar%20of%20warning_xdmg) | +7 | 1d8+4 Piercing | Martial, Sap |
+| [Poison Spray](https://5e.tools/spells.html#poison%20spray_xphb) | +6 | 2d12 Poison | V, S |
+| Unarmed Strike | +7 | 5 Bludgeoning |  |
+
+---
+
+## Képességek
+
+### [Fighter](https://5e.tools/classes.html#fighter_xphb)
+
+- **Fighting Style: [Interception](https://5e.tools/feats.html#interception_xphb).** *(Reaction)* Egy 5 ft-en belüli társat ért találat sebzését 1d10+3-mal csökkenti (pajzs vagy fegyver kell).
+- **Second Wind.** *(3 / Long Rest (Short Resten +1) · Bonus Action)* 1d10+8 HP.
+- **Tactical Mind.** Elrontott ability checknél Second Wind helyett +1d10 a checkre.
+- **Tactical Shift.** Second Wind után 15 ft. mozgás Opportunity Attack nélkül.
+- **Action Surge.** *(1 / Short Rest)* Egy extra action (nem Magic).
+- **Weapon Mastery.** [Club](https://5e.tools/items.html#club_xphb) (Slow), [Morningstar](https://5e.tools/items.html#morningstar_xphb) (Sap), [Scimitar](https://5e.tools/items.html#scimitar_xphb) (Nick), [Battleaxe](https://5e.tools/items.html#battleaxe_xphb) (Topple).
+- **Extra Attack.** Két támadás az Attack actionnel.
+
+### [Battle Master](https://5e.tools/classes.html#fighter_xphb,state:sub_battle%20master_xphb=b1)
+
+- **Combat Superiority.** *(5d8 Superiority Dice / Short Rest)* Manőverek mentő DC-je 15 (8 + STR + PB).
+- **Maneuvers.** [Bait and Switch](https://5e.tools/optionalfeatures.html#bait%20and%20switch_xphb), [Disarming Attack](https://5e.tools/optionalfeatures.html#disarming%20attack_xphb), [Maneuvering Attack](https://5e.tools/optionalfeatures.html#maneuvering%20attack_xphb), [Tactical Assessment](https://5e.tools/optionalfeatures.html#tactical%20assessment_xphb), [Trip Attack](https://5e.tools/optionalfeatures.html#trip%20attack_xphb).
+- **Student of War.** [Leatherworker's Tools](https://5e.tools/items.html#leatherworker%27s%20tools_xphb) és egy fighter skill.
+- **Know Your Enemy.** *(1 / Long Rest (vagy 1 Superiority Die) · Bonus Action)* Egy 30 ft-en belüli lény immunitásai, resistance-ei és vulnerability-jei.
+
+### Species: [Tiefling](https://5e.tools/races.html#tiefling_xphb) (Abyssal)
+
+- **Darkvision.** 60 ft.
+- **Fiendish Legacy: Abyssal.** Resistance: Poison; [Poison Spray](https://5e.tools/spells.html#poison%20spray_xphb) cantrip, [Ray of Sickness](https://5e.tools/spells.html#ray%20of%20sickness_xphb) és [Hold Person](https://5e.tools/spells.html#hold%20person_xphb) 1/LR (INT).
+- **Otherworldly Presence.** [Thaumaturgy](https://5e.tools/spells.html#thaumaturgy_xphb) cantrip (INT).
+
+### Feats
+
+- **[Alert](https://5e.tools/feats.html#alert_xphb).** +3 kezdeményezés (PB), kezdeményezés-csere egy társsal.
+- **[Sentinel](https://5e.tools/feats.html#sentinel_xphb).** *(Reaction)* Opportunity Attack a Disengage-elő vagy társat támadó szomszédra; találatnál a speedje 0.
+- **[Observant](https://5e.tools/feats.html#observant_xphb).** Expertise: Investigation; Search Bonus Actionnel (Quick Search).
+- **[Ability Score Improvement](https://5e.tools/feats.html#ability%20score%20improvement_xphb).** (Guard háttér: +2/+1)
+
+---
+
+## Varázslatok
+
+★ = mindig prepared · *dőlt* = nem a kaszt adja (a forrás zárójelben)
+
+- **Cantrips:** *[Poison Spray](https://5e.tools/spells.html#poison%20spray_xphb)* (Fiendish Legacy Spells), *[Thaumaturgy](https://5e.tools/spells.html#thaumaturgy_xphb)* (Otherworldly Presence)
+- **1st level:** *[Ray of Sickness](https://5e.tools/spells.html#ray%20of%20sickness_xphb)* (Fiendish Legacy Spells, 1/LR)
+- **2nd level:** *[Hold Person](https://5e.tools/spells.html#hold%20person_xphb)* (Fiendish Legacy Spells, 1/LR)
+
+---
+
+## Felszerelés
+
+**Mágikus tárgyak:** [Plate, +1](https://5e.tools/items.html#%2B1%20plate%20armor_xdmg) · [Scimitar, +1](https://5e.tools/items.html#%2B1%20scimitar_xdmg) · [Morningstar of Warning](https://5e.tools/items.html#morningstar%20of%20warning_xdmg) *(attuned)*
+
+**Bájitalok és fogyóeszközök:** [Potion of Healing (Greater)](https://5e.tools/items.html#potion%20of%20greater%20healing_xdmg) ×4 · [Potion of Healing](https://5e.tools/items.html#potion%20of%20healing_xdmg) ×4
+
+**Egyéb felszerelés:** [Silvered Club](https://5e.tools/items.html#silvered%20club_xdmg) · [Shield](https://5e.tools/items.html#shield_xphb) · [Crossbow, Light](https://5e.tools/items.html#light%20crossbow_xphb) · [Backpack](https://5e.tools/items.html#backpack_xphb) · [Quiver](https://5e.tools/items.html#quiver_xphb) · [Dice](https://5e.tools/items.html#dice%20set_xphb) · [Manacles](https://5e.tools/items.html#manacles_xphb) · [Hooded Lantern](https://5e.tools/items.html#hooded%20lantern_xphb) · [Bolts](https://5e.tools/items.html#bolts%20%2820%29_xphb) ×20 · [Traveler's Clothes](https://5e.tools/items.html#traveler%27s%20clothes_xphb) · [Oil](https://5e.tools/items.html#oil_xphb) ×2 · [Rations](https://5e.tools/items.html#rations_xphb) ×10 · [Rope](https://5e.tools/items.html#rope_xphb) · [Tinderbox](https://5e.tools/items.html#tinderbox_xphb) · [Torch](https://5e.tools/items.html#torch_xphb) ×10 · [Waterskin](https://5e.tools/items.html#waterskin_xphb) · [Caltrops](https://5e.tools/items.html#caltrops_xphb) ×20 · [Crowbar](https://5e.tools/items.html#crowbar_xphb)
+
+**Pénz:** 16 gp
+
+---

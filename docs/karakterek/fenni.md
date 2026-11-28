@@ -1,0 +1,146 @@
+# Fenni
+
+<img src="../../assets/pcs/Avatar.Fenni.webp" alt="Fenni portréja" width="300" align="right">
+
+*Beast Master ranger halfling; nála van a Mirttel összekötő sending stone.*
+
+| | |
+| --- | --- |
+| **Teljes név** | Fenni Hillbrook (az előtörténet szerint) |
+| **Kaszt** | [Ranger](https://5e.tools/classes.html#ranger_xphb) 8 ([Beast Master](https://5e.tools/classes.html#ranger_xphb,state:sub_beast%20master_xphb=b1)) |
+| **Faj** | [Halfling](https://5e.tools/races.html#halfling_xphb) |
+| **Háttér** | [Merchant](https://5e.tools/backgrounds.html#merchant_xphb) |
+| **Alignment** | Chaotic Good |
+| **Hit** | Nature |
+| **Alkat** | Nő, 30 éves, Small, 81 cm, 35 lb |
+| **Külső** | Bőr: fair · Szem: brown · Haj: brown, rövid |
+| **XP** | 40,000 |
+
+
+**Előtörténet:** [Fenni előtörténete](fenni-elotortenet.md)
+
+<br clear="right">
+
+---
+
+## Harci adatok
+
+| | |
+| --- | --- |
+| **AC** | 19 (a [Sentinel Shield](https://5e.tools/items.html#sentinel%20shield_xdmg) a kézben) |
+| **Initiative** | +2 |
+| **HP** | 76 (Hit Dice: 8d10) |
+| **Speed** | 40 ft., 40 ft. Climb, 40 ft. Swim |
+| **Proficiency Bonus** | +3 |
+| **Spellcasting** | WIS, spell save DC 15 |
+| **Senses** | Darkvision 60 ft.; Passive Perception 22 (Sentinel Shielddel: Advantage a Perceptionre, ezért 10 + 7 + 5) |
+| **Passive Insight / Investigation** | 14 / 10 |
+| **Védelmek** | +1 minden mentőre; Advantage: Frightened elleni mentők |
+
+| | Score | Mod | Save |
+| --- | --- | --- | --- |
+| STR | 9 | -1 | +3 ● |
+| DEX | 14 | +2 | +6 ● |
+| CON | 16 | +3 | +4 |
+| INT | 10 | +0 | +1 |
+| WIS | 18 | +4 | +5 |
+| CHA | 10 | +0 | +1 |
+
+● = jártas (proficient), ●● = expertise, ½ = Jack of All Trades
+
+**Skills**
+
+| Skill | | Bónusz | Skill | | Bónusz |
+| --- | --- | --- | --- | --- | --- |
+| Acrobatics (DEX) |  | +2 | Medicine (WIS) |  | +4 |
+| **Animal Handling** (WIS) | ●● | +10 | Nature (INT) |  | +0 |
+| Arcana (INT) |  | +0 | **Perception** (WIS) | ● | +7 |
+| Athletics (STR) |  | -1 | Performance (CHA) |  | +0 |
+| Deception (CHA) |  | +0 | **Persuasion** (CHA) | ● | +3 |
+| History (INT) |  | +0 | Religion (INT) |  | +0 |
+| Insight (WIS) |  | +4 | Sleight of Hand (DEX) |  | +2 |
+| Intimidation (CHA) |  | +0 | **Stealth** (DEX) | ● | +5 |
+| Investigation (INT) |  | +0 | **Survival** (WIS) | ● | +7 |
+
+**Jártasságok**
+
+- **Armor:** Light Armor, Medium Armor, Shields
+- **Weapons:** Martial Weapons, Simple Weapons
+- **Tools:** Navigator's Tools
+- **Languages:** Common, Druidic, Dwarvish, Goblin, Orc
+
+**Támadások**
+
+| Név | Találat | Sebzés | Megjegyzés |
+| --- | --- | --- | --- |
+| [Club, +1](https://5e.tools/items.html#%2B1%20club_xdmg) | +3 | 1d4 Bludgeoning | Simple, Light, Slow |
+| [Shillelagh](https://5e.tools/spells.html#shillelagh_xphb) | +7 | 1d10+4 Bludgeoning | V, S, M, 1 perc |
+| [Starry Wisp](https://5e.tools/spells.html#starry%20wisp_xphb) | +7 | 2d8 Radiant | V, S |
+| Unarmed Strike | +2 | 0 Bludgeoning |  |
+
+---
+
+## Képességek
+
+### [Ranger](https://5e.tools/classes.html#ranger_xphb)
+
+- **Spellcasting.** *(WIS · DC 15 · +7)*
+- **Favored Enemy.** *(3 / Long Rest)* [Hunter's Mark](https://5e.tools/spells.html#hunter%27s%20mark_xphb) mindig prepared, slot nélkül is varázsolható.
+- **Deft Explorer.** Expertise: Animal Handling; két extra nyelv.
+- **Fighting Style: [Druidic Warrior](https://5e.tools/feats.html#druidic%20warrior_xphb).** Két druid cantrip WIS-szel: [Shillelagh](https://5e.tools/spells.html#shillelagh_xphb), [Starry Wisp](https://5e.tools/spells.html#starry%20wisp_xphb).
+- **Weapon Mastery.** [Longbow](https://5e.tools/items.html#longbow_xphb) (Slow), [Quarterstaff](https://5e.tools/items.html#quarterstaff_xphb) (Topple).
+- **Extra Attack.** Két támadás az Attack actionnel.
+- **Roving.** +10 ft speed (nehéz páncél nélkül), Climb és Swim speed a speedjével egyenlő.
+
+### [Beast Master](https://5e.tools/classes.html#ranger_xphb,state:sub_beast%20master_xphb=b1)
+
+- **Primal Companion: Beast of the Land.** *(Long Rest után új)* AC 17, HP 45, Speed 40 ft. + Climb 40 ft.; Beast's Strike +7, 1d8+6 (rohamnál +1d6 és Prone). Fenni körében cselekszik; Bonus Actionnel vagy egy támadása feláldozásával parancsol neki.
+- **Exceptional Training.** Parancsnál a társ Bonus Actionnel Dash/Disengage/Dodge/Help-et is tehet; a találatai Force sebzést is okozhatnak.
+
+### Species: [Halfling](https://5e.tools/races.html#halfling_xphb)
+
+- **Brave.** Advantage a Frightened elleni mentőkre.
+- **Halfling Nimbleness.** Átmehet a nála nagyobb lények terén.
+- **Luck.** D20 Testen dobott 1-est újradobhat.
+- **Naturally Stealthy.** Elbújhat egy nála nagyobb lény takarásában is.
+
+### Feats
+
+- **[Lucky](https://5e.tools/feats.html#lucky_xphb).** *(3 Luck Point / Long Rest)* Advantage a saját D20 Testre, vagy Disadvantage egy ellene irányuló támadásra.
+- **[Mounted Combatant](https://5e.tools/feats.html#mounted%20combatant_xphb).** Lóháton (vagy a társán) Advantage a kisebb, gyalogos célpontokra; védi a hátasát.
+- **[Ability Score Improvement](https://5e.tools/feats.html#ability%20score%20improvement_xphb).** (Merchant háttér: +2/+1)
+
+---
+
+## Varázslatok
+
+★ = mindig prepared · *dőlt* = nem a kaszt adja (a forrás zárójelben)
+
+- **Cantrips:** *[Shillelagh](https://5e.tools/spells.html#shillelagh_xphb)* (Fighting Style), *[Starry Wisp](https://5e.tools/spells.html#starry%20wisp_xphb)* (Fighting Style)
+- **1st level:** [Animal Friendship](https://5e.tools/spells.html#animal%20friendship_xphb), ★ *[Hunter's Mark](https://5e.tools/spells.html#hunter%27s%20mark_xphb)* (Favored Enemy)
+- **2nd level:** [Locate Animals or Plants](https://5e.tools/spells.html#locate%20animals%20or%20plants_xphb) (ritual), [Pass without Trace](https://5e.tools/spells.html#pass%20without%20trace_xphb), [Beast Sense](https://5e.tools/spells.html#beast%20sense_xphb) (ritual), [Locate Object](https://5e.tools/spells.html#locate%20object_xphb), [Aid](https://5e.tools/spells.html#aid_xphb), [Spike Growth](https://5e.tools/spells.html#spike%20growth_xphb)
+
+**Spell slotok:** 1. szint: 4, 2. szint: 3
+
+---
+
+## Felszerelés
+
+**Mágikus tárgyak:** [Goggles of Night](https://5e.tools/items.html#goggles%20of%20night_xdmg) · [Ring of Protection](https://5e.tools/items.html#ring%20of%20protection_xdmg) *(attuned)* · [Club, +1](https://5e.tools/items.html#%2B1%20club_xdmg) · [Sentinel Shield](https://5e.tools/items.html#sentinel%20shield_xdmg) · [Bag of Holding](https://5e.tools/items.html#bag%20of%20holding_xdmg) · [Cloak of Elvenkind](https://5e.tools/items.html#cloak%20of%20elvenkind_xdmg) *(attuned)* · [Mariner's Breastplate](https://5e.tools/items.html#mariner%27s%20breastplate_xdmg) · [Rope of Mending](https://5e.tools/items.html#rope%20of%20mending_xdmg)
+
+**Bájitalok és fogyóeszközök:** [Potion of Healing](https://5e.tools/items.html#potion%20of%20healing_xdmg) ×2 · [Potion of Climbing](https://5e.tools/items.html#potion%20of%20climbing_xdmg) · [Potion of Fire Resistance](https://5e.tools/items.html#potion%20of%20fire%20resistance_xdmg) · [Potion of Cold Resistance](https://5e.tools/items.html#potion%20of%20cold%20resistance_xdmg) · [Potion of Growth](https://5e.tools/items.html#potion%20of%20growth_xdmg)
+
+**Egyéb felszerelés:** [Backpack](https://5e.tools/items.html#backpack_xphb) · [Pouch](https://5e.tools/items.html#pouch_xphb) ×2 · [Quiver](https://5e.tools/items.html#quiver_xphb) · [Sprig of Mistletoe](https://5e.tools/items.html#sprig%20of%20mistletoe_xphb) · [Traveler's Clothes](https://5e.tools/items.html#traveler%27s%20clothes_xphb) · [Quarterstaff](https://5e.tools/items.html#quarterstaff_xphb) · [Longbow](https://5e.tools/items.html#longbow_xphb) · [Oil](https://5e.tools/items.html#oil_xphb) ×2 · [Rations](https://5e.tools/items.html#rations_xphb) ×10 · [Cartographer's Tools](https://5e.tools/items.html#cartographer%27s%20tools_xphb) · [Rope](https://5e.tools/items.html#rope_xphb) · [Bedroll](https://5e.tools/items.html#bedroll_xphb) · [Tinderbox](https://5e.tools/items.html#tinderbox_xphb) · [Torch](https://5e.tools/items.html#torch_xphb) ×10 · [Book](https://5e.tools/items.html#book_xphb) · [Waterskin](https://5e.tools/items.html#waterskin_xphb) · [Navigator's Tools](https://5e.tools/items.html#navigator%27s%20tools_xphb) · [Arrows](https://5e.tools/items.html#arrows%20%2820%29_xphb) ×20
+
+**Pénz:** 201 gp
+
+---
+
+## Személyiség
+
+- **Personality traits:** I feel far more comfortable around animals than people.
+- **Ideals:** Freedom. Everyone should be free to pursue his or her livelihood.
+- **Bonds:** Bundás
+- **Flaws:** I like keeping secrets and won't share them with anyone.
+
+---

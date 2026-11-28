@@ -1,0 +1,136 @@
+# Nero
+
+<img src="../../assets/pcs/Avatar.Nero.webp" alt="Nero portréja" width="300" align="right">
+
+*Shadow sorcerer, egykori Bhaal-kultista; a mágiája a Shadow Weave-ből merít (lásd a vázlatot).*
+
+| | |
+| --- | --- |
+| **Kaszt** | [Sorcerer](https://5e.tools/classes.html#sorcerer_xphb) 8 ([Shadow Sorcery](https://5e.tools/classes.html#sorcerer_xphb,state:sub_shadow_rhw=b1)) |
+| **Faj** | [Human](https://5e.tools/races.html#human_xphb) |
+| **Háttér** | [Acolyte](https://5e.tools/backgrounds.html#acolyte_xphb) |
+| **Alignment** | Chaotic Good |
+| **Hit** | Ex Baal cultist |
+| **Alkat** | Férfi, 34 éves, Medium, 6', 150 lb |
+| **Külső** | Bőr: természetellenesen sápadt fehér · Szem: zöld · Haj: hosszú, fekete |
+| **XP** | 40,000 |
+
+
+**Előtörténet:** [Nero előtörténete](nero-elotortenet.md)
+
+<br clear="right">
+
+---
+
+## Harci adatok
+
+| | |
+| --- | --- |
+| **AC** | 10 |
+| **Initiative** | +0 |
+| **HP** | 82 (Hit Dice: 8d6) |
+| **Speed** | 30 ft. |
+| **Proficiency Bonus** | +3 |
+| **Spellcasting** | CHA, spell save DC 15 |
+| **Senses** | Blindsight 10 ft., Darkvision 120 ft.; Passive Perception 10 |
+| **Passive Insight / Investigation** | 13 / 15 |
+
+| | Score | Mod | Save |
+| --- | --- | --- | --- |
+| STR | 8 | -1 | -1 |
+| DEX | 10 | +0 | +0 |
+| CON | 18 | +4 | +7 ● |
+| INT | 14 | +2 | +2 |
+| WIS | 10 | +0 | +0 |
+| CHA | 18 | +4 | +7 ● |
+
+● = jártas (proficient), ●● = expertise, ½ = Jack of All Trades
+
+**Skills**
+
+| Skill | | Bónusz | Skill | | Bónusz |
+| --- | --- | --- | --- | --- | --- |
+| Acrobatics (DEX) |  | +0 | Medicine (WIS) |  | +0 |
+| Animal Handling (WIS) |  | +0 | Nature (INT) |  | +2 |
+| **Arcana** (INT) | ● | +5 | Perception (WIS) |  | +0 |
+| Athletics (STR) |  | -1 | Performance (CHA) |  | +4 |
+| Deception (CHA) |  | +4 | Persuasion (CHA) |  | +4 |
+| History (INT) |  | +2 | **Religion** (INT) | ● | +5 |
+| **Insight** (WIS) | ● | +3 | Sleight of Hand (DEX) |  | +0 |
+| **Intimidation** (CHA) | ● | +7 | Stealth (DEX) |  | +0 |
+| **Investigation** (INT) | ● | +5 | Survival (WIS) |  | +0 |
+
+**Jártasságok**
+
+- **Armor:** nincs
+- **Weapons:** Simple Weapons
+- **Tools:** Calligrapher's Supplies
+- **Languages:** Common, Draconic, Goblin
+
+**Támadások**
+
+| Név | Találat | Sebzés | Megjegyzés |
+| --- | --- | --- | --- |
+| [Sorcerous Burst](https://5e.tools/spells.html#sorcerous%20burst_xphb) | +7 | 2d8 Acid | V, S |
+| Unarmed Strike | +2 | 0 Bludgeoning |  |
+
+---
+
+## Képességek
+
+### [Sorcerer](https://5e.tools/classes.html#sorcerer_xphb)
+
+- **Spellcasting.** *(CHA · DC 15 · +7)* (a [Wand of the War Mage, +1](https://5e.tools/items.html#%2B1%20wand%20of%20the%20war%20mage_xdmg) a spell attackhez még hozzáadódik)
+- **Innate Sorcery.** *(2 / Long Rest · Bonus Action)* 1 percig +1 spell save DC és Advantage a sorcerer spell attackekre.
+- **Font of Magic.** *(8 Sorcery Points / Long Rest)* Slot ↔ Sorcery Point átváltás; slot készítése Bonus Actionnel (L1: 2, L2: 3, L3: 5, L4: 6 SP).
+- **Metamagic.** [Extended Spell](https://5e.tools/optionalfeatures.html#extended%20spell_xphb), [Subtle Spell](https://5e.tools/optionalfeatures.html#subtle%20spell_xphb).
+- **Sorcerous Restoration.** *(1 / Long Rest)* Short Rest után legfeljebb 4 Sorcery Point vissza.
+- **Sorcery Incarnate.** Innate Sorcery 2 SP-ért is; aktív Innate Sorcery alatt két Metamagic egy spellre.
+
+### [Shadow Sorcery](https://5e.tools/classes.html#sorcerer_xphb,state:sub_shadow_rhw=b1)
+
+- **Shadow Spells.** Mindig prepared: [Bane](https://5e.tools/spells.html#bane_xphb), [Inflict Wounds](https://5e.tools/spells.html#inflict%20wounds_xphb), [Darkness](https://5e.tools/spells.html#darkness_xphb), [Pass without Trace](https://5e.tools/spells.html#pass%20without%20trace_xphb), [Hunger of Hadar](https://5e.tools/spells.html#hunger%20of%20hadar_xphb), [Nondetection](https://5e.tools/spells.html#nondetection_xphb), [Greater Invisibility](https://5e.tools/spells.html#greater%20invisibility_xphb), [Phantasmal Killer](https://5e.tools/spells.html#phantasmal%20killer_xphb).
+- **Power of Shadow.** Darkvision 120 ft., Blindsight 10 ft., a saját [Darkness](https://5e.tools/spells.html#darkness_xphb)-én átlát. Strength of the Grave: 0 HP helyett CHA mentő (DC 5 + sebzés), sikernél 12 HP-n marad (1/LR).
+- **Beasts of Ill Omen.** *(3 SP · Bonus Action)* A [Summon Beast](https://5e.tools/spells.html#summon%20beast_xphb) spellt idézi slot és Material nélkül, árnyékszörnyként; mellette az ellenfelek Disadvantage-dzsel mentenek Nero spelljei ellen; Concentration nélkül is kérhető (akkor 1 perc).
+
+### Species: [Human](https://5e.tools/races.html#human_xphb)
+
+- **Resourceful.** Minden Long Rest után Heroic Inspiration.
+- **Skillful.** Egy extra skill jártasság.
+- **Versatile.** Egy Origin feat ([Tough](https://5e.tools/feats.html#tough_xphb)).
+
+### Feats
+
+- **[Tough](https://5e.tools/feats.html#tough_xphb).** +2 HP szintenként (+16).
+- **[Magic Initiate](https://5e.tools/feats.html#magic%20initiate_xphb) (Cleric).** *(CHA)* [Thaumaturgy](https://5e.tools/spells.html#thaumaturgy_xphb), [Spare the Dying](https://5e.tools/spells.html#spare%20the%20dying_xphb), [Command](https://5e.tools/spells.html#command_xphb) (1/LR slot nélkül).
+- **[Ability Score Improvement](https://5e.tools/feats.html#ability%20score%20improvement_xphb) ×2.** (Acolyte háttér: +2/+1)
+
+---
+
+## Varázslatok
+
+★ = mindig prepared · *dőlt* = nem a kaszt adja (a forrás zárójelben)
+
+- **Cantrips:** [True Strike](https://5e.tools/spells.html#true%20strike_xphb), [Thunderclap](https://5e.tools/spells.html#thunderclap_xphb), [Sorcerous Burst](https://5e.tools/spells.html#sorcerous%20burst_xphb), [Friends](https://5e.tools/spells.html#friends_xphb), [Mage Hand](https://5e.tools/spells.html#mage%20hand_xphb), *[Thaumaturgy](https://5e.tools/spells.html#thaumaturgy_xphb)* (Magic Initiate (Cleric)), *[Spare the Dying](https://5e.tools/spells.html#spare%20the%20dying_xphb)* (Magic Initiate (Cleric))
+- **1st level:** [Thunderwave](https://5e.tools/spells.html#thunderwave_xphb), [Ray of Sickness](https://5e.tools/spells.html#ray%20of%20sickness_xphb), [Sleep](https://5e.tools/spells.html#sleep_xphb), [Color Spray](https://5e.tools/spells.html#color%20spray_xphb), [Feather Fall](https://5e.tools/spells.html#feather%20fall_xphb), *[Command](https://5e.tools/spells.html#command_xphb)* (Magic Initiate (Cleric), 1/LR), ★ *[Bane](https://5e.tools/spells.html#bane_xphb)* (Shadow Spells), ★ *[Inflict Wounds](https://5e.tools/spells.html#inflict%20wounds_xphb)* (Shadow Spells)
+- **2nd level:** [Misty Step](https://5e.tools/spells.html#misty%20step_xphb), [Shatter](https://5e.tools/spells.html#shatter_xphb), [Invisibility](https://5e.tools/spells.html#invisibility_xphb), [Levitate](https://5e.tools/spells.html#levitate_xphb), ★ *[Darkness](https://5e.tools/spells.html#darkness_xphb)* (Shadow Spells), ★ *[Pass without Trace](https://5e.tools/spells.html#pass%20without%20trace_xphb)* (Shadow Spells)
+- **3rd level:** [Vampiric Touch](https://5e.tools/spells.html#vampiric%20touch_xphb), [Fireball](https://5e.tools/spells.html#fireball_xphb), [Lightning Bolt](https://5e.tools/spells.html#lightning%20bolt_xphb), ★ *[Hunger of Hadar](https://5e.tools/spells.html#hunger%20of%20hadar_xphb)* (Shadow Spells), ★ *[Nondetection](https://5e.tools/spells.html#nondetection_xphb)* (Shadow Spells)
+- **4th level:** ★ *[Greater Invisibility](https://5e.tools/spells.html#greater%20invisibility_xphb)* (Shadow Spells), ★ *[Phantasmal Killer](https://5e.tools/spells.html#phantasmal%20killer_xphb)* (Shadow Spells)
+
+**Spell slotok:** 1. szint: 4, 2. szint: 3, 3. szint: 3, 4. szint: 2
+
+---
+
+## Felszerelés
+
+**Mágikus tárgyak:** [Wand of the War Mage, +1](https://5e.tools/items.html#%2B1%20wand%20of%20the%20war%20mage_xdmg) · [Club of Warning](https://5e.tools/items.html#club%20of%20warning_xdmg)
+
+**Bájitalok és fogyóeszközök:** [Potion of Comprehension](https://5e.tools/items.html#potion%20of%20comprehension_xdmg) ×2 · [Potion of Healing](https://5e.tools/items.html#potion%20of%20healing_xdmg) ×3
+
+**Egyéb felszerelés:** [Backpack](https://5e.tools/items.html#backpack_xphb) · [Robe](https://5e.tools/items.html#robe_xphb) · [Crystal](https://5e.tools/items.html#crystal_xphb) · [Dagger](https://5e.tools/items.html#dagger_xphb) · [Oil](https://5e.tools/items.html#oil_xphb) ×2 · [Parchment](https://5e.tools/items.html#parchment_xphb) ×10 · [Calligrapher's Supplies](https://5e.tools/items.html#calligrapher%27s%20supplies_xphb) · [Rations](https://5e.tools/items.html#rations_xphb) ×10 · [Rope](https://5e.tools/items.html#rope_xphb) · [Tinderbox](https://5e.tools/items.html#tinderbox_xphb) · [Torch](https://5e.tools/items.html#torch_xphb) ×10 · [Book](https://5e.tools/items.html#book_xphb) · [Waterskin](https://5e.tools/items.html#waterskin_xphb) · [Caltrops](https://5e.tools/items.html#caltrops_xphb) ×20 · Holy Symbol · [Crowbar](https://5e.tools/items.html#crowbar_xphb)
+
+A Spear és a második Dagger a közös felszerelésben van.
+
+**Pénz:** 58 gp
+
+---

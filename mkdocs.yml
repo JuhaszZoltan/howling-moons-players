@@ -56,12 +56,19 @@ extra_css:
 extra_javascript:
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.js
   - javascripts/map.js
+  - javascripts/nav-dropdown.js
 
 nav:
   - Kezdőlap: index.md
   - Napló:
       - Kampánynapló: naplo/kampanynaplo.md
       - Utazási térkép: naplo/terkep.md
+  - Karakterek:
+      - Eligor: karakterek/eligor.md
+      - Fenni: karakterek/fenni.md
+      - Kara: karakterek/kara.md
+      - Kaya: karakterek/kaya.md
+      - Nero: karakterek/nero.md
   - Kézikönyv:
       - Lore-szószedet: kezikonyv/lore-szoszedet.md
       - Spelljammer-szószedet: kezikonyv/spelljammer-szoszedet.md
