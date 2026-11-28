@@ -240,19 +240,14 @@
   min-height: 420px;
   border: 1px solid var(--hm-border);
   border-radius: 8px;
-  background:
-    linear-gradient(var(--hm-border) 1px, transparent 1px) 0 0 / 60px 60px,
-    linear-gradient(90deg, var(--hm-border) 1px, transparent 1px) 0 0 / 60px 60px,
-    var(--hm-surface);
-  background-blend-mode: normal;
 }
 .leaflet-container { font-family: inherit; }
-.hm-map.leaflet-container { background-color: var(--hm-surface); }
-.hm-marker { border-radius: 50%; border: 2px solid var(--hm-bg); box-shadow: 0 0 0 1px var(--hm-accent); }
-.hm-marker--done { background: var(--hm-text); }
+.hm-map.leaflet-container { background-color: #E9DFC6; }
+.hm-marker { border-radius: 50%; border: 2px solid #1A2238; box-shadow: 0 0 0 2px rgba(236, 232, 223, 0.8); }
+.hm-marker--done, .hm-marker--start { background: #ECE8DF; }
 .hm-marker--here { background: var(--hm-accent); box-shadow: 0 0 0 4px rgba(224, 180, 99, 0.35); }
-.hm-marker--next { background: transparent; border: 2px dashed var(--hm-primary); box-shadow: none; }
-.hm-marker--goal { background: var(--hm-magic); box-shadow: 0 0 0 1px var(--hm-magic); }
+.hm-marker--next { background: rgba(236, 232, 223, 0.6); border: 2px dashed #1A2238; }
+.hm-marker--goal { background: #B99EF0; }
 .hm-map-label {
   font-family: "Cinzel", serif;
   color: var(--hm-text-2);
