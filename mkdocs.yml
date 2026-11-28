@@ -1,0 +1,73 @@
+site_name: Howling Moons
+site_description: A hajó naplója – a Howling Moons kampány játékosoknak szóló kézikönyve
+site_url: https://juhaszzoltan.github.io/howling-moons-players/
+copyright: Howling Moons · 1501 DR
+docs_dir: docs
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: hu
+  icon:
+    logo: material/moon-waning-crescent
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Világos mód
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Sötét mód
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - toc.follow
+
+plugins:
+  - search:
+      lang: hu
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+
+extra_css:
+  - https://unpkg.com/leaflet@1.9.4/dist/leaflet.css
+  - stylesheets/extra.css
+
+extra_javascript:
+  - https://unpkg.com/leaflet@1.9.4/dist/leaflet.js
+  - javascripts/map.js
+
+nav:
+  - Kezdőlap: index.md
+  - Napló:
+      - Kampánynapló: naplo/kampanynaplo.md
+      - Utazási térkép: naplo/terkep.md
+  - Kézikönyv:
+      - Lore-szószedet: kezikonyv/lore-szoszedet.md
+      - Spelljammer-szószedet: kezikonyv/spelljammer-szoszedet.md
+  - Világ:
+      - Sewer Rats: vilag/sewer-rats.md
+  - Handoutok:
+      - Yger levele Hopannak: handoutok/yger-level.md
+  - A hajó: hajo.md
+  - Csillagtérkép: csillagterkep.md

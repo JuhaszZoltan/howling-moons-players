@@ -1,0 +1,269 @@
+/* Astral Almanac: sötét mód = éjszakai vadűr, világos mód = pergamen-hajónapló */
+
+[data-md-color-scheme="slate"] {
+  --hm-bg: #0B1020;
+  --hm-surface: #141B30;
+  --hm-elevated: #1C2642;
+  --hm-text: #ECE8DF;
+  --hm-text-2: #A9B4C9;
+  --hm-primary: #9BB8E8;
+  --hm-accent: #E0B463;
+  --hm-magic: #B99EF0;
+  --hm-danger: #F08C75;
+  --hm-border: #2C395E;
+  --hm-handout-bg: #1E1B16;
+  --hm-handout-text: #EDE4D3;
+  --hm-handout-border: #9E7B43;
+
+  --md-hue: 225;
+  --md-default-bg-color: var(--hm-bg);
+  --md-default-fg-color: var(--hm-text);
+  --md-default-fg-color--light: var(--hm-text-2);
+  --md-default-fg-color--lighter: #6F7B93;
+  --md-default-fg-color--lightest: var(--hm-border);
+  --md-primary-fg-color: var(--hm-bg);
+  --md-primary-bg-color: var(--hm-text);
+  --md-accent-fg-color: var(--hm-accent);
+  --md-typeset-color: var(--hm-text);
+  --md-typeset-a-color: var(--hm-primary);
+  --md-code-bg-color: var(--hm-surface);
+  --md-footer-bg-color: #080C18;
+  --md-footer-bg-color--dark: #060912;
+}
+
+[data-md-color-scheme="default"] {
+  --hm-bg: #F5F0E6;
+  --hm-surface: #FCF9F2;
+  --hm-elevated: #EAE2D2;
+  --hm-text: #1A2238;
+  --hm-text-2: #4B556B;
+  --hm-primary: #234782;
+  --hm-accent: #8F5E12;
+  --hm-magic: #5E3D99;
+  --hm-danger: #A82C22;
+  --hm-border: #CFC4AE;
+  --hm-handout-bg: #EDE3CE;
+  --hm-handout-text: #1A2238;
+  --hm-handout-border: #B8A482;
+
+  --md-default-bg-color: var(--hm-bg);
+  --md-default-fg-color: var(--hm-text);
+  --md-default-fg-color--light: var(--hm-text-2);
+  --md-default-fg-color--lightest: var(--hm-border);
+  --md-primary-fg-color: #1A2238;
+  --md-primary-bg-color: #F5F0E6;
+  --md-accent-fg-color: var(--hm-accent);
+  --md-typeset-color: var(--hm-text);
+  --md-typeset-a-color: var(--hm-primary);
+  --md-code-bg-color: var(--hm-elevated);
+}
+
+/* Fejléc: áttetsző, elmosott háttér, vékony csillagtérkép-szegély */
+.md-header {
+  background: color-mix(in srgb, var(--md-primary-fg-color) 85%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--hm-border);
+  box-shadow: none;
+}
+.md-tabs {
+  background: color-mix(in srgb, var(--md-primary-fg-color) 92%, transparent);
+  border-bottom: 1px solid var(--hm-border);
+}
+.md-header__topic:first-child, .md-header__title {
+  font-family: "Cinzel", serif;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+/* Címsorok */
+.md-typeset h1 {
+  font-family: "Cinzel", serif;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--hm-text);
+}
+.md-typeset h2, .md-typeset h3, .md-typeset h4 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 700;
+  color: var(--hm-text);
+}
+.md-typeset h2 { font-size: 1.75em; letter-spacing: 0.01em; }
+.md-typeset h3 { font-size: 1.35em; font-weight: 600; }
+.md-typeset { line-height: 1.65; }
+.md-content__inner { max-width: 68ch; }
+@media screen and (min-width: 76.25em) { .md-content__inner { max-width: none; } }
+
+/* Holdfázis-elválasztó a sima vonal helyett */
+.md-typeset hr {
+  border: 0;
+  text-align: center;
+  height: 1.5em;
+  overflow: visible;
+}
+.md-typeset hr::before {
+  content: "──── ☾ ✦ ☽ ────";
+  color: var(--hm-accent);
+  opacity: 0.7;
+  letter-spacing: 0.1em;
+}
+
+/* Táblázatok */
+.md-typeset table:not([class]) {
+  border: 1px solid var(--hm-border);
+  border-radius: 8px;
+  background: var(--hm-surface);
+}
+.md-typeset table:not([class]) th {
+  background: var(--hm-elevated);
+  text-transform: uppercase;
+  font-size: 0.75em;
+  letter-spacing: 0.04em;
+}
+
+/* Handout: idézetblokk pergamen-iratként (a handout oldalakon) */
+.md-typeset blockquote {
+  border-left: 4px solid var(--hm-accent);
+  color: var(--hm-text-2);
+}
+.hm-handout .md-typeset blockquote, .md-typeset .hm-handout {
+  font-family: "Spectral", serif;
+  font-size: 1.05em;
+  line-height: 1.7;
+  background: var(--hm-handout-bg);
+  color: var(--hm-handout-text);
+  border: 1px solid var(--hm-handout-border);
+  outline: 1px solid var(--hm-handout-border);
+  outline-offset: -6px;
+  border-radius: 4px;
+  padding: 1.6em 1.8em;
+}
+
+/* Kezdőlap: hero */
+.md-typeset .hm-hero {
+  margin: -1.2rem -1.2rem 2rem;
+  padding: 8rem 1rem 6rem;
+  text-align: center;
+  background:
+    linear-gradient(to bottom, rgba(11, 16, 32, 0.15) 0%, transparent 40%, var(--hm-bg) 100%),
+    url("../assets/hero.webp") center 35% / cover no-repeat,
+    #0B1020;
+  border-radius: 0 0 12px 12px;
+}
+.md-typeset .hm-hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  margin: 0;
+  color: #ECE8DF;
+  text-shadow: 0 2px 12px rgba(11, 16, 32, 0.8);
+}
+.md-typeset .hm-hero h1 .headerlink { display: none; }
+.md-typeset .hm-hero__sub {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.4rem;
+  color: #ECE8DF;
+  margin: 0.4rem 0 0.8rem;
+  text-shadow: 0 2px 8px rgba(11, 16, 32, 0.8);
+}
+.md-typeset .hm-hero__badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 0.2rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid #E0B463;
+  color: #ECE8DF;
+  background: rgba(11, 16, 32, 0.7);
+}
+
+/* Kezdőlap: gyorslink-csempék */
+.md-typeset .hm-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: 1rem;
+}
+.md-typeset .hm-tiles p { display: contents; }
+.md-typeset a.hm-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 1rem 1.2rem;
+  background: var(--hm-surface);
+  border: 1px solid var(--hm-border);
+  border-radius: 8px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  color: var(--hm-text);
+  transition: transform 0.15s, border-color 0.15s;
+}
+.md-typeset a.hm-tile:hover {
+  border-color: var(--hm-accent);
+  transform: translateY(-2px);
+  color: var(--hm-text);
+}
+.hm-tile__title {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 700;
+  font-size: 1.35rem;
+}
+.hm-tile__meta { font-size: 0.8rem; color: var(--hm-text-2); }
+
+@media screen and (max-width: 48em) {
+  .md-typeset .hm-hero { padding: 3.5rem 1rem 2.5rem; }
+  .md-typeset .hm-hero h1 { font-size: 2rem; }
+  .md-typeset .hm-tiles { grid-template-columns: 1fr 1fr; }
+}
+
+/* Még nem elérhető menüpontok (A hajó, Csillagtérkép): látszanak, de nem kattinthatók */
+.md-tabs__link[href$="hajo/"], .md-tabs__link[href$="csillagterkep/"],
+.md-nav__link[href$="hajo/"], .md-nav__link[href$="csillagterkep/"] {
+  pointer-events: none;
+  cursor: default;
+  opacity: 0.45;
+}
+.md-tabs__link[href$="hajo/"]::after, .md-tabs__link[href$="csillagterkep/"]::after,
+.md-nav__link[href$="hajo/"]::after, .md-nav__link[href$="csillagterkep/"]::after {
+  content: "hamarosan";
+  margin-left: 0.4em;
+  padding: 0 0.4em;
+  font-size: 0.6rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+}
+.md-typeset .hm-soon { color: var(--hm-text-2); font-style: italic; }
+
+/* Utazási térkép */
+.hm-map {
+  height: 70vh;
+  min-height: 420px;
+  border: 1px solid var(--hm-border);
+  border-radius: 8px;
+  background:
+    linear-gradient(var(--hm-border) 1px, transparent 1px) 0 0 / 60px 60px,
+    linear-gradient(90deg, var(--hm-border) 1px, transparent 1px) 0 0 / 60px 60px,
+    var(--hm-surface);
+  background-blend-mode: normal;
+}
+.leaflet-container { font-family: inherit; }
+.hm-map.leaflet-container { background-color: var(--hm-surface); }
+.hm-marker { border-radius: 50%; border: 2px solid var(--hm-bg); box-shadow: 0 0 0 1px var(--hm-accent); }
+.hm-marker--done { background: var(--hm-text); }
+.hm-marker--here { background: var(--hm-accent); box-shadow: 0 0 0 4px rgba(224, 180, 99, 0.35); }
+.hm-marker--next { background: transparent; border: 2px dashed var(--hm-primary); box-shadow: none; }
+.hm-marker--goal { background: var(--hm-magic); box-shadow: 0 0 0 1px var(--hm-magic); }
+.hm-map-label {
+  font-family: "Cinzel", serif;
+  color: var(--hm-text-2);
+  white-space: nowrap;
+  letter-spacing: 0.2em;
+  opacity: 0.7;
+}
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  background: var(--hm-elevated);
+  color: var(--hm-text);
+  border: 1px solid var(--hm-accent);
+}
+.leaflet-popup-content a { color: var(--hm-primary); }
+.hm-map-date { font-family: "JetBrains Mono", monospace; font-size: 0.75rem; color: var(--hm-text-2); }
