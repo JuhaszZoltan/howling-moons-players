@@ -145,7 +145,7 @@ Eligort elf származása megvédi a mágikus altatástól. Feltűnik neki, hogy 
 **Egyéb:**
 
 - [Larryt](../kanon/npc-jegyzet.md#larry) egész nap nem láttátok, de nem is hiányzott különösebben.
-- Nero és [Eligor](../karakterek/eligor.md) a lovaglógyíkjaik helyett zhent csatamént kap: **Sambuca** (kanca) Eligoré, **Ferris** (csődör) Neróé. A lovak továbbra is a Fekete Hálózat tulajdonai, de amíg az útjukat használjátok és a szállítólevelükkel utaztok, a rendelkezésetekre állnak. A többiek továbbra is szekéren utaznak.
+- Nero és [Eligor](../karakterek/eligor.md) a lovaglógyíkjaik helyett zhent csatamént kapnak: **Sambuca** (kanca) Eligoré, **Ferris** (csődör) Neróé. A lovak továbbra is a Fekete Hálózat tulajdonai, de amíg az útjukat használjátok és a szállítólevelükkel utaztok, a rendelkezésetekre állnak. A többiek továbbra is szekéren utaznak.
 
 **A ketrecbe zárt bedin.** Távozáskor az enklávé keleti kapujánál egy ketrecbe zárt bedint találtok; állítólag kémkedett, ezért zárták be. Megitatjátok, de nem ártjátok bele magatokat az ügybe.
 
@@ -186,7 +186,7 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 **Időpont:** Mirtul 12., reggel  
 **Helyszín:** netheri romok egy illúzió-szikla alatt, a tábor közelében  
-**Kontextus:** készülődés közben feltűnik, hogy [Niemeth](../kanon/npc-jegyzet.md#niemeth) az éjszaka vagy a reggel folyamán eltűnt. A nyomait keresve arra jutottok, hogy harcba keveredhetett, és a testét elvonszolták. Egy közeli, hatalmas illúzió-szikla mögött egy nagyon mélyre vezető létrát találtok. [Haroldot](../kanon/npc-jegyzet.md#harold) megkéritek, hogy vigyázzon a kazettára és a karaván felszerelésére, ti pedig leereszkedtek a mélybe, hogy megkeressétek Niemethet.
+**Kontextus:** készülődés közben feltűnik, hogy [Niemeth](../kanon/npc-jegyzet.md#niemeth) az éjszaka vagy a reggel folyamán eltűnt. A nyomait keresve arra juttok, hogy harcba keveredhetett, és a testét elvonszolták. Egy közeli, hatalmas illúzió-szikla mögött egy nagyon mélyre vezető létrát találtok. [Haroldot](../kanon/npc-jegyzet.md#harold) megkéritek, hogy vigyázzon a kazettára és a karaván felszerelésére, ti pedig leereszkedtek a mélybe, hogy megkeressétek Niemethet.
 
 </div>
 
@@ -255,11 +255,11 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 </div>
 
-**A lépcsős csarnok.** [Kara](../karakterek/kara.md) a falakon át sziluetteket érzékel: a barlangban sokat, a lépcsős csarnokban kettő aprót és egy nagyot. A csarnokban egy hatalmas kőgólem áll a lépcső előtt, a csarnokban két lángoló koponya lebeg ide-oda. Kara szerint a lépcső melletti fülke felirata egyfajta ó-netheri „használati protokoll”, és ha megtalálja a hozzá tartozó beállítópanelt, vissza tudja állítani a [gólemet](../kanon/bestiarium.md#stone-golem) a gyári beállításaira. A koponyákhoz nem mentek közel, a déli fal mentén haladtok; azok mozognak ugyan, de nem felétek.
+**A lépcsős csarnok.** [Kara](../karakterek/kara.md) a falakon át sziluetteket érzékel: a barlangban sokat, a lépcsős csarnokban kettő aprót és egy nagyot. Itt egy hatalmas kőgólem áll a lépcső előtt, és két lángoló koponya lebeg ide-oda. Kara szerint a lépcső melletti fülke felirata egyfajta ó-netheri „használati protokoll”, és ha megtalálja a hozzá tartozó beállítópanelt, vissza tudja állítani a [gólemet](../kanon/bestiarium.md#stone-golem) a gyári beállításaira. A koponyákhoz nem mentek közel, a déli fal mentén haladtok; azok mozognak ugyan, de nem felétek.
 
 **A barlang.** Megtaláljátok a barlang másik bejáratát; [Nero](../karakterek/nero.md) és [Kaya](../karakterek/kaya.md) a pentagrammás teremnél marad hátvédnek. Odabent szűk és sötét van, Kara még a buzogánya fényét is kioltja. A padlóból egy [umber hulk](../kanon/bestiarium.md#umber-hulk) ássa ki magát, és a tekintete Bundást és [Eligort](../karakterek/eligor.md) is megzavarja. Az egyik gubóból húsevő rovarok törnek elő, és Kara páncélja alá másznak. Eligor Heat Metalt varázsol Kara páncéljára: a bogarak is megégnek, és az umber hulk is, valahányszor Karát üti. Kara kevés HP-t veszít, és meggyógyítja magát. Az umber hulk gyakorlatilag ott hal meg, ahol kiásta magát, de előtte dühében megöl egy megkötözött bedin foglyot. A többi gubóban humanoid alakok körvonalát látjátok, de nem mertek a közelükbe menni.
 
-**A foglyok.** Öten élik túl, köztük egy idős férfi. A létrához kísérik őket, és azt mondjátok nekik, várjanak [Harolddal](../kanon/npc-jegyzet.md#harold) a táborban. Hálásak. Hogy miért voltak itt, azt nem kérdeztétek meg.
+**A foglyok.** Öten élik túl, köztük egy idős férfi. A létrához kíséritek őket, és azt mondjátok nekik, várjanak [Harolddal](../kanon/npc-jegyzet.md#harold) a táborban. Hálásak. Hogy miért voltak itt, azt nem kérdeztétek meg.
 
 ### A belső gömbök
 
