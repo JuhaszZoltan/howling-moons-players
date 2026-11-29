@@ -101,38 +101,75 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 ### A mélybe vezető létra
 
 **Időpont:** Mirtul 12., reggel
+**Helyszín:** netheri romok egy illúzió-szikla alatt, a tábor közelében
+**Kontextus:** készülődés közben feltűnik, hogy Niemeth az éjszaka vagy a reggel folyamán eltűnt. A nyomait keresve arra jutottok, hogy harcba keveredhetett, és a testét elvonszolták. Egy közeli, hatalmas illúzió-szikla mögött egy nagyon mélyre vezető létrát találtok. Haroldot megkéritek, hogy vigyázzon a kazettára és a karaván felszerelésére, ti pedig leereszkedtek a mélybe, hogy megkeressétek Niemethet.
 
-**Előzmények:** készülődés közben feltűnik, hogy Niemeth az éjszaka vagy a reggel folyamán eltűnt. A nyomait keresve arra jutottok, hogy harcba keveredhetett, és a testét elvonszolták. Egy közeli, hatalmas illúzió-szikla mögött egy nagyon mélyre vezető létrát találtok. Haroldot megkéritek, hogy vigyázzon a kazettára és a karaván felszerelésére, ti pedig leereszkedtek a mélybe, hogy megkeressétek Niemethet.
+**Az első terem.** A hosszú mászás után egy kőterembe értek. Önkívületben lévő bedinek, akik különös, pszichikus képességekkel küzdenek, és egy szintén bedin származású páncélos alak (egy blackguard) azonnal rátok támadnak. A fáklyák árnyékaiból shadow demonok bukkannak elő, és csatlakoznak a harchoz. Az erőforrásaitok nagy részének árán, de győztök.
 
-**Az első terem.** A hosszú mászás után egy kőterembe értek. Önkívületben lévő bedinek, akik githyanki harcmodorra emlékeztető képességekkel küzdenek, és egy szintén bedin származású páncélos alak azonnal rátok támadnak. A termet megvilágító fáklyák árnyékaiból shadow demonok bukkannak elő, és csatlakoznak a harchoz.
+**A gömbök.** A harc végén a terem két kőoltárán álló kristálygömb élénklilán felizzik. Egy netheri mythallar-hálózat részei, csak kisebbek, és valószínűleg módosítottak. Spell slotokat lehet visszanyerni belőlük, vagy le lehet szerelni őket, és nyers mágiájú „gránátként” használni (a tárolt slotszintenként 1d10 force sebzés egy 20 láb sugarú körben). A lépcső boltíve előtt közben áthatolhatatlan erőtér jelenik meg; ez időt ad egy rövid pihenőre.
+
+**A bábok.** A bedinek nem a maguk erejéből harcoltak. Olyan sebekkel is küzdöttek tovább, amelyekbe bele kellett volna halniuk, és varázsoltak, pedig a bedin harcosok nem varázsolnak. A handzsárjaik markolatát kékes idegszálak hálózzák be, amelyek a testükbe fúródtak: valaki a hálózaton keresztül marionettként rángatta őket. Mind ugyanabból a törzsből valók.
+
+**Fenni felismerése.** Fenninek bevillan, honnan ismerős ez a harcmodor: **a githyanki kalózok harcolnak így.** A githyankik a mind flayerek ősi nemezisei: a népük évezredekig a rabszolgájuk volt, és a mai napig zsigerből gyűlölik és vadásszák egymást.
 
 **Amit levontatok:**
-- Az erőforrásaitok nagy részének felhasználásával ugyan, de győztetek.
-- A páncélos alak (egy blackguard, szintén bedin) páncélja és fegyvere roppant értékesnek tűnik.
+- Valaki vagy valami idelent a hálózaton keresztül irányítja a bedineket.
+- A harcmodoruk githyanki, a githyankik ellensége pedig a mind flayer.
+- A zsákmányt a csapat közös felszerelésében találjátok.
 
-### A csata után
+---
 
-**A mythallar-gömbök.** Ahogy a bedinek és a blackguard kimúlnak, a teremben a két kőoltáron álló kristálygömb élénklilán felizzik. Akik értenek az arkánumhoz, megállapítják, hogy ezek egy aktív **netheri mythallar-hálózat** részei, csak kisebbek, és valószínűleg módosítottak. Egy ilyen hálózat eredetileg a következőkre jó:
-- rajta keresztül, mint egy famuluson keresztül, bármilyen mágiát lehet varázsolni;
-- rajta keresztül látni lehet, mi történik a közelében;
-- elnyeli és eltárolja a közelében kisütött varázslatok weave-energiáját.
+## 5. session
 
-Két dolgot lehet velük kezdeni: vissza lehet nyerni belőlük spell slotokat (mindkettőben 10 szintnyi volt), vagy le lehet szerelni őket, és nyers mágiájú „gránátként” használni: ahol összetörik, ott a tárolt slotszintenként 1d10 force sebzés egy 20 láb sugarú körben (DC 15 Dexterity mentő felezi; teli gömbbel ez 10d10). Hogy ki mennyit nyer vissza belőlük, még nem döntöttétek el.
+### Az erőtér túloldalán
 
-**Az erőtér.** Ahogy a gömbök túltöltődnek és világítani kezdenek, a nyilakkal jelölt lépcső boltíve előtt áthatolhatatlan mágikus erőtér jelenik meg, és elzárja előletek azt, ami mögötte van. Ez annak is biztonságot ad, nektek pedig időt egy rövid pihenőre, amely alatt a HP-tok is közel maximumra töltődött.
+**Időpont:** Mirtul 12., a 4. session közvetlen folytatása
+**Helyszín:** az illúzió-szikla alatti netheri romok
+**Kontextus:** az erőtér elzárja a lépcsőt, Niemeth valahol lent van, a rövid pihenő után pedig ismét útnak indultok.
 
-**A holttestek.**
-- A shadow demonok teste nem maradt az anyagi síkon.
-- A bedinek testét megvizsgálva (Medicine és Fenni tapasztalatai alapján) egyértelmű, hogy nem volt normális, ahogy harcoltak és „varázsoltak”. Amikor például az egyikük telekinézissel visszarántotta a kezébe a fegyverét, a lökés ereje eltörte a csuklóját; azokba a sebekbe pedig, amelyeket a harc elején kaptak tőletek, bele kellett volna halniuk, mégis harcoltak tovább. Aki jártas a történelemben, azt is tudja, hogy a bedinek (főleg a harcosaik) **nem varázsolnak**: a legtöbb törzsnél a mágia tilos, éppen azért, mert vonzza a phaerimmeket.
-- A handzsárjaik markolatát kékes idegszálak hálózzák be, amelyek végződései a bedinek testébe fúródtak. Maga a fegyver nem mágikus, és nem is pszionikus: a különleges markolat és a mythallar-hálózat mint vezető és közvetítő közeg nyers pszichikus energiát tolt a testükbe. Valami mással harcoltatok, nem bedinekkel: valaki vagy valami marionettként rángatta a testüket, és rajtuk keresztül közvetítette a mágiáját.
-- A csontamulettek és a törzsi tetoválások jelölései szerint a bábok ugyanabból a törzsből származtak.
+**Az előcsarnok gömbjei.** Leszerelitek a két gömböt. Kaya közben rájön, hogy egy figyelő- és kommunikációs hálózat részei, amely pszionikus energiát is képes közvetíteni. Az egyik próba nem sikerül, de aki a gömbhöz ér, belehallgat a hálózat beszélgetésébe. Eligor ezt hallja: **„Az Éhség felfalná a jelet. Nem engedhetjük.”** A gömbökből spell slotokat nyertek vissza, és amikor mindkettő kimerül, az erőtér leomlik.
 
-**Fenni felismerése.** Ahogy összeraktátok a csata utáni információkat, Fenninek bevillant, honnan ismerős a bedinek harcstílusa és eszközkészlete: ezüstös fényű pszichikus sebzés, at-will Misty Step, láthatatlan Mage Hand, telekinézis, brutális pszichikus sebzés, ellenállás a bűbájjal és az irányítással szemben. **A githyanki kalózok harcolnak így.** Fenni azt is tudja róluk, hogy a githyankik a mind flayerek ősi nemezisei: a népük évezredekig a rabszolgájuk volt, az ellenállásuk és a sok belső pszichikus képességük innen ered. A mai napig zsigerből gyűlölik és vadásszák egymást.
+**Tarik.** Az erőtér túloldaláról egy bedin nekromanta szólít meg benneteket: Tarik. Itt biztonságban beszélhettek, mondja, mert itt nincsenek szemek. Ebből azt is megértitek, hogy akik a szemeken át figyelnek, tudnak rólatok. Tarik szerint a „csápos” és a „féreg” nem a barátai, de csak ők tudják visszaadni neki a halott feleségét, Samirát, akinek a teste ott fekszik a pentagrammájában. Ha elhozzátok neki a táblát, amit keres, nem bánt benneteket, és segít. Elárulja, hogy Niemeth a műhelyben van; a barlangon nem enged át benneteket, és azt tanácsolja, kerüljétek el a gólemet és a kőlépcsőt.
 
-**Zsákmány:**
-- **A két handzsármarkolat:** nem mágikus, leszedhető, és később bármilyen közelharci fegyver augmentálható vele. Amíg nem tudjátok, mi a forrása, veszélyes lehet.
-- **Plate Armor of Etherealness:** a blackguardon volt.
-- **+2 Hellfire Halberd:** a blackguard fegyvere. Ha valakit megöltök vele, azonnal megjelenik egy lemur, amely mindenkivel ellenséges, a hordozójával is, a hozzá legközelebb állók közül véletlenszerűen választ célpontot, és az első körében nem cselekszik.
-- **6 fiola Potion of Superior Healing.**
-- Ezen kívül semmi különös: csontamulettek.
+**Nero vére.** Nero megvizsgálja a pentagrammát, és a körben megmozdul a vér. Tarik innentől csak vele foglalkozik: „A te véred… egy isten vére, akit ölni teremtettek. A féreg ígérete lehet hazugság, de a te véred nem. Egyetlen csepp a körbe, és Samira lélegezni fog.” Nero beleharap az ajkába, és a pentagrammába köp. Samira felemeli a fejét, kimondja Tarik nevét, aztán porrá omlik. Tarik: „Működik. Láttátok. Működik! Több kell. Csak egy kevéssel több!” Innen nincs tovább alku.
+
+**A harc.** Bundás és Fenni szinte minden körben a földhöz szegezi Tarikot, aki így se a pentagrammáig, se kifelé nem jut el. A ghouljai közül kettő Nero Lightning Boltjától azonnal elporlad. Tarik meghal; a két páncélos őrszem a barlang bejáratát védi tovább, amíg Kaya és Kara tartja a vonalat, a többiek pedig távolról leszedik őket.
+
+**Tarik naplója.** Tarik holttestén egy napló van (a szövege külön lapon: [Tarik naplója](../handoutok/tarik-naploja.md)). Eligor elolvassa, és úgy érzi, amit a halott feleség a naplóban mond, az túl ideális: pont az, amit egy gyászoló hallani akarna.
+
+**Eligor és Nero.** Az „isteni vér” és a Nero közelében megmozduló vér után Eligor számon kéri Nerót: ez mégis mi volt? Nero kitér a válasz elől, és megígéri, hogy később elmagyarázza.
+
+**Amit levontatok:**
+- Sejteni kezditek, hogy valaki áll a szálak mögött.
+- Idelent ketten vannak, a „csápos” és a „féreg”, és nem ugyanazt akarják. Az elszólásaikból és a hálózat beszélgetéseiből úgy sejtitek, hogy egy illithid és egy phaerimm.
+- A gömbök szemek.
+
+### A fenevad barlangja
+
+**Helyszín:** a pentagrammás teremtől nyugatra eső barlang
+
+**A lépcsős csarnok.** Kara a falakon át sziluetteket érzékel: a barlangban sokat, a lépcsős csarnokban kettő aprót és egy nagyot. A csarnokban egy hatalmas kőgólem áll a lépcső előtt, a csarnokban két lángoló koponya lebeg ide-oda. Kara szerint a lépcső melletti fülke felirata egyfajta ó-netheri „használati protokoll”, és ha megtalálja a hozzá tartozó beállítópanelt, vissza tudja állítani a gólemet a gyári beállításaira. A koponyákhoz nem mentek közel, a déli fal mentén haladtok; azok mozognak ugyan, de nem felétek.
+
+**A barlang.** Megtaláljátok a barlang másik bejáratát; Nero és Kaya a pentagrammás teremnél marad hátvédnek. Odabent szűk és sötét van, Kara még a buzogánya fényét is kioltja. A padlóból egy umber hulk ássa ki magát, és a tekintete Bundást és Eligort is megzavarja. Az egyik gubóból bogarak kelnek ki, és Kara páncélja alá másznak. Eligor Heat Metalt varázsol Kara páncéljára: a bogarak is megégnek, és az umber hulk is, valahányszor Karát üti. Kara kevés HP-t veszít, és meggyógyítja magát. Az umber hulk gyakorlatilag ott hal meg, ahol kiásta magát, de előtte dühében megöl egy megkötözött bedin foglyot.
+
+**A foglyok.** Öten élik túl, köztük egy idős férfi. A létrához kísérik őket, és azt mondjátok nekik, várjanak Harolddal a táborban. Hálásak. Hogy miért voltak itt, azt nem kérdeztétek meg.
+
+### A belső gömbök
+
+**Helyszín:** a lépcsős csarnok és a műhelytől északra eső kis terem
+
+**A két gömb.** Leszerelitek a gólemtől és a koponyáktól délre álló gömböt, aztán a műhelytől északra eső teremben lévőt is. Az utóbbinál előbb egy súlyos rontás jön, és ezúttal semmit sem lehet hallani. Másodszorra biztosra mentek: Nero minden segítséget megkap, és tökéletesen sikerül. A gömb lekerül, Nero pedig egyetlen beszélgetésből több foszlányt is hall: **„A kis árnyékszövő nem a hold barátja. A gyászoló edény érik. A gyász jó trágya! Hmmm… Bhaal vére… Jelentsd!”** Nero belezavar a kapcsolatba, és visszafordítja a telepátiát. Még ennyit hall: **„Á! Lát minket, ő is tudja a…”**
+
+*Out of character: ezt csak Nero hallotta. A többieknek mindent elmondott belőle, kivéve a „Bhaal vére” részt.*
+
+**A lapok.** A gömb mellett ó-netheri nyelven írt lapok hevernek. Nero megiszik egy Potion of Comprehend Languages-t, hogy elolvassa őket (a fordítás külön lapon: [Az ó-netheri lapok fordítása](../handoutok/o-netheri-lapok.md)).
+
+**A hamis hang.** Ahogy Eligor dél felé, a műhely felé indul, Garaele hangját hallja a fejében: „Ne menj közelebb! Gyere hozzám, velem biztonságban leszel, és megbocsátok.” Eligor átlát rajta: valaki nagyon nem akarja, hogy arra menjetek.
+
+**Ahol tartotok:**
+- A műhelytől északra eső teremben álltok. A varázslataitok és a Hit Dice-otok gyakorlatilag elfogytak.
+- A két belső gömb töltve nálatok van.
+- Niemeth még ellenáll, de minden pihenővel fogy az ideje.
+- A tervetek: hosszú pihenő, aztán dél felé, a műhelybe. A két gömböt „gránátnak” tartogatjátok.
+
 ---
