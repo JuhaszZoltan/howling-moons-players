@@ -293,3 +293,10 @@
   white-space: nowrap;
 }
 .hm-dropdown a:hover, .hm-dropdown a:focus { background: var(--hm-surface); color: var(--hm-accent); }
+
+/* A fejléc címe link a kezdőlapra */
+.hm-brand-link, .hm-brand-link:hover { color: inherit; }
+.hm-brand-link:hover { color: var(--hm-accent); }
+
+/* Későbbi úti állomás a térképen (pl. Oasis of Vipers) */
+.hm-marker--later { background: rgba(236, 232, 223, 0.35); border: 2px dotted #1A2238; }

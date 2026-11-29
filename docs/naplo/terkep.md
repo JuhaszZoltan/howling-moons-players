@@ -5,12 +5,14 @@ hide:
 
 # Utazási térkép
 
-Az út eddigi állomásai Anauroch sivatagán át. Az arany vonal a megtett út, a szaggatott a következő cél felé vezet. Kattints egy pontra a részletekért; görgetéssel nagyíthatsz, húzással mozgathatod a térképet. A pontok helye vázlatos: a kisebb helyszínek (Vuerthyl, Bhaerlith) nincsenek rajta a térképen, és a régi és az új térképek Anaurochot kicsit másként rajzolják.
+Az út eddigi állomásai Anauroch sivatagán át. Az arany vonal a megtett út, a szaggatott a következő cél felé vezet. Kattints egy pontra a részletekért; görgetéssel nagyíthatsz, húzással mozgathatod a térképet. Vuerthyl, Bhaerlith és az Oasis of Vipers a térkép három név nélküli oázisjelölőjén van; a kisebb állomások (tábor, farm, barlang, romok) helye vázlatos.
+
+A térkép Faerûn 1372 DR-es állapotát mutatja, ezért néhány név a kampány idején (1501 DR) már elavult: az Empire of Shadow és Shade városa például azóta elbukott.
 
 <div id="hm-map" class="hm-map"></div>
 
 ## Források
 
-- **Térkép:** *Map of Faerûn* (a Kardpart és Faerûn északnyugati része), Wizards of the Coast, 2015; a 2015-ös D&D Extra Life csapat térképe, a *Sword Coast Adventurer's Guide* része. A Wizards ingyenesen letölthető anyaga: [dnd.wizards.com/resources/faerun-map](https://dnd.wizards.com/resources/faerun-map), [D&D Beyond](https://www.dndbeyond.com/resources/1782-map-of-faerun). Az oldalon kivágva és kicsinyítve. © Wizards of the Coast LLC.
+- **Térkép:** *Faerûn 1372 DR*, David Bishop, 2021 (rajongói térkép). Megjelent: [r/TyrannyOfDragons](https://www.reddit.com/r/TyrannyOfDragons/comments/157u4ri/map_of_faerun/). Változtatás nélkül.
 - **Térképmotor:** [Leaflet](https://leafletjs.com/) (BSD-2 licenc).
 - **Helyszínek:** a kampánynapló és a [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Anauroch).

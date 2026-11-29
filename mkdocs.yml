@@ -59,7 +59,6 @@ extra_javascript:
   - javascripts/nav-dropdown.js
 
 nav:
-  - Kezdőlap: index.md
   - Napló:
       - Kampánynapló: naplo/kampanynaplo.md
       - Utazási térkép: naplo/terkep.md
@@ -69,11 +68,10 @@ nav:
       - Kara: karakterek/kara.md
       - Kaya: karakterek/kaya.md
       - Nero: karakterek/nero.md
-  - Kézikönyv:
-      - Lore-szószedet: kezikonyv/lore-szoszedet.md
-      - Spelljammer-szószedet: kezikonyv/spelljammer-szoszedet.md
-  - Világ:
-      - Sewer Rats: vilag/sewer-rats.md
+  - Kánon:
+      - Forgotten Realms: kanon/forgotten-realms.md
+      - Spelljammer: kanon/spelljammer.md
+      - Sewer Rats Story: kanon/sewer-rats-story.md
   - Handoutok:
       - Yger levele Hopannak: handoutok/yger-level.md
   - A hajó: hajo.md
