@@ -23,7 +23,7 @@ A spell leech rátapad az áldozatára, és a varázserejét a saját mirigyeibe
 
 Hogy honnan kerültek Anauroch homokjába, nem tudjátok.
 
-**Ahol találkoztatok vele:** 1. session. A karavántábort elárasztották a „mágiaszívó csigák”, közvetlenül azelőtt, hogy a phaerimm megtámadta a tábort. Niemeth látványosan kiborult a láttukon.
+**Ahol találkoztatok vele:** 1. session. A karavántábort elárasztották a „mágiaszívó csigák”, közvetlenül azelőtt, hogy a [phaerimm](bestiarium.md#phaerimm) megtámadta a tábort. [Niemeth](npc-jegyzet.md#niemeth) látványosan kiborult a láttukon.
 
 ---
 
@@ -49,7 +49,7 @@ Az ősi phaerimmek pusztították el a hajdan hatalmas Netheril birodalmát: els
 
 Önkívületben harcoló bedin harcosok. Nem a maguk erejéből küzdöttek: olyan sebekkel is harcoltak tovább, amelyekbe bele kellett volna halniuk, és varázsoltak, pedig a bedin harcosok nem varázsolnak. A handzsárjaik markolatát kékes idegszálak hálózták be, és ezek a testükbe fúródtak. Valaki a gömbök hálózatán keresztül marionettként rángatta őket. Mind ugyanabból a törzsből valók.
 
-**A githyankik.** Fenninek bevillant, honnan ismerős ez a harcmodor: a githyanki kalózok harcolnak így. A githyankik magas, sovány, humanoid nép, fogazott fülekkel és pettyes, sárgás-zöldes-barnás bőrrel, erős pszionikus képességekkel. Ősidőkben egy mind flayer birodalom rabszolgái voltak. Egy Gith nevű vezér lázadást szított, és megtörte az illithidek hatalmát; a népe azóta zsigerből gyűlöli és vadássza a mind flayereket, és ez fordítva is így van. Ma többségük az Asztrálsíkon él, a lich-királynő Vlaakith uralma alatt, és onnan portyáznak más síkokra.
+**A githyankik.** [Fenninek](../karakterek/fenni.md) bevillant, honnan ismerős ez a harcmodor: a githyanki kalózok harcolnak így. A githyankik magas, sovány, humanoid nép, fogazott fülekkel és pettyes, sárgás-zöldes-barnás bőrrel, erős pszionikus képességekkel. Ősidőkben egy mind flayer birodalom rabszolgái voltak. Egy Gith nevű vezér lázadást szított, és megtörte az illithidek hatalmát; a népe azóta zsigerből gyűlöli és vadássza a mind flayereket, és ez fordítva is így van. Ma többségük az Asztrálsíkon él, a lich-királynő Vlaakith uralma alatt, és onnan portyáznak más síkokra.
 
 **Ahol találkoztatok velük:** 4. session, a romok első terme.
 
@@ -63,7 +63,7 @@ Az ősi phaerimmek pusztították el a hajdan hatalmas Netheril birodalmát: els
 
 A blackguardok olyan paladinok, akik megszegték szent esküjüket, és azóta a saját sötét céljaikat követik. Fiendekkel és élőholtakkal szövetkeznek, és elfordulnak mindattól, ami korábbi életükben jó volt.
 
-**Ahol találkoztatok vele:** 4. session, a romok első terme. Egy szintén bedin származású páncélos alak harcolt a bábok oldalán.
+**Ahol találkoztatok vele:** 4. session, a romok első terme. Egy szintén bedin származású páncélos alak harcolt a [bábok](bestiarium.md#bedin-thrallok-a-babok) oldalán.
 
 ---
 
@@ -87,7 +87,7 @@ A shadow demon akkor születik, amikor egy kivételesen gonosz démont elpusztí
 
 A ghoulok falkában járják a katakombákat és romokat, és a halottak húsára vadásznak, meg azokéra, akik nemsokára halottak lesznek. A karmuk megbéníthatja az áldozatot.
 
-**Ahol találkoztatok vele:** 5. session. Tarik idézte elő őket a harcban; kettő Nero Lightning Boltjától azonnal elporladt.
+**Ahol találkoztatok vele:** 5. session. [Tarik](npc-jegyzet.md#tarik) idézte elő őket a harcban; kettő [Nero](../karakterek/nero.md) Lightning Boltjától azonnal elporladt.
 
 ---
 
@@ -99,7 +99,7 @@ A ghoulok falkában járják a katakombákat és romokat, és a halottak húsár
 
 Mágiával életre keltett páncél. Nem esztelen gépezet: van benne egy katona ravaszsága, és ellenáll a pusztító mágiának. A neve baljós, de hűségesen szolgálja a teremtőjét, és azt a feladatot végzi, amelyet kapott, legyen az őrzés, kíséret vagy vadászat.
 
-**Ahol találkoztatok vele:** 5. session. Tarik két páncélos őrszeme a barlang bejáratát védte a halála után is, amíg távolról le nem szedtétek őket.
+**Ahol találkoztatok vele:** 5. session. [Tarik](npc-jegyzet.md#tarik) két páncélos őrszeme a barlang bejáratát védte a halála után is, amíg távolról le nem szedtétek őket.
 
 ---
 
@@ -111,7 +111,7 @@ Mágiával életre keltett páncél. Nem esztelen gépezet: van benne egy katona
 
 Az umber hulkok a föld mélyén ásnak, és mindent felfalnak, amit a rágóik össze tudnak roppantani. A kőzeten át érzik a mozgást, aztán áttörik a járatok falát, és meglepik a prédájukat. Furcsa, sokfazettás szemük megzavarja azt, aki belenéz: az áldozat értelmetlenül cselekszik, akár a társaira is rátámad. Magányos vadászok, de a mélység manipulatív lakói, például a mind flayerek, néha a szolgálatukba kényszerítik őket.
 
-**Ahol találkoztatok vele:** 5. session, a fenevad barlangja. A padlóból ásta ki magát, a tekintete Bundást és Eligort is megzavarta. Gyakorlatilag ott halt meg, ahol előbújt, de előtte megölt egy megkötözött foglyot.
+**Ahol találkoztatok vele:** 5. session, a fenevad barlangja. A padlóból ásta ki magát, a tekintete Bundást és [Eligort](../karakterek/eligor.md) is megzavarta. Gyakorlatilag ott halt meg, ahol előbújt, de előtte megölt egy megkötözött foglyot.
 
 ---
 
@@ -123,7 +123,7 @@ Az umber hulkok a föld mélyén ásnak, és mindent felfalnak, amit a rágóik 
 
 A rovarraj egyenként jelentéktelen, de együtt veszélyes: elárasztja az áldozatát, befurakodik a páncél alá, és ezer apró harapással marcangol. Fegyverrel nehéz ellene védekezni; a tűz és a nagy területre ható varázslat jobban hat rá.
 
-**Ahol találkoztatok vele:** 5. session, a fenevad barlangja. Az egyik gubóból törtek elő, és Kara páncélja alá másztak. Eligor Heat Metalja égette meg őket.
+**Ahol találkoztatok vele:** 5. session, a fenevad barlangja. Az egyik gubóból törtek elő, és [Kara](../karakterek/kara.md) páncélja alá másztak. [Eligor](../karakterek/eligor.md) Heat Metalja égette meg őket.
 
 ---
 
@@ -135,7 +135,7 @@ A rovarraj egyenként jelentéktelen, de együtt veszélyes: elárasztja az áld
 
 A kőgólemeket mágia kelti életre, és ettől erősebbek, mint a kő, amelyből készültek. Évszázadokig követik a teremtőjük parancsait, és többnyire valami fontos helyet őriznek: emlékművet, sírt vagy szentélyt.
 
-**Ahol találkoztatok vele:** 5. session, a lépcsős csarnok. Nem harcoltatok vele. A lépcső előtt áll, és Kara szerint a fülke felirata egyfajta ó-netheri „használati protokoll”. Az ó-netheri lapok (lásd a handoutot) a „hordozó” tartásáról és szaváról szólnak.
+**Ahol találkoztatok vele:** 5. session, a lépcsős csarnok. Nem harcoltatok vele. A lépcső előtt áll, és [Kara](../karakterek/kara.md) szerint a fülke felirata egyfajta ó-netheri „használati protokoll”. Az [ó-netheri lapok](../handoutok/o-netheri-lapok.md) (lásd a handoutot) a „hordozó” tartásáról és szaváról szólnak.
 
 ---
 
@@ -147,4 +147,4 @@ A kőgólemeket mágia kelti életre, és ettől erősebbek, mint a kő, amelyb�
 
 A lángoló koponyák halott varázshasználók maradványaiból kelnek életre: vagy egy nekromanta támasztja fel őket, vagy a saját mágikus megszállottságuk hajtja őket tovább a halálon túl. Sokszor a teremtőjüket szolgálják őrként. Tűzzel és pusztító varázslatokkal támadnak, és a lángjuk feltámad, ha dühösek.
 
-**Ahol találkoztatok vele:** 5. session, a lépcsős csarnok. Kettő lebeg ide-oda a gólem körül. Mozognak, de nem felétek; nem mentetek a közelükbe.
+**Ahol találkoztatok vele:** 5. session, a lépcsős csarnok. Kettő lebeg ide-oda a [gólem](bestiarium.md#stone-golem) körül. Mozognak, de nem felétek; nem mentetek a közelükbe.

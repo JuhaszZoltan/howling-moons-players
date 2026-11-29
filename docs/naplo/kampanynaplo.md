@@ -26,7 +26,7 @@ hide:
 
 ## Előzmény
 
-Egy karaván egy fekete adamantiumkazettát szállít Zhentil Keepbe, Anauroch sivatagán keresztül, a Black Road kereskedőút mentén. Fenni, Niemeth és Harold már hónapok óta úton van; a többiek Phandalin környékén, a Kardparton csatlakoztak hozzájuk, kb. egy hónapja. A történet **1501 DR tavaszán, Mirtul hónap 10. napján** kezdődik.
+Egy karaván egy fekete adamantiumkazettát szállít Zhentil Keepbe, Anauroch sivatagán keresztül, a Black Road kereskedőút mentén. [Fenni](../karakterek/fenni.md), [Niemeth](../kanon/npc-jegyzet.md#niemeth) és [Harold](../kanon/npc-jegyzet.md#harold) már hónapok óta úton van; a többiek Phandalin környékén, a Kardparton csatlakoztak hozzájuk, kb. egy hónapja. A történet **1501 DR tavaszán, Mirtul hónap 10. napján** kezdődik.
 
 ---
 
@@ -42,16 +42,16 @@ Egy karaván egy fekete adamantiumkazettát szállít Zhentil Keepbe, Anauroch s
 
 **Időpont:** 1501 DR, Mirtul 10.
 **Helyszín:** Anauroch, sivatagi karavántábor
-**Kontextus:** a csapat, Niemeth és Harold éppen tábort ver, nappal: mióta a karaván a sivatagban van, mindennaposak a mágiaviharok, amelyekben a mágia kiszámíthatatlanul működik (Nero varázslatai kivételével), a kazetta pedig ilyenkor egyszerűen nem mozdul tovább. Baratot napok óta nem látták; állítólag elment vadászni vagy felderíteni.
+**Kontextus:** a csapat, [Niemeth](../kanon/npc-jegyzet.md#niemeth) és [Harold](../kanon/npc-jegyzet.md#harold) éppen tábort ver, nappal: mióta a karaván a sivatagban van, mindennaposak a mágiaviharok, amelyekben a mágia kiszámíthatatlanul működik ([Nero](../karakterek/nero.md) varázslatai kivételével), a kazetta pedig ilyenkor egyszerűen nem mozdul tovább. [Baratot](../kanon/npc-jegyzet.md#barat) napok óta nem látták; állítólag elment vadászni vagy felderíteni.
 
 ### A phaerimm támadása
-Furcsa, kék „mágiaszívó csigák” (valójában piócák) kezdenek előmászni mindenhonnan, majd a semmiből egy phaerimm támad a táborra. A csapat legyőzi.
+Furcsa, kék „[mágiaszívó csigák](../kanon/bestiarium.md#spell-leech)” (valójában piócák) kezdenek előmászni mindenhonnan, majd a semmiből egy [phaerimm](../kanon/bestiarium.md#phaerimm) támad a táborra. A csapat legyőzi.
 
 **Amit levontatok:**
 
 - Mihamarabb biztonságos helyre kell érni.
 - A phaerimm valószínűleg a kazettát akarta „megenni”.
-- Niemeth látványosan kiborult a piócák láttán, de nem beszélt róla.
+- [Niemeth](../kanon/npc-jegyzet.md#niemeth) látványosan kiborult a piócák láttán, de nem beszélt róla.
 
 <div class="hm-xp-block" id="1-session-tapasztalat"><p class="hm-xp-title">Tapasztalat <span class="hm-xp-sum">+1 400 XP</span></p><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--harc">HARC</span><span class="hm-xp-text">Legyőzitek a tábort megtámadó phaerimmet és a mágiaszívó piócákat, Niemeth és Harold segítségével</span><span class="hm-xp-n">900</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Megvéditek a kazettát, és rájöttök, hogy a phaerimm épp azt akarta</span><span class="hm-xp-n">500</span></div><div class="hm-xp-foot"><span>A csapat ezzel együtt</span><b>35 400 XP</b></div></div>
 
@@ -83,21 +83,21 @@ Egy suhanc fiú (látszólag shade és bedin keverék) vámdíjat kér a „kara
 
 **Akikkel találkoztatok:**
 
-- **Urgran:** ork csapos, veterán katona. Készségesen beszélget, és itatja az utazókat.
-- **Annabel:** zhent felderítő. Hallottátok, ahogy phaerimm-támadásokról és komoly emberveszteségekről számol be az itt állomásozó katonáknak. Beszéltetek is vele: csapatot gyűjt egy tárgy visszaszerzésére.
-- **Larry:** lebegő, kristályszemű koponya. Állandóan fecseg, roppant idegesítő, és semmi haszna; a netheri romok alatt találták, azóta a helyőrségen van. A zhentek már átnéznek rajta.
+- **[Urgran](../kanon/npc-jegyzet.md#urgran):** ork csapos, veterán katona. Készségesen beszélget, és itatja az utazókat.
+- **[Annabel](../kanon/npc-jegyzet.md#annabel):** zhent felderítő. Hallottátok, ahogy [phaerimm](../kanon/bestiarium.md#phaerimm)-támadásokról és komoly emberveszteségekről számol be az itt állomásozó katonáknak. Beszéltetek is vele: csapatot gyűjt egy tárgy visszaszerzésére.
+- **[Larry](../kanon/npc-jegyzet.md#larry):** lebegő, kristályszemű koponya. Állandóan fecseg, roppant idegesítő, és semmi haszna; a netheri romok alatt találták, azóta a helyőrségen van. A zhentek már átnéznek rajta.
 
-**A dalpárbaj.** Egy részeg zhent katona kocsmai gúnydalában Eligor ráismer elhunyt hárfás szerelme, Garaele történetére, és dalpárbajra kerül sor. Eligor fényes győzelmet arat, a csapat hírneve nő a táborban.
+**A dalpárbaj.** Egy részeg zhent katona kocsmai gúnydalában [Eligor](../karakterek/eligor.md) ráismer elhunyt hárfás szerelme, Garaele történetére, és dalpárbajra kerül sor. Eligor fényes győzelmet arat, a csapat hírneve nő a táborban.
 
-**A kazetta átvizsgálása.** Eucolon, a helyőrség parancsnoka (transmuter varázsló; kopasz, alacsony, randa arcú, diplomatikus, de ellentmondást nem tűrő) egy társával követeli, hogy átvizsgálhassák a szállítmányt. A társa divination varázslatot próbál a kazettán, de a mágia visszapattan, és eszméletét veszti. Eucolon faggatózni kezd, de nem kap érdemi választ; megtiltja viszont, hogy a dobozt a katonák közelében tartsátok: éjszakára le kell vinnetek a tömlöcbe.
+**A kazetta átvizsgálása.** [Eucolon](../kanon/npc-jegyzet.md#eucolon), a helyőrség parancsnoka (transmuter varázsló; kopasz, alacsony, randa arcú, diplomatikus, de ellentmondást nem tűrő) egy társával követeli, hogy átvizsgálhassák a szállítmányt. A társa divination varázslatot próbál a kazettán, de a mágia visszapattan, és eszméletét veszti. Eucolon faggatózni kezd, de nem kap érdemi választ; megtiltja viszont, hogy a dobozt a katonák közelében tartsátok: éjszakára le kell vinnetek a tömlöcbe.
 
-**A tömlöc és az illithid.** A tömlöcben egy láncra vert illithid van. A börtönőr szerint a fején lévő szerkezet gátolja a pszionikus képességeit és az érzékelését; nem táplálkozik, de a szerkezet mágiája életben tartja. A börtönőr és Larry pletykáiból hallottatok egy **Ailanthis** nevű nekromantáról is: az enklávé varázslója, aki kísérletezik az illithiden, ezért nem engedi kivégezni. Vele nem találkoztatok. Kara úgy gondolja, a szerkezet hibás, és meg tudná javítani; Kaya nem ért vele egyet. Nem jutottatok dűlőre, és végül nem tettetek semmit, hiszen nem a ti dolgotok.
+**A tömlöc és az illithid.** A tömlöcben egy láncra vert illithid van. A börtönőr szerint a fején lévő szerkezet gátolja a pszionikus képességeit és az érzékelését; nem táplálkozik, de a szerkezet mágiája életben tartja. A börtönőr és Larry pletykáiból hallottatok egy **[Ailanthis](../kanon/npc-jegyzet.md#ailanthis)** nevű nekromantáról is: az enklávé varázslója, aki kísérletezik az illithiden, ezért nem engedi kivégezni. Vele nem találkoztatok. [Kara](../karakterek/kara.md) úgy gondolja, a szerkezet hibás, és meg tudná javítani; [Kaya](../karakterek/kaya.md) nem ért vele egyet. Nem jutottatok dűlőre, és végül nem tettetek semmit, hiszen nem a ti dolgotok.
 
-**Fenni látomása.** Amikor Fenni megpróbál kilépni a cellából, látomása támad: egy sötét helyen van, fátyolszerű valami takarja el az égen a csillagokat, és úgy érzi, egy másik bolygón lehet, nem Torilon. Fél, fuldoklik, majd egy hatalmas reccsenést hall, ami „visszarántja” a valóságba. A csapat megijed, és az illithidet okolja; többen nem hajlandók a tömlöcben tölteni az éjszakát a kazettával.
+**[Fenni](../karakterek/fenni.md) látomása.** Amikor Fenni megpróbál kilépni a cellából, látomása támad: egy sötét helyen van, fátyolszerű valami takarja el az égen a csillagokat, és úgy érzi, egy másik bolygón lehet, nem Torilon. Fél, fuldoklik, majd egy hatalmas reccsenést hall, ami „visszarántja” a valóságba. A csapat megijed, és az illithidet okolja; többen nem hajlandók a tömlöcben tölteni az éjszakát a kazettával.
 
 **Az éjszaka.** Az éjszaka közepén az illithid mindenkit mély álomba küld Nerón kívül, és telepatikusan megszólítja. Figyelmezteti, hogy **„a Hatalmasnak lelke van és szabad akarata”**, és hangsúlyozza: amikor eljön az idő, és döntenie kell, ezt tartsa szem előtt. Kriptikusan arról is beszél, hogy ő már nem része a hive mindnak, de eredetileg az küldte Torilra, sok száz évvel ezelőtt, hogy előkészítsen valamit; ehelyett ő inkább figyelmeztetni szeretné Nerót.
 
-Eligort elf származása megvédi a mágikus altatástól. Feltűnik neki, hogy valami nincs rendben, és megszakítja Nero és az illithid „eszmecseréjét”. Nero nem oszt meg vele részleteket, csak elvonul. Az eset némi bizalmatlanságot szít kettőjük között.
+Eligort elf származása megvédi a mágikus altatástól. Feltűnik neki, hogy valami nincs rendben, és megszakítja [Nero](../karakterek/nero.md) és az illithid „eszmecseréjét”. Nero nem oszt meg vele részleteket, csak elvonul. Az eset némi bizalmatlanságot szít kettőjük között.
 
 *Out of character: a beszélgetést mindannyian hallottátok, de a karakterek közül csak Nero tudja, mi hangzott el.*
 
@@ -120,16 +120,16 @@ Eligort elf származása megvédi a mágikus altatástól. Feltűnik neki, hogy 
 
 **Időpont:** Mirtul 11., reggeltől délig
 **Helyszín:** Vuerthyl Oasis [Zhentarim]
-**Kontextus:** reggel, amíg Harold összekészíti a szekereket, a csapat szétválik, és mindenki megy a maga feje után.
+**Kontextus:** reggel, amíg [Harold](../kanon/npc-jegyzet.md#harold) összekészíti a szekereket, a csapat szétválik, és mindenki megy a maga feje után.
 
-**A varázslók háza.** Nero és Kaya meglátogatja az oázis „főépületét”, az enklávé varázslóinak szállását. Az előcsarnokban **Purmezothtal** találkoznak: ősöreg férfi ember, súlyos bronzmedált visel a nyakában. Nem engedi őket kutakodni, de az épület bizonyos jellegzetességei gyanút ébresztenek Neróban: azt kezdi sejteni, hogy mostanában valami nincs rendjén a Zhentarimmal.
+**A varázslók háza.** [Nero](../karakterek/nero.md) és [Kaya](../karakterek/kaya.md) meglátogatja az oázis „főépületét”, az enklávé varázslóinak szállását. Az előcsarnokban **[Purmezothtal](../kanon/npc-jegyzet.md#purmezoth)** találkoznak: ősöreg férfi ember, súlyos bronzmedált visel a nyakában. Nem engedi őket kutakodni, de az épület bizonyos jellegzetességei gyanút ébresztenek Neróban: azt kezdi sejteni, hogy mostanában valami nincs rendjén a Zhentarimmal.
 
-**Az öntözőrendszer.** Kara megjavítja az oázis öntözőrendszerét. A helyőrség hálás, és Kara kap egy bizonylatot egy későbbi kifizetésről, amelyet a szervezet értéklerakatát őrző helyőrségekben pénzre válthat.
+**Az öntözőrendszer.** [Kara](../karakterek/kara.md) megjavítja az oázis öntözőrendszerét. A helyőrség hálás, és Kara kap egy bizonylatot egy későbbi kifizetésről, amelyet a szervezet értéklerakatát őrző helyőrségekben pénzre válthat.
 
 **Egyéb:**
 
-- Larryt egész nap nem láttátok, de nem is hiányzott különösebben.
-- Nero és Eligor a lovaglógyíkjaik helyett zhent csatamént kap: **Sambuca** (kanca) Eligoré, **Ferris** (csődör) Neróé. A lovak továbbra is a Fekete Hálózat tulajdonai, de amíg az útjukat használjátok és a szállítólevelükkel utaztok, a rendelkezésetekre állnak. A többiek továbbra is szekéren utaznak.
+- [Larryt](../kanon/npc-jegyzet.md#larry) egész nap nem láttátok, de nem is hiányzott különösebben.
+- Nero és [Eligor](../karakterek/eligor.md) a lovaglógyíkjaik helyett zhent csatamént kap: **Sambuca** (kanca) Eligoré, **Ferris** (csődör) Neróé. A lovak továbbra is a Fekete Hálózat tulajdonai, de amíg az útjukat használjátok és a szállítólevelükkel utaztok, a rendelkezésetekre állnak. A többiek továbbra is szekéren utaznak.
 
 **A ketrecbe zárt bedin.** Távozáskor az enklávé keleti kapujánál egy ketrecbe zárt bedint találtok; állítólag kémkedett, ezért zárták be. Megitatjátok, de nem ártjátok bele magatokat az ügybe.
 
@@ -137,13 +137,13 @@ Eligort elf származása megvédi a mágikus altatástól. Feltűnik neki, hogy 
 
 **Időpont:** Mirtul 11., indulás dél körül; az időugrás kora délután, utána már késő éjszaka van. A barlangban a Mirtul 11-ről 12-re virradó éjszaka.
 
-**Az időugrás.** A kazetta a szokásosnál intenzívebb és grandiózusabb anomáliát produkál. Kayán kívül mindenki eszméletét veszti, és csak éjszaka tér magához. Kaya szerint valamilyen időtorzulás történt, nem egyszerű ájulás: ő végig eszméleténél volt, és úgy érzékelte, hogy egy pillanat alatt lett éjszaka.
+**Az időugrás.** A kazetta a szokásosnál intenzívebb és grandiózusabb anomáliát produkál. Kayán kívül mindenki eszméletét veszti, és csak éjszaka tér magához. [Kaya](../karakterek/kaya.md) szerint valamilyen időtorzulás történt, nem egyszerű ájulás: ő végig eszméleténél volt, és úgy érzékelte, hogy egy pillanat alatt lett éjszaka.
 
-**A levél.** Amikor Kaya felráz benneteket, a kazetta egy pillanatra kinyílik, és kiköp magából egy levelet, majd bezárul, és ugyanúgy működik tovább, mint addig. A levelet egy bizonyos Yger von Rhand'reh írta Hopannak (a szövege külön lapon: [Yger levele Hopannak](../handoutok/yger-level.md)).
+**A levél.** Amikor Kaya felráz benneteket, a kazetta egy pillanatra kinyílik, és kiköp magából egy levelet, majd bezárul, és ugyanúgy működik tovább, mint addig. A levelet egy bizonyos [Yger](../kanon/npc-jegyzet.md#yger-von-rhandreh-es-hopan) von Rhand'reh írta Hopannak (a szövege külön lapon: [Yger levele Hopannak](../handoutok/yger-level.md)).
 
 Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
-**A rúnák.** Fenni és Bundás éjszakai őrsége alatt a kazetta ismeretlen eredetű rúnák képét kezdi vetíteni a barlang falára. Nem tűnik veszélyesnek, inkább lenyűgözőnek, ezért Fenni nem zavarja meg a társai pihenését. A falon az egyik rúna élesebben felvillan; Fenni megjegyzi a helyét. Reggel tüzetesen átkutatjátok a barlangot, de teljesen üresnek találjátok. Ott, ahol a rúna felvillant, annak tükörképe van a sziklába vésve, és a véset ősréginek tűnik. Érdemi következtetést nem sikerült levonni.
+**A rúnák.** [Fenni](../karakterek/fenni.md) és Bundás éjszakai őrsége alatt a kazetta ismeretlen eredetű rúnák képét kezdi vetíteni a barlang falára. Nem tűnik veszélyesnek, inkább lenyűgözőnek, ezért Fenni nem zavarja meg a társai pihenését. A falon az egyik rúna élesebben felvillan; Fenni megjegyzi a helyét. Reggel tüzetesen átkutatjátok a barlangot, de teljesen üresnek találjátok. Ott, ahol a rúna felvillant, annak tükörképe van a sziklába vésve, és a véset ősréginek tűnik. Érdemi következtetést nem sikerült levonni.
 
 <div class="hm-xp-block" id="3-session-tapasztalat"><p class="hm-xp-title">Tapasztalat <span class="hm-xp-sum">+500 XP</span></p><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Megjavítjátok az oázis öntözőrendszerét</span><span class="hm-xp-n">500</span></div><div class="hm-xp-foot"><span>A csapat ezzel együtt</span><b>38 400 XP</b></div></div>
 
@@ -164,15 +164,15 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 **Időpont:** Mirtul 12., reggel
 **Helyszín:** netheri romok egy illúzió-szikla alatt, a tábor közelében
-**Kontextus:** készülődés közben feltűnik, hogy Niemeth az éjszaka vagy a reggel folyamán eltűnt. A nyomait keresve arra jutottok, hogy harcba keveredhetett, és a testét elvonszolták. Egy közeli, hatalmas illúzió-szikla mögött egy nagyon mélyre vezető létrát találtok. Haroldot megkéritek, hogy vigyázzon a kazettára és a karaván felszerelésére, ti pedig leereszkedtek a mélybe, hogy megkeressétek Niemethet.
+**Kontextus:** készülődés közben feltűnik, hogy [Niemeth](../kanon/npc-jegyzet.md#niemeth) az éjszaka vagy a reggel folyamán eltűnt. A nyomait keresve arra jutottok, hogy harcba keveredhetett, és a testét elvonszolták. Egy közeli, hatalmas illúzió-szikla mögött egy nagyon mélyre vezető létrát találtok. [Haroldot](../kanon/npc-jegyzet.md#harold) megkéritek, hogy vigyázzon a kazettára és a karaván felszerelésére, ti pedig leereszkedtek a mélybe, hogy megkeressétek Niemethet.
 
-**Az első terem.** A hosszú mászás után egy kőterembe értek. Önkívületben lévő bedinek, akik különös, pszichikus képességekkel küzdenek, és egy szintén bedin származású páncélos alak (egy blackguard) azonnal rátok támadnak. A fáklyák árnyékaiból shadow demonok bukkannak elő, és csatlakoznak a harchoz. Az erőforrásaitok nagy részének árán, de győztök.
+**Az első terem.** A hosszú mászás után egy kőterembe értek. Önkívületben lévő bedinek, akik különös, pszichikus képességekkel küzdenek, és egy szintén bedin származású páncélos alak (egy [blackguard](../kanon/bestiarium.md#blackguard)) azonnal rátok támadnak. A fáklyák árnyékaiból [shadow demonok](../kanon/bestiarium.md#shadow-demon) bukkannak elő, és csatlakoznak a harchoz. Az erőforrásaitok nagy részének árán, de győztök.
 
 **A gömbök.** A harc végén a terem két kőoltárán álló kristálygömb élénklilán felizzik. Egy netheri mythallar-hálózat részei, csak kisebbek, és valószínűleg módosítottak. Spell slotokat lehet visszanyerni belőlük, vagy le lehet szerelni őket, és nyers mágiájú „gránátként” használni (a tárolt slotszintenként 1d10 force sebzés egy 20 láb sugarú körben). A lépcső boltíve előtt közben áthatolhatatlan erőtér jelenik meg; ez időt ad egy rövid pihenőre.
 
-**A bábok.** A bedinek nem a maguk erejéből harcoltak. Olyan sebekkel is küzdöttek tovább, amelyekbe bele kellett volna halniuk, és varázsoltak, pedig a bedin harcosok nem varázsolnak. A handzsárjaik markolatát kékes idegszálak hálózzák be, amelyek a testükbe fúródtak: valaki a hálózaton keresztül marionettként rángatta őket. Mind ugyanabból a törzsből valók.
+**A [bábok](../kanon/bestiarium.md#bedin-thrallok-a-babok).** A bedinek nem a maguk erejéből harcoltak. Olyan sebekkel is küzdöttek tovább, amelyekbe bele kellett volna halniuk, és varázsoltak, pedig a bedin harcosok nem varázsolnak. A handzsárjaik markolatát kékes idegszálak hálózzák be, amelyek a testükbe fúródtak: valaki a hálózaton keresztül marionettként rángatta őket. Mind ugyanabból a törzsből valók.
 
-**Fenni felismerése.** Fenninek bevillan, honnan ismerős ez a harcmodor: **a githyanki kalózok harcolnak így.** A githyankik a mind flayerek ősi nemezisei: a népük évezredekig a rabszolgájuk volt, és a mai napig zsigerből gyűlölik és vadásszák egymást.
+**[Fenni](../karakterek/fenni.md) felismerése.** Fenninek bevillan, honnan ismerős ez a harcmodor: **a githyanki kalózok harcolnak így.** A githyankik a mind flayerek ősi nemezisei: a népük évezredekig a rabszolgájuk volt, és a mai napig zsigerből gyűlölik és vadásszák egymást.
 
 **Amit levontatok:**
 
@@ -199,53 +199,53 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 **Időpont:** Mirtul 12., a 4. session közvetlen folytatása
 **Helyszín:** az illúzió-szikla alatti netheri romok
-**Kontextus:** az erőtér elzárja a lépcsőt, Niemeth valahol lent van, a rövid pihenő után pedig ismét útnak indultok.
+**Kontextus:** az erőtér elzárja a lépcsőt, [Niemeth](../kanon/npc-jegyzet.md#niemeth) valahol lent van, a rövid pihenő után pedig ismét útnak indultok.
 
-**Az előcsarnok gömbjei.** Leszerelitek a két gömböt. Kaya közben rájön, hogy egy figyelő- és kommunikációs hálózat részei, amely pszionikus energiát is képes közvetíteni. Az egyik próba nem sikerül, de aki a gömbhöz ér, belehallgat a hálózat beszélgetésébe. Eligor ezt hallja: **„Az Éhség felfalná a jelet. Nem engedhetjük.”** A gömbökből spell slotokat nyertek vissza, és amikor mindkettő kimerül, az erőtér leomlik.
+**Az előcsarnok gömbjei.** Leszerelitek a két gömböt. [Kaya](../karakterek/kaya.md) közben rájön, hogy egy figyelő- és kommunikációs hálózat részei, amely pszionikus energiát is képes közvetíteni. Az egyik próba nem sikerül, de aki a gömbhöz ér, belehallgat a hálózat beszélgetésébe. [Eligor](../karakterek/eligor.md) ezt hallja: **„Az Éhség felfalná a jelet. Nem engedhetjük.”** A gömbökből spell slotokat nyertek vissza, és amikor mindkettő kimerül, az erőtér leomlik.
 
-**Tarik.** Az erőtér túloldaláról egy bedin nekromanta szólít meg benneteket: Tarik. Itt biztonságban beszélhettek, mondja, mert itt nincsenek szemek. Ebből azt is megértitek, hogy akik a szemeken át figyelnek, tudnak rólatok. Tarik szerint a „csápos” és a „féreg” nem a barátai, de csak ők tudják visszaadni neki a halott feleségét, Samirát, akinek a teste ott fekszik a pentagrammájában. Ha elhozzátok neki a táblát, amit keres, nem bánt benneteket, és segít. Elárulja, hogy Niemeth a műhelyben van; a barlangon nem enged át benneteket, és azt tanácsolja, kerüljétek el a gólemet és a kőlépcsőt.
+**[Tarik](../kanon/npc-jegyzet.md#tarik).** Az erőtér túloldaláról egy bedin nekromanta szólít meg benneteket: Tarik. Itt biztonságban beszélhettek, mondja, mert itt nincsenek szemek. Ebből azt is megértitek, hogy akik a szemeken át figyelnek, tudnak rólatok. Tarik szerint a „csápos” és a „féreg” nem a barátai, de csak ők tudják visszaadni neki a halott feleségét, [Samirát](../kanon/npc-jegyzet.md#samira), akinek a teste ott fekszik a pentagrammájában. Ha elhozzátok neki a táblát, amit keres, nem bánt benneteket, és segít. Elárulja, hogy Niemeth a műhelyben van; a barlangon nem enged át benneteket, és azt tanácsolja, kerüljétek el a [gólemet](../kanon/bestiarium.md#stone-golem) és a kőlépcsőt.
 
-**Nero vére.** Nero megvizsgálja a pentagrammát, és a körben megmozdul a vér. Tarik innentől csak vele foglalkozik: „A te véred… egy isten vére, akit ölni teremtettek. A féreg ígérete lehet hazugság, de a te véred nem. Egyetlen csepp a körbe, és Samira lélegezni fog.” Nero beleharap az ajkába, és a pentagrammába köp. Samira felemeli a fejét, kimondja Tarik nevét, aztán porrá omlik. Tarik: „Működik. Láttátok. Működik! Több kell. Csak egy kevéssel több!” Innen nincs tovább alku.
+**[Nero](../karakterek/nero.md) vére.** Nero megvizsgálja a pentagrammát, és a körben megmozdul a vér. Tarik innentől csak vele foglalkozik: „A te véred… egy isten vére, akit ölni teremtettek. A féreg ígérete lehet hazugság, de a te véred nem. Egyetlen csepp a körbe, és Samira lélegezni fog.” Nero beleharap az ajkába, és a pentagrammába köp. Samira felemeli a fejét, kimondja Tarik nevét, aztán porrá omlik. Tarik: „Működik. Láttátok. Működik! Több kell. Csak egy kevéssel több!” Innen nincs tovább alku.
 
-**A harc.** Bundás és Fenni szinte minden körben a földhöz szegezi Tarikot, aki így se a pentagrammáig, se kifelé nem jut el. A ghouljai közül kettő Nero Lightning Boltjától azonnal elporlad. Tarik meghal; a két páncélos őrszem a barlang bejáratát védi tovább, amíg Kaya és Kara tartja a vonalat, a többiek pedig távolról leszedik őket.
+**A harc.** Bundás és [Fenni](../karakterek/fenni.md) szinte minden körben a földhöz szegezi Tarikot, aki így se a pentagrammáig, se kifelé nem jut el. A [ghouljai](../kanon/bestiarium.md#ghoul) közül kettő Nero Lightning Boltjától azonnal elporlad. Tarik meghal; a két páncélos őrszem a barlang bejáratát védi tovább, amíg Kaya és [Kara](../karakterek/kara.md) tartja a vonalat, a többiek pedig távolról leszedik őket.
 
-**Tarik naplója.** Tarik holttestén egy napló van (a szövege külön lapon: [Tarik naplója](../handoutok/tarik-naploja.md)). Eligor elolvassa, és úgy érzi, amit a halott feleség a naplóban mond, az túl ideális: pont az, amit egy gyászoló hallani akarna.
+**[Tarik naplója](../handoutok/tarik-naploja.md).** Tarik holttestén egy napló van (a szövege külön lapon: [Tarik naplója](../handoutok/tarik-naploja.md)). Eligor elolvassa, és úgy érzi, amit a halott feleség a naplóban mond, az túl ideális: pont az, amit egy gyászoló hallani akarna.
 
 **Eligor és Nero.** Az „isteni vér” és a Nero közelében megmozduló vér után Eligor számon kéri Nerót: ez mégis mi volt? Nero kitér a válasz elől, és megígéri, hogy később elmagyarázza.
 
 **Amit levontatok:**
 
 - Sejteni kezditek, hogy valaki áll a szálak mögött.
-- Idelent ketten vannak, a „csápos” és a „féreg”, és nem ugyanazt akarják. Az elszólásaikból és a hálózat beszélgetéseiből úgy sejtitek, hogy egy illithid és egy phaerimm.
+- Idelent ketten vannak, a „csápos” és a „féreg”, és nem ugyanazt akarják. Az elszólásaikból és a hálózat beszélgetéseiből úgy sejtitek, hogy egy illithid és egy [phaerimm](../kanon/bestiarium.md#phaerimm).
 - A gömbök szemek.
 
 ### A fenevad barlangja
 
 **Helyszín:** a pentagrammás teremtől nyugatra eső barlang
 
-**A lépcsős csarnok.** Kara a falakon át sziluetteket érzékel: a barlangban sokat, a lépcsős csarnokban kettő aprót és egy nagyot. A csarnokban egy hatalmas kőgólem áll a lépcső előtt, a csarnokban két lángoló koponya lebeg ide-oda. Kara szerint a lépcső melletti fülke felirata egyfajta ó-netheri „használati protokoll”, és ha megtalálja a hozzá tartozó beállítópanelt, vissza tudja állítani a gólemet a gyári beállításaira. A koponyákhoz nem mentek közel, a déli fal mentén haladtok; azok mozognak ugyan, de nem felétek.
+**A lépcsős csarnok.** [Kara](../karakterek/kara.md) a falakon át sziluetteket érzékel: a barlangban sokat, a lépcsős csarnokban kettő aprót és egy nagyot. A csarnokban egy hatalmas kőgólem áll a lépcső előtt, a csarnokban két lángoló koponya lebeg ide-oda. Kara szerint a lépcső melletti fülke felirata egyfajta ó-netheri „használati protokoll”, és ha megtalálja a hozzá tartozó beállítópanelt, vissza tudja állítani a [gólemet](../kanon/bestiarium.md#stone-golem) a gyári beállításaira. A koponyákhoz nem mentek közel, a déli fal mentén haladtok; azok mozognak ugyan, de nem felétek.
 
-**A barlang.** Megtaláljátok a barlang másik bejáratát; Nero és Kaya a pentagrammás teremnél marad hátvédnek. Odabent szűk és sötét van, Kara még a buzogánya fényét is kioltja. A padlóból egy umber hulk ássa ki magát, és a tekintete Bundást és Eligort is megzavarja. Az egyik gubóból húsevő rovarok törnek elő, és Kara páncélja alá másznak. Eligor Heat Metalt varázsol Kara páncéljára: a bogarak is megégnek, és az umber hulk is, valahányszor Karát üti. Kara kevés HP-t veszít, és meggyógyítja magát. Az umber hulk gyakorlatilag ott hal meg, ahol kiásta magát, de előtte dühében megöl egy megkötözött bedin foglyot. A többi gubóban humanoid alakok körvonalát látjátok, de nem mertek a közelükbe menni.
+**A barlang.** Megtaláljátok a barlang másik bejáratát; [Nero](../karakterek/nero.md) és [Kaya](../karakterek/kaya.md) a pentagrammás teremnél marad hátvédnek. Odabent szűk és sötét van, Kara még a buzogánya fényét is kioltja. A padlóból egy [umber hulk](../kanon/bestiarium.md#umber-hulk) ássa ki magát, és a tekintete Bundást és [Eligort](../karakterek/eligor.md) is megzavarja. Az egyik gubóból húsevő rovarok törnek elő, és Kara páncélja alá másznak. Eligor Heat Metalt varázsol Kara páncéljára: a bogarak is megégnek, és az umber hulk is, valahányszor Karát üti. Kara kevés HP-t veszít, és meggyógyítja magát. Az umber hulk gyakorlatilag ott hal meg, ahol kiásta magát, de előtte dühében megöl egy megkötözött bedin foglyot. A többi gubóban humanoid alakok körvonalát látjátok, de nem mertek a közelükbe menni.
 
-**A foglyok.** Öten élik túl, köztük egy idős férfi. A létrához kísérik őket, és azt mondjátok nekik, várjanak Harolddal a táborban. Hálásak. Hogy miért voltak itt, azt nem kérdeztétek meg.
+**A foglyok.** Öten élik túl, köztük egy idős férfi. A létrához kísérik őket, és azt mondjátok nekik, várjanak [Harolddal](../kanon/npc-jegyzet.md#harold) a táborban. Hálásak. Hogy miért voltak itt, azt nem kérdeztétek meg.
 
 ### A belső gömbök
 
 **Helyszín:** a lépcsős csarnok és a műhelytől északra eső kis terem
 
-**A két gömb.** Leszerelitek a gólemtől és a koponyáktól délre álló gömböt, aztán a műhelytől északra eső teremben lévőt is. Az utóbbinál előbb egy súlyos rontás jön, és ezúttal semmit sem lehet hallani. Másodszorra biztosra mentek: Nero minden segítséget megkap, és tökéletesen sikerül. A gömb lekerül, Nero pedig egyetlen beszélgetésből több foszlányt is hall: **„A kis árnyékszövő nem a hold barátja. A gyászoló edény érik. A gyász jó trágya! Hmmm… Bhaal vére… Jelentsd!”** Nero belezavar a kapcsolatba, és visszafordítja a telepátiát. Még ennyit hall: **„Á! Lát minket, ő is tudja a…”**
+**A két gömb.** Leszerelitek a [gólemtől](../kanon/bestiarium.md#stone-golem) és a koponyáktól délre álló gömböt, aztán a műhelytől északra eső teremben lévőt is. Az utóbbinál előbb egy súlyos rontás jön, és ezúttal semmit sem lehet hallani. Másodszorra biztosra mentek: [Nero](../karakterek/nero.md) minden segítséget megkap, és tökéletesen sikerül. A gömb lekerül, Nero pedig egyetlen beszélgetésből több foszlányt is hall: **„A kis árnyékszövő nem a hold barátja. A gyászoló edény érik. A gyász jó trágya! Hmmm… Bhaal vére… Jelentsd!”** Nero belezavar a kapcsolatba, és visszafordítja a telepátiát. Még ennyit hall: **„Á! Lát minket, ő is tudja a…”**
 
 *Out of character: ezt csak Nero hallotta. A többieknek mindent elmondott belőle, kivéve a „Bhaal vére” részt.*
 
 **A lapok.** A gömb mellett ó-netheri nyelven írt lapok hevernek. Nero megiszik egy Potion of Comprehend Languages-t, hogy elolvassa őket (a fordítás külön lapon: [Az ó-netheri lapok fordítása](../handoutok/o-netheri-lapok.md)).
 
-**A hamis hang.** Ahogy Eligor dél felé, a műhely felé indul, Garaele hangját hallja a fejében: „Ne menj közelebb! Gyere hozzám, velem biztonságban leszel, és megbocsátok.” Eligor átlát rajta: valaki nagyon nem akarja, hogy arra menjetek.
+**A hamis hang.** Ahogy [Eligor](../karakterek/eligor.md) dél felé, a műhely felé indul, Garaele hangját hallja a fejében: „Ne menj közelebb! Gyere hozzám, velem biztonságban leszel, és megbocsátok.” Eligor átlát rajta: valaki nagyon nem akarja, hogy arra menjetek.
 
 **Ahol tartotok:**
 
 - A műhelytől északra eső teremben álltok. A varázslataitok és a Hit Dice-otok gyakorlatilag elfogytak.
 - A két belső gömb töltve nálatok van.
-- Niemeth még ellenáll, de minden pihenővel fogy az ideje.
+- [Niemeth](../kanon/npc-jegyzet.md#niemeth) még ellenáll, de minden pihenővel fogy az ideje.
 - A tervetek: hosszú pihenő, aztán dél felé, a műhelybe. A két gömböt „gránátnak” tartogatjátok.
 
 <div class="hm-xp-block" id="5-session-tapasztalat"><p class="hm-xp-title">Tapasztalat <span class="hm-xp-sum">+8 633 XP</span></p><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Leszerelitek az előcsarnok gömbjeit, és leomlik az erőtér</span><span class="hm-xp-n">1 700</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Tárgyaltok Tarikkal, és megtudjátok, hol van Niemeth</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--harc">HARC</span><span class="hm-xp-text">Legyőzitek Tarikot és az őrszemeit</span><span class="hm-xp-n">1 600</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Megszerzitek Tarik naplóját</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--harc">HARC</span><span class="hm-xp-text">Legyőzitek az umber hulkot a fenevad barlangjában</span><span class="hm-xp-n">633</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Kimentitek a foglyokat</span><span class="hm-xp-n">1 000</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Leszerelitek a két belső gömböt</span><span class="hm-xp-n">1 700</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Lefordítjátok az ó-netheri lapokat</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Átláttok a hamis hangon, amely el akar téríteni benneteket</span><span class="hm-xp-n">500</span></div><div class="hm-xp-foot"><span>A csapat ezzel együtt</span><b>51 753 XP</b></div></div>
