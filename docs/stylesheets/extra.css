@@ -495,3 +495,14 @@ body:has(.hm-pc-marker) .md-nav__link--active, body:has(.hm-pc-marker) .md-tabs_
 body:has(.hm-beast-fig) .md-typeset h2 { clear: both; }
 @media screen and (max-width: 35em) { .md-typeset .hm-beast-fig { float: none; width: 100%; max-width: none; margin: 0 0 1rem; } }
 .md-typeset .hm-xp-title { font-family: "Cormorant Garamond", serif; font-weight: 700; font-size: 1.35em; margin: 1.2em 0 0.3em; padding-top: 0.6em; border-top: 1px solid var(--hm-border); }
+/* NPC-jegyzet: helykitöltő kép annak, akivel a csapat még nem találkozott (`Kép: placeholder`) */
+.md-typeset .hm-npc-ph {
+  position: relative; display: flex; align-items: flex-end; justify-content: center;
+  aspect-ratio: 3 / 4; border-radius: 8px; overflow: hidden;
+  border: 1px dashed var(--hm-border);
+  background: radial-gradient(ellipse at 50% 35%, var(--hm-elevated), var(--hm-surface) 70%);
+  color: color-mix(in srgb, var(--hm-text-2) 35%, transparent);
+}
+.md-typeset .hm-npc-ph svg { width: 78%; height: auto; }
+.md-typeset .hm-npc-ph__q { font-family: "Cinzel", serif; font-size: 30px; font-weight: 700; fill: var(--hm-surface); }
+.md-typeset .hm-beast-fig--placeholder { width: 11rem; }

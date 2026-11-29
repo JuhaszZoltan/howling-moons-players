@@ -57,7 +57,7 @@ Az ősi phaerimmek pusztították el a hajdan hatalmas Netheril birodalmát: els
 
 ## Blackguard
 
-<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/MPMM/Blackguard.webp" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <a href="https://5e.tools/">5e.tools</a></figcaption></figure>
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/bedine-blackguard.webp" alt="" loading="lazy"></figure>
 
 *Páncélos alak, akinek a fegyverzetén és a jelenlétén is ott ül valami baljós.*
 
