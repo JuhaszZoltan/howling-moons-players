@@ -33,7 +33,7 @@ Egy karaván egy fekete adamantiumkazettát szállít Zhentil Keepbe, Anauroch s
 <details class="hm-session" markdown>
 <summary markdown="block">
 
-## 1. session {#1-session}
+## 1. session <span class="hm-session-date">(2026. 09. 27.)</span> {#1-session}
 
 <span class="hm-xp-plus">+1 400 XP</span>
 <div class="hm-xp-sbar"><div class="hm-xpbar"><span class="hm-xp-harc" style="width:6.43%"></span><span class="hm-xp-quest" style="width:3.57%"></span></div><div class="hm-xp-lbl"><span>8 → 9. szint</span><span>a 9. szintig még <b>12 600 XP</b></span></div></div>
@@ -61,7 +61,7 @@ Furcsa, kék „mágiaszívó csigák” (valójában piócák) kezdenek előmá
 <details class="hm-session" markdown>
 <summary markdown="block">
 
-## 2. session {#2-session}
+## 2. session <span class="hm-session-date">(2026. 10. 10.)</span> {#2-session}
 
 <span class="hm-xp-plus">+2 500 XP</span>
 <div class="hm-xp-sbar"><div class="hm-xpbar"><span class="hm-xp-prev" style="width:10.00%"></span><span class="hm-xp-quest" style="width:7.14%"></span><span class="hm-xp-skill" style="width:7.14%"></span><span class="hm-xp-skill" style="width:3.57%"></span></div><div class="hm-xp-lbl"><span>8 → 9. szint</span><span>a 9. szintig még <b>10 100 XP</b></span></div></div>
@@ -109,7 +109,7 @@ Eligort elf származása megvédi a mágikus altatástól. Feltűnik neki, hogy 
 <details class="hm-session" markdown>
 <summary markdown="block">
 
-## 3. session {#3-session}
+## 3. session <span class="hm-session-date">(2026. 10. 23.)</span> {#3-session}
 
 <span class="hm-xp-plus">+500 XP</span>
 <div class="hm-xp-sbar"><div class="hm-xpbar"><span class="hm-xp-prev" style="width:27.86%"></span><span class="hm-xp-skill" style="width:3.57%"></span></div><div class="hm-xp-lbl"><span>8 → 9. szint</span><span>a 9. szintig még <b>9 600 XP</b></span></div></div>
@@ -153,7 +153,7 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 <details class="hm-session" markdown>
 <summary markdown="block">
 
-## 4. session {#4-session}
+## 4. session <span class="hm-session-date">(2026. 11. 08.)</span> {#4-session}
 
 <span class="hm-xp-plus">+4 720 XP</span>
 <div class="hm-xp-sbar"><div class="hm-xpbar"><span class="hm-xp-prev" style="width:31.43%"></span><span class="hm-xp-quest" style="width:7.14%"></span><span class="hm-xp-harc" style="width:23.00%"></span><span class="hm-xp-quest" style="width:3.57%"></span></div><div class="hm-xp-lbl"><span>8 → 9. szint</span><span>a 9. szintig még <b>4 880 XP</b></span></div></div>
