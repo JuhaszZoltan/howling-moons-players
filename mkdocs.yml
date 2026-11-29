@@ -28,6 +28,7 @@ theme:
         name: Sötét mód
   features:
     - navigation.tabs
+    - navigation.indexes
     - navigation.sections
     - navigation.top
     - navigation.footer
@@ -59,10 +60,9 @@ extra_javascript:
   - javascripts/nav-dropdown.js
 
 nav:
-  - Napló:
-      - Kampánynapló: naplo/kampanynaplo.md
-      - Utazási térkép: naplo/terkep.md
-  - Karakterek:
+  - Kampánynapló: naplo/kampanynaplo.md
+  - Játékos karakterek:
+      - karakterek/index.md
       - Eligor: karakterek/eligor.md
       - Fenni: karakterek/fenni.md
       - Kara: karakterek/kara.md
@@ -72,6 +72,7 @@ nav:
       - Forgotten Realms: kanon/forgotten-realms.md
       - Spelljammer: kanon/spelljammer.md
       - Sewer Rats Story: kanon/sewer-rats-story.md
+      - Térkép: naplo/terkep.md
   - Handoutok:
       - Yger levele Hopannak: handoutok/yger-level.md
       - Tarik naplója: handoutok/tarik-naploja.md

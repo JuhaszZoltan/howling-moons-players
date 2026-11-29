@@ -12,7 +12,12 @@ Egy karaván egy fekete adamantiumkazettát szállít Zhentil Keepbe, Anauroch s
 
 ---
 
-## 1. session
+<details class="hm-session" markdown>
+<summary markdown="block">
+
+## 1. session {#1-session}
+
+</summary>
 
 **Időpont:** 1501 DR, Mirtul 10.
 **Helyszín:** Anauroch, sivatagi karavántábor
@@ -28,7 +33,14 @@ Furcsa, kék „mágiaszívó csigák” (valójában piócák) kezdenek előmá
 
 ---
 
-## 2. session
+</details>
+
+<details class="hm-session" markdown>
+<summary markdown="block">
+
+## 2. session {#2-session}
+
+</summary>
 
 ### Az agávéfarm
 
@@ -64,7 +76,14 @@ Eligort elf származása megvédi a mágikus altatástól. Feltűnik neki, hogy 
 
 ---
 
-## 3. session
+</details>
+
+<details class="hm-session" markdown>
+<summary markdown="block">
+
+## 3. session {#3-session}
+
+</summary>
 
 ### Vuerthyl, 2. rész
 
@@ -96,7 +115,14 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 ---
 
-## 4. session
+</details>
+
+<details class="hm-session" markdown>
+<summary markdown="block">
+
+## 4. session {#4-session}
+
+</summary>
 
 ### A mélybe vezető létra
 
@@ -119,7 +145,14 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 ---
 
-## 5. session
+</details>
+
+<details class="hm-session" open markdown>
+<summary markdown="block">
+
+## 5. session <span class="hm-session-date">(2026. 11. 28.)</span> {#5-session}
+
+</summary>
 
 ### Az erőtér túloldalán
 
@@ -173,3 +206,6 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 - A tervetek: hosszú pihenő, aztán dél felé, a műhelybe. A két gömböt „gránátnak” tartogatjátok.
 
 ---
+
+</details>
+

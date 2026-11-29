@@ -305,3 +305,105 @@
 
 /* Handoutok: a szögletes zárójeles hozzáfűzések (fordítói találgatás, olvashatatlan részek) eltérő színnel */
 .md-typeset .hm-handout .hm-note { color: var(--hm-handout-note); }
+
+/* Kampánynapló: sessionönként összecsukható blokkok, a cím mellett a valódi dátum */
+.md-typeset details.hm-session {
+  border: 1px solid var(--hm-border);
+  border-left: 3px solid var(--hm-accent);
+  border-radius: 6px;
+  background: var(--hm-surface);
+  box-shadow: none;
+  font-size: inherit;
+  margin: 1.2em 0;
+  padding: 0 1.2rem;
+}
+.md-typeset details.hm-session > summary {
+  background: transparent;
+  border: 0;
+  margin: 0 -1.2rem;
+  padding: 0.7rem 2.6rem 0.7rem 1.2rem;
+  font-weight: inherit;
+  cursor: pointer;
+}
+.md-typeset details.hm-session > summary::before { display: none; }
+.md-typeset details.hm-session > summary::after {
+  background-color: var(--hm-text-2);
+  top: 50%;
+  transform: translateY(-50%) rotate(0deg);
+  right: 1rem;
+}
+.md-typeset details.hm-session[open] > summary::after { transform: translateY(-50%) rotate(90deg); }
+.md-typeset details.hm-session > summary h2 { margin: 0; display: inline; }
+.md-typeset details.hm-session > summary:hover h2 { color: var(--hm-accent); }
+.md-typeset details.hm-session[open] > summary { border-bottom: 1px solid var(--hm-border); margin-bottom: 0.6em; }
+.md-typeset details.hm-session > :last-child { margin-bottom: 1.2em; }
+.md-typeset .hm-session-date {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.5em;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--hm-text-2);
+  vertical-align: middle;
+  margin-left: 0.4em;
+}
+
+/* Játékos karakterek: kártyák portréval, karakterenként az ikonkészlet színeivel (--pc-a kaszt, --pc-b faj) */
+.md-content__inner:has(.hm-pc-grid) { max-width: 72rem; }
+.md-typeset .hm-pc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14.5rem, 1fr));
+  gap: 1.2rem;
+  margin-top: 1.5em;
+}
+.md-typeset a.hm-pc-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--hm-surface);
+  background-image: linear-gradient(180deg, color-mix(in srgb, var(--pc-a) 16%, transparent), transparent 60%);
+  border: 1px solid color-mix(in srgb, var(--pc-a) 55%, var(--hm-border));
+  border-radius: 10px;
+  color: var(--hm-text);
+  transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+}
+.md-typeset a.hm-pc-card:hover, .md-typeset a.hm-pc-card:focus-visible {
+  transform: translateY(-3px);
+  border-color: var(--pc-a);
+  box-shadow: 0 6px 22px color-mix(in srgb, var(--pc-a) 35%, transparent);
+  color: var(--hm-text);
+}
+.hm-pc-card__img {
+  display: block;
+  aspect-ratio: 1 / 1;
+  border-bottom: 4px solid transparent;
+  border-image: linear-gradient(90deg, var(--pc-a), var(--pc-b)) 1;
+  background: var(--hm-elevated);
+}
+.md-typeset .hm-pc-card__img img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+.hm-pc-card__body { display: flex; flex-direction: column; gap: 0.25rem; padding: 0.9rem 1.1rem 1.1rem; flex: 1; }
+.hm-pc-card__name {
+  font-family: "Cinzel", serif;
+  font-weight: 700;
+  font-size: 1.45rem;
+  line-height: 1.2;
+  color: color-mix(in srgb, var(--pc-a) 45%, var(--hm-text));
+}
+.hm-pc-card__class { font-weight: 600; font-size: 0.85rem; color: color-mix(in srgb, var(--pc-a) 35%, var(--hm-text)); }
+.hm-pc-card__meta { font-size: 0.78rem; color: color-mix(in srgb, var(--pc-b) 35%, var(--hm-text-2)); }
+.hm-pc-card__tag { font-family: "Spectral", serif; font-style: italic; font-size: 0.85rem; color: var(--hm-text-2); line-height: 1.45; margin-top: 0.3rem; }
+.hm-pc-card__stats { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: auto; padding-top: 0.7rem; }
+.hm-pc-card__stats > span {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--pc-b) 60%, var(--hm-border));
+  background: color-mix(in srgb, var(--pc-b) 14%, transparent);
+}
+.hm-pc-card__stats b { color: var(--hm-text-2); font-weight: 600; margin-right: 0.2em; }
+@media screen and (max-width: 30em) {
+  .md-typeset .hm-pc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem; }
+  .hm-pc-card__body { padding: 0.6rem 0.7rem 0.8rem; }
+  .hm-pc-card__name { font-size: 1.1rem; }
+  .hm-pc-card__tag { display: none; }
+}
