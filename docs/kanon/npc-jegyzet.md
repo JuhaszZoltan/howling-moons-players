@@ -7,6 +7,144 @@ hide:
 
 # NPC-jegyzet
 
-A fontosabb szereplők, akikkel a csapat eddig találkozott.
+> Akikkel a csapat eddig találkozott, vagy akikről hallott. Csak az szerepel itt, amit a karakterek tudnak róluk; ami ennél több, azt még ki kell derítenetek. A sorrend: a karaván, Vuerthyl, az út, a romok, végül akiket csak hírből vagy levélből ismertek.
 
-*Hamarosan.*
+---
+
+## Mirt
+
+**A megbízó.** Mirt, akit „the Merciless” néven is ismernek, a Spelljammer Academy vezetője. Ő rendelte el a fedett műveletet: egy háromszekeres „kereskedőkaravánt” kell kísérni a Kardpartról Zhentil Keepbe. A rakomány álca, valójában a fekete adamantiumkazettát kell eljuttatni az Erődbe.
+
+- Teleportálni nem lehet, és bejegyzett hadihajón sem vihetitek, mert az Academy tele lehet kémekkel. Ezért visz egy kicsi, megbízható csapat, gyalogszerrel.
+- A kazetta nyolc éve porosodott az Academy raktárában. Senki sem tudja, mi van benne, és kulcsot sem sikerült hozzá csinálni.
+- A címzettet nem árulta el: „ha odaértek, keresni fognak benneteket”.
+
+---
+
+## Harold
+
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/npc/harold.webp" alt="" loading="lazy"></figure>
+
+**A karavánmester.** Ötvenes évei közepén járó cormyri veterán harcos. Húszas évei végéig egy Purple Dragon Knight fegyverhordozója volt, de nem tette le az esküt, mert megnősült. Utána városőr és karavánvédelmi headman lett, ma az Academy kiképzőtisztje. Ott nem veszik túl komolyan, mert éles háborús tapasztalata nincs, de tizenvalahány évig kísért karavánokat, és ért hozzá.
+
+- Fennivel és Niemethtel hónapok óta úton van.
+- Az 1. sessionben a csapattal együtt harcolt a phaerimm ellen.
+- Most fent vár a táborban a kazettával és a karaván felszerelésével, és vele vannak a romokból kimentett foglyok is.
+
+---
+
+## Niemeth
+
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/npc/niemeth.webp" alt="" loading="lazy"></figure>
+
+**Az Academy ügynöke.** Fiatalos, csinos forest gnome nő. Körülbelül egy évvel Fenni előtt kezdett az Academyn, és négy évig tartalékos, alvó ügynök volt. Egy illithid nautiloiddal vívott ütközetben komoly pszichikus sokk érte, utána szabadságra ment, és csak pár hete tért vissza. Sok kitüntetése van.
+
+- **Shadow dancer.** Az árnyékok között lép egyik helyről a másikra, árnyékból idézett késekkel harcol, ismeri a Darkness varázslatot, és egy Mage Armorhoz hasonló árnyékpáncélt is használ. Ezt az 1. session harcában láttátok.
+- A mágiaszívó piócák láttán látványosan kiborult, de nem beszélt róla.
+- Mirtul 12-én reggel egyedül ment félre, és elrabolták. Tarik szerint a műhelyben van. Még ellenáll, de minden pihenővel fogy az ideje.
+
+---
+
+## Barat
+
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/npc/barat.webp" alt="" loading="lazy"></figure>
+
+**A hótigris.** Állítólag druida, de a nap huszonnégy órájában hótigris alakjában van. Kicsit „kattos”, de a hűsége Mirt iránt megkérdőjelezhetetlen, és állítólag az Academy alapítása óta ott van.
+
+- Az 1. session előtt pár nappal „elment vadászni vagy felderíteni”, és azóta sem került elő.
+
+---
+
+## A hídvámos fiú
+
+**Az agávéfarmon.** Suhanc fiú, látszólag shade és bedin keverék. Vámot szedett a „karavántól” a szakadékhídért, amelyet az apja épített. Kifizettétek a nevetségesen alacsony összeget, és a farmon feltöltöttétek a vízkészleteteket.
+
+---
+
+## Urgran
+
+**Vuerthyl.** Ork csapos, veterán katona. Készségesen beszélget, és itatja az utazókat.
+
+---
+
+## Annabel
+
+**Vuerthyl.** Zhent felderítő. Hallottátok, ahogy phaerimm-támadásokról és komoly emberveszteségekről számol be az ott állomásozó katonáknak. Beszéltetek is vele: csapatot gyűjt egy tárgy visszaszerzésére.
+
+---
+
+## Larry
+
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/npc/larry.webp" alt="" loading="lazy"></figure>
+
+**Vuerthyl.** Lebegő, kristályszemű koponya. Állandóan fecseg, roppant idegesítő, és semmi haszna. A netheri romok alatt találták, azóta a helyőrségen van; a zhentek már átnéznek rajta. A 3. session napján egész nap nem láttátok, de nem is hiányzott különösebben.
+
+---
+
+## Eucolon
+
+**Vuerthyl helyőrségének parancsnoka.** Transmuter varázsló: kopasz, alacsony, randa arcú, diplomatikus, de ellentmondást nem tűrő. Egy társával követelte, hogy átvizsgálhassa a szállítmányt; a társa divination varázslatot próbált a kazettán, de a mágia visszapattant, és eszméletét vesztette. Eucolon faggatózott, de nem kapott érdemi választ. Megtiltotta, hogy a kazettát a katonák közelében tartsátok, ezért éjszakára le kellett vinnetek a tömlöcbe.
+
+---
+
+## A vuerthyli illithid
+
+**A tömlöc rabja.** Láncra vert mind flayer. A börtönőr szerint a fején lévő szerkezet gátolja a pszionikus képességeit és az érzékelését; nem táplálkozik, de a szerkezet mágiája életben tartja. Kara szerint a szerkezet hibás, és meg tudná javítani; Kaya nem értett vele egyet.
+
+- Az éjszaka közepén mindenkit mély álomba küldött Nerón kívül, és Nerót telepatikusan megszólította. Eligort az elf származása megvédte az altatástól; észrevette, hogy valami nincs rendben, és megszakította a beszélgetést. Nero nem osztott meg vele részleteket.
+- Az illithid azt mondta Nerónak, hogy „a Hatalmasnak lelke van és szabad akarata”, és amikor eljön az idő, ezt tartsa szem előtt. Azt is, hogy ő már nem része a hive mindnak, amely sok száz éve küldte Torilra, hogy előkészítsen valamit; ő inkább figyelmeztetni akarja Nerót.
+
+*Out of character: a beszélgetést mindannyian hallottátok, de a karakterek közül csak Nero tudja, mi hangzott el.*
+
+---
+
+## Ailanthis
+
+**Csak hírből.** A börtönőr és Larry pletykái szerint nekromanta, az enklávé varázslója. Kísérleteket végez az illithiden, ezért nem engedi kivégezni. Nem találkoztatok vele.
+
+---
+
+## Purmezoth
+
+**Vuerthyl, a varázslók háza.** Ősöreg férfi ember, súlyos bronzmedált visel a nyakában. Nero és Kaya az enklávé varázslóinak szállása előcsarnokában találkozott vele. Nem engedte őket kutakodni, de az épület bizonyos jellegzetességei miatt Nero azt kezdte sejteni, hogy mostanában valami nincs rendjén a Zhentarimmal.
+
+---
+
+## A ketrecbe zárt bedin
+
+**Vuerthyl, a keleti kapu.** Egy ketrecbe zárt bedin; állítólag kémkedett, ezért zárták be. Megitattátok, de nem ártottátok bele magatokat az ügybe.
+
+---
+
+## Tarik
+
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/npc/tarik.webp" alt="" loading="lazy"></figure>
+
+**Bedin nekromanta a romok alatt.** Az erőtér túloldaláról szólított meg benneteket. Azt mondta, ott biztonságban beszélhettek, mert ott nincsenek szemek. A „csápos” és a „féreg” nem a barátai, de csak ők tudják visszaadni neki a halott feleségét, Samirát. Ha elhozzátok neki a táblát, amelyet keres, nem bánt benneteket, és segít.
+
+- Nero vérétől Samira egy pillanatra felemelte a fejét, kimondta Tarik nevét, aztán porrá omlott. Tarik több vért akart, és harc lett belőle.
+- **Tarik meghalt.** A naplója a csapatnál van (lásd a handoutot). Eligor úgy érzi, amit a halott feleség a naplóban mond, az túl ideális: pont az, amit egy gyászoló hallani akarna.
+
+---
+
+## Samira
+
+**Tarik halott felesége.** A teste Tarik pentagrammájában feküdt. Egyetlen pillanatra megmozdult, kimondta Tarik nevét a saját hangján, aztán porrá omlott.
+
+---
+
+## A kimentett foglyok
+
+**A fenevad barlangja.** Megkötözött bedinek a barlangban. Az umber hulk egyiküket megölte; öten élték túl, köztük egy idős férfi. A létrához kísértétek őket, és azt mondtátok nekik, hogy Harolddal várjanak a táborban. Hálásak. Hogy miért voltak ott, azt nem kérdeztétek meg.
+
+---
+
+## A „csápos” és a „féreg”
+
+**A romok urai, akiket még nem láttatok.** Tarik így nevezte őket. A gömbök hálózatán át hallott beszélgetésekből és az elszólásokból úgy sejtitek, hogy a „csápos” egy illithid, a „féreg” (vagy „az Éhség”) pedig egy phaerimm, és nem ugyanazt akarják. A gömbök a szemeik. Valaki közülük tud rólatok: „Á! Lát minket…” Amikor Eligor a műhely felé indult, egy hamis hang Garaele hangján próbálta eltéríteni.
+
+---
+
+## Yger von Rhand'reh és Hopan
+
+**Csak a levélből.** Az időugrás után a kazetta egy pillanatra kinyílt, és kiköpött magából egy levelet, amelyet egy bizonyos Yger von Rhand'reh írt Hopannak (lásd a handoutot). Egyiküket sem ismeritek.
