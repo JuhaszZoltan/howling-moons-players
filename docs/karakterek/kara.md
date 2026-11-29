@@ -30,7 +30,7 @@
 | **AC** | 21 |
 | **Initiative** | +0 |
 | **HP** | 75 (Hit Dice: 8d8) |
-| **Speed** | 30 ft. (Mithral Plate: nincs STR-követelmény) |
+| **Speed** | 30 ft. (Mithral Plate; STR 15-tel sima Plate-ben is 30 ft.) |
 | **Proficiency Bonus** | +3 |
 | **Spellcasting** | WIS, spell save DC 13 |
 | **Senses** | Darkvision 120 ft.; Passive Perception 12 |
@@ -39,12 +39,12 @@
 
 | | Score | Mod | Save |
 | --- | --- | --- | --- |
-| STR | 14 | +2 | +2 |
+| STR | 15 | +2 | +2 |
 | DEX | 10 | +0 | +0 |
 | CON | 16 | +3 | +3 |
 | INT | 10 | +0 | +0 |
 | WIS | 15 | +2 | +5 ● |
-| CHA | 11 | +0 | +3 ● |
+| CHA | 10 | +0 | +3 ● |
 
 ● = jártas (proficient), ●● = expertise, ½ = Jack of All Trades
 
