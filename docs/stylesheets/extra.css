@@ -14,6 +14,7 @@
   --hm-handout-bg: #1E1B16;
   --hm-handout-text: #EDE4D3;
   --hm-handout-border: #9E7B43;
+  --hm-handout-note: #8FBCCB;
 
   --md-hue: 225;
   --md-default-bg-color: var(--hm-bg);
@@ -45,6 +46,7 @@
   --hm-handout-bg: #EDE3CE;
   --hm-handout-text: #1A2238;
   --hm-handout-border: #B8A482;
+  --hm-handout-note: #2E6275;
 
   --md-default-bg-color: var(--hm-bg);
   --md-default-fg-color: var(--hm-text);
@@ -300,3 +302,6 @@
 
 /* Későbbi úti állomás a térképen (pl. Oasis of Vipers) */
 .hm-marker--later { background: rgba(236, 232, 223, 0.35); border: 2px dotted #1A2238; }
+
+/* Handoutok: a szögletes zárójeles hozzáfűzések (fordítói találgatás, olvashatatlan részek) eltérő színnel */
+.md-typeset .hm-handout .hm-note { color: var(--hm-handout-note); }
