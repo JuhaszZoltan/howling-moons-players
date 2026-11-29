@@ -3,7 +3,7 @@
 <span class="hm-pc-marker" data-pc="eligor" hidden></span>
 
 
-> A játékos saját szövege. Javítva: helyesírás, elírások. Átszerkesztve: fejezetekre és alcímekre tagolva, a bekezdések rendezve. Tartalmilag nem változott.
+> A játékos saját szövege. Javítva: helyesírás, elírások. Átszerkesztve: fejezetekre és alcímekre tagolva, a bekezdések rendezve. A nyelvezet finomítva: néhány nehézkes mondat simítva. Tartalmilag nem változott.
 
 ---
 
@@ -13,13 +13,13 @@
 
 Odakint már pirkadt, amikor rémálomból riadva felébredt. Összeszedte magát, és lement a társalgóba, amely a Vadkan fogadó közösségi tere és egyben étkezdéje is volt. Elfogyasztotta a reggelijét, és mivel a társa nem csatlakozott hozzá, felkereste a szobájában, hogy emlékeztesse: ideje lenne továbbállni, mert már így is későre járt. Ám a szobában a nagybátyja meggyilkolt holttestét találta…
 
-A hirtelen érkező sokk, majd a gyász és a harag elködösítette az elméjét, és sorra eszébe juttatta a múltban együtt töltött időt, és mindazt, ami a közös útjuk során és előtte történt vele…
+A hirtelen sokk, majd a gyász és a harag elködösítette az elméjét, és sorra felidézte benne a közösen töltött időt, és mindazt, ami a közös útjuk során és előtte történt vele…
 
 ### Származás
 
-Édesanyja, Arabel, a Cormareil-ház leszármazottja volt. Ahogy az lenni szokott, a lány születése napján már megvolt a jövendőbelije, politikai érdekek alapján. Akkor még senki sem tudhatta, hogy az ifjú hölgy élete egészen másként alakul majd.
+Édesanyja, Arabel, a Cormaeril-ház leszármazottja volt. Ahogy az lenni szokott, a lány születése napján már megvolt a jövendőbelije, politikai érdekek alapján. Akkor még senki sem tudhatta, hogy az ifjú hölgy élete egészen másként alakul majd.
 
-Ahogy teltek az évek, a kislány felcseperedett, és felkeltette egy kalandozó érdeklődését. A kalandozó egy este elcsábította a naiv lányt, és együtt töltötték az éjszakát. A lány akkor még nem tudta, mekkora bajt csinált: csak később derült ki, hogy állapotos lett. A család becsületén esett foltot valahogy tisztára kellett mosni. A tervezett esküvő meghiúsult, a lányt pedig egy Arabeltől távoli kisváros rangban nála jóval csekélyebb, éppen megözvegyült urához, **Crawlow Sabranhoz**, Priapurl urához adták feleségül.
+Ahogy teltek az évek, a kislány felcseperedett, és felkeltette egy kalandozó érdeklődését. A kalandozó egy este elcsábította a naiv lányt, és együtt töltötték az éjszakát. A lány akkor még nem tudta, mekkora bajt csinált: csak később derült ki, hogy állapotos lett. A család becsületén esett foltot valahogy tisztára kellett mosni. A tervezett esküvő meghiúsult, a lányt pedig egy távoli kisváros, Priapurl rangban nála jóval csekélyebb, nemrég megözvegyült urához, **Crawlow Sabranhoz** adták feleségül.
 
 Sabran előző felesége a fia születésébe halt bele. Az újdonsült feleség ezt a fiút is gondjaiba vette, a sajátjaként szerette és nevelte sokáig, és semmiben sem kellett nélkülöznie.
 
@@ -35,13 +35,13 @@ Az öreg nemes és a vér szerinti fia gyakran járt el több napra vadászni. E
 
 ### Távozás Aurellel
 
-Évek teltek el, és nevelőapja szemét is egyre jobban szúrta az élvhajhász, haszontalan életmód. Édesanyja lebetegedett, és nem volt már sok hátra neki. Ekkor találkozott Eligor ismét a nagybátyjával, **Aurellel**, aki kalandozóként tengette napjait, és a nővéréhez érkezett látogatóba. A kór gyorsan elvitte az anyját, a nagybátyja pedig segítő kezet nyújtott: felajánlotta, hogy ha akarja, vele tarthat.
+Évek teltek el, és nevelőapja szemét is egyre jobban szúrta Eligor élvhajhász, haszontalan életmódja. Édesanyja lebetegedett, és nem volt már sok hátra neki. Ekkor találkozott Eligor ismét a nagybátyjával, **Aurellel**, aki kalandozóként tengette napjait, és a nővéréhez érkezett látogatóba. A kór gyorsan elvitte az anyját, a nagybátyja pedig segítő kezet nyújtott: felajánlotta, hogy ha akarja, vele tarthat.
 
 Elia ekkorra már terhes volt. Eligor nem akarta megvárni, hogy a gyermek kire hasonlít majd jobban, ezért elbúcsúzott a családtól, és a nagybátyjával tartott.
 
 ### Mester és tanítvány
 
-Itt kezdődött a közös utazásuk a mesterével, utolsó általa ismert élő vérrokonával. Az út során rájött, mennyire hasonló beállítottságúak ő és a nagybátyja. Aurel több hangszeren is megtanította játszani, és az énektudását is segített csiszolni. Amit csak tudott, igyekezett eltanulni tőle.
+Így kezdődött közös útja a mesterével, az utolsó élő vérrokonával, akiről tudott. Az út során rájött, mennyire hasonló beállítottságúak ő és a nagybátyja. Aurel több hangszeren is megtanította játszani, és az énektudását is segített csiszolni. Amit csak tudott, igyekezett eltanulni tőle.
 
 Egyik este, egy fogadóban, ahol már több napja megszálltak, a mestere két fiatal, gyönyörű kalandozó hölggyel múlatta az időt. Eligor arra kérte Aurelt, hogy álljanak tovább, mert már sokat időztek ott, és rossz érzése volt a két nővel kapcsolatban: úgyszólván túl könnyen mentek velük a dolgok. Lefekvés előtt a mestere ezekkel a szavakkal nyugtatta az idegeskedő tanítványát:
 
@@ -53,7 +53,7 @@ Ezek voltak az utolsó szavai.
 
 A városőrök nem tudtak érdemi információt adni a hölgyekről, nem ismerték őket. Szerintük személyes ügy állhatott a gyilkosság mögött, mert semmilyen értéket nem vittek el.
 
-A temetés után Eligor magához vette a nagybátyja megmaradt holmiját, és elhatározta, hogy bármibe kerül is, megkeresi a két nőt, és kérdőre vonja őket. Jól tudta, hogy a nagybátyjának rengeteg ellensége volt, és azt is, hogy ő maga is szert tett már jó néhány dühös férjre, többek között a tulajdon mostohatestvére haragjára.
+A temetés után Eligor magához vette a nagybátyja megmaradt holmiját, és elhatározta, hogy bármibe kerül is, megkeresi a két nőt, és kérdőre vonja őket. Jól tudta, hogy a nagybátyjának rengeteg ellensége volt, és azt is, hogy ő maga is magára haragított már jó néhány férjet, köztük a tulajdon mostohatestvérét.
 
 Eleinte nehezen viselte a magányt és az egyedül kóborlást, de később rájött: bármennyire hasonlított is a nagybátyjára, ő mindig más volt, és más is marad. Ekkor ébredt rá, hogy mindig is egyedül volt: kívülálló, fattyú. Mostanra viszont már nem érdekelte, mit gondol róla a világ. Rájött, hogy nem neki kell megfelelnie a világnak: bőven elég, ha a világ megfelel neki…
 
@@ -63,7 +63,7 @@ Eleinte nehezen viselte a magányt és az egyedül kóborlást, de később ráj
 
 ### Úton Gundrenhez
 
-Folytatta hát a megkezdett utat, a nagybátyja egy barátjának kérésére: ez a barát nem sokkal korábban levélben kérte Aurelt, hogy siessen Neverwinterbe, és segítsen neki egy bizonyos ügyben. Eligor úgy érezte, ha segíteni nem is biztos, hogy tud, egy régi barát megérdemli, hogy megtudja egykori bajtársa halálát. Útnak indult hát, hogy találkozzon a törp kereskedővel, **Gundrennel**.
+Folytatta hát a megkezdett utat. A nagybátyja egyik barátja nem sokkal korábban levélben kérte Aurelt, hogy siessen Neverwinterbe, és segítsen neki egy bizonyos ügyben. Eligor úgy érezte, ha segíteni nem is biztos, hogy tud, egy régi barát megérdemli, hogy megtudja egykori bajtársa halálát. Útnak indult hát, hogy találkozzon a törp kereskedővel, **Gundrennel**.
 
 ### Phandalin
 
@@ -71,7 +71,7 @@ Phandalin közelében goblinok támadták meg újdonsült csapatát, és későb
 
 Ezután Gundren megsegítésére igyekeztek, de elkéstek: ekkor már nem a goblinerődben tartották fogva. Az erőd elfoglalásáért vívott harc kis híján hatalmas árat követelt, de a kalandozók túlélték a várban ért támadásokat.
 
-Megtudták, hogy Gundren pontosan ismeri Phandalin legendás elveszett bányájának helyét, ezért kért segítséget, és ezért akarhatták elrabolni. A bánya helyét viszont ők maguk még nem ismerték. Ezért a helyi papnő, **Garaele** segítségével egy sikító szellemtől (banshee) tudták meg a bánya bejáratát. Eligort módfelett bosszantotta, hogy ezzel cserben hagyták a Hárfás papnőt, és feltett szándéka volt, hogy ezt később helyrehozza.
+Megtudták, hogy Gundren pontosan ismeri Phandalin legendás elveszett bányájának helyét, ezért kért segítséget, és ezért akarhatták elrabolni. A bánya helyét viszont ők maguk még nem ismerték. Végül a helyi papnő, **Garaele** segítségével egy sikító szellemtől (banshee) tudták meg a bánya bejáratát. Eligort módfelett bosszantotta, hogy ezzel cserben hagyták a Hárfás papnőt, és feltett szándéka volt, hogy ezt később helyrehozza.
 
 ### A bánya és Tresendar-udvarház
 
@@ -91,7 +91,7 @@ Eligor pár évet a városkában töltött, és élvezte az életet, hiszen igen
 
 ### Az első találkozás a két nővel
 
-Útja során egy fogadóban két gyönyörű fiatal hölggyel futott össze, akik feltűnően nagy érdeklődést mutattak iránta. Ő éppen rossz hangulatban volt, és nem igazán vágyott társaságra. A korábbi tapasztalatai miatt, a nagybátyja halálára emlékezve, óvatosan kezelte a helyzetet: összemelegedett ugyan a hölgyekkel, de az óvatosságának hála elkerülte a halálos befejezést. A hölgyeket nagyon érdekelték a Phandalinban történt események, és a könyv is, amelyet Garaele keresett.
+Útja során egy fogadóban két gyönyörű fiatal hölggyel futott össze, akik feltűnően nagy érdeklődést mutattak iránta. Ő éppen rossz hangulatban volt, és nem igazán vágyott társaságra. A nagybátyja halálára emlékezve óvatos maradt: összemelegedett ugyan a hölgyekkel, de elkerülte a halálos befejezést. A hölgyeket nagyon érdekelték a Phandalinban történt események, és a könyv is, amelyet Garaele keresett.
 
 ### Csatlakozás a Hárfásokhoz
 
@@ -109,7 +109,7 @@ Közel két évnyi vándorlás és keresés után a Hárfásoktól információt
 
 ### A második találkozás: az alakváltók
 
-Később, Tymorának hála vagy sem, újra összefutott a két hölggyel, akik a korábbihoz hasonló módon próbáltak információt kiszedni belőle. Ezúttal nem volt rest belemenni a játékukba, de titokban a társai segítségét kérte. Így sikerült elkapniuk a két **alakváltót**, és a társai segítségével kifaggatniuk őket. A két jövevény az életét féltve inkább beszélt: elmondták, hogy egy bizonyos varázslónak dolgoznak, és a könyvet keresik, de többet ők sem tudtak.
+Később, Tymorának hála vagy sem, újra összefutott a két hölggyel, akik a korábbihoz hasonló módon próbáltak információt kiszedni belőle. Ezúttal nem volt rest belemenni a játékukba, de titokban a társai segítségét kérte. Így sikerült elkapniuk a két **alakváltót**, és kifaggatniuk őket. A két jövevény az életét féltve inkább beszélt: elmondták, hogy egy bizonyos varázslónak dolgoznak, és a könyvet keresik, de többet ők sem tudtak.
 
 Eligor bosszút akart állni a két alakváltón, de a társai ezt nem engedték. Megértették az érzéseit, de szerintük a törvénynek kellett ítélkeznie felettük. Aznap este komolyan összevesztek. Ennek hatására Eligor alaposan felöntött a garatra, és senki társaságára nem vágyott. Az éjszaka folyamán azonban Garaele meglátogatta, vagy legalábbis ilyen emlékfoszlányok maradtak meg Eligor elméjében: megköszönte az eddigi segítségét, és elbúcsúzott tőle.
 
@@ -119,7 +119,7 @@ Reggel, amikor felébredt, sehol sem találta a bajtársait. Utánuk indult, miv
 
 A lich testének elpusztítása nagy áldozatokkal járt: egyedül Eligor és a papnő élte túl. A sebeik azonban olyan súlyosak voltak, hogy a papnő megmaradt erejéből csak egyiküket tudta megmenteni, és Eligort mentette meg, a saját élete árán.
 
-Utolsó szavai a bárdhoz azok voltak, hogy megbocsátott neki, sőt nagyon megkedvelte, és vele képzelte el a jövőt, de a szerencséjük csak eddig engedte őket együtt. Megkérte, hogy vigye vissza a könyvet, éljen, sose felejtse el, hogy a szíve mélyén jó ember, és engedje őt elmenni…
+Utolsó szavaival elmondta a bárdnak, hogy megbocsátott neki, sőt nagyon megkedvelte, és vele képzelte el a jövőt, de a szerencséjük csak eddig engedte őket együtt. Megkérte, hogy vigye vissza a könyvet, éljen, sose felejtse el, hogy a szíve mélyén jó ember, és engedje őt elmenni…
 
 ### Gyász
 
@@ -129,7 +129,7 @@ Eligor megsiratta a társait, és teljesítette a papnő utolsó kérését. A H
 
 ### Búcsú Phandalintól
 
-Még visszatért Phandalinba. Ez idő alatt a nemesi ház már újjáépült, de nem időzött ott sokat. Tanulva a korábbi hibáiból elbúcsúzott a kényelemtől és Phandalintól is, és útnak indult: hogy jóvátegye korábbi hibáit, méltó legyen az életre, amelyet ajándékba kapott a szerelmétől, és hogy valahol megnyugvást találjon…
+Még egyszer visszatért Phandalinba. A nemesi ház addigra újjáépült, de nem időzött ott sokáig. Tanulva a korábbi hibáiból elbúcsúzott a kényelemtől és Phandalintól is, és útnak indult: hogy jóvátegye korábbi hibáit, méltó legyen az életre, amelyet ajándékba kapott a szerelmétől, és hogy valahol megnyugvást találjon…
 
 
 ---

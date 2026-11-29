@@ -40,9 +40,13 @@ Egy karaván egy fekete adamantiumkazettát szállít Zhentil Keepbe, Anauroch s
 
 </summary>
 
-**Időpont:** 1501 DR, Mirtul 10.
-**Helyszín:** Anauroch, sivatagi karavántábor
+<div class="hm-meta" markdown>
+
+**Időpont:** 1501 DR, Mirtul 10.  
+**Helyszín:** Anauroch, sivatagi karavántábor  
 **Kontextus:** a csapat, [Niemeth](../kanon/npc-jegyzet.md#niemeth) és [Harold](../kanon/npc-jegyzet.md#harold) éppen tábort ver, nappal: mióta a karaván a sivatagban van, mindennaposak a mágiaviharok, amelyekben a mágia kiszámíthatatlanul működik ([Nero](../karakterek/nero.md) varázslatai kivételével), a kazetta pedig ilyenkor egyszerűen nem mozdul tovább. [Baratot](../kanon/npc-jegyzet.md#barat) napok óta nem látták; állítólag elment vadászni vagy felderíteni.
+
+</div>
 
 ### A phaerimm támadása
 Furcsa, kék „[mágiaszívó csigák](../kanon/bestiarium.md#spell-leech)” (valójában piócák) kezdenek előmászni mindenhonnan, majd a semmiből egy [phaerimm](../kanon/bestiarium.md#phaerimm) támad a táborra. A csapat legyőzi.
@@ -70,16 +74,24 @@ Furcsa, kék „[mágiaszívó csigák](../kanon/bestiarium.md#spell-leech)” (
 
 ### Az agávéfarm
 
-**Időpont:** Mirtul 10., napközben
+<div class="hm-meta" markdown>
+
+**Időpont:** Mirtul 10., napközben  
 **Helyszín:** Anauroch, Black Road, agávéfarm
+
+</div>
 
 Egy suhanc fiú (látszólag shade és bedin keverék) vámdíjat kér a „karavántól” a szakadékhídért, amit az apja épített. Megfizetitek a nevetségesen alacsony összeget, és a farmon feltöltitek a vízkészleteiteket.
 
 ### Vuerthyl, 1. rész
 
-**Időpont:** Mirtul 10., este és éjszaka
-**Helyszín:** Anauroch, Black Road, Vuerthyl Oasis [Zhentarim]
+<div class="hm-meta" markdown>
+
+**Időpont:** Mirtul 10., este és éjszaka  
+**Helyszín:** Anauroch, Black Road, Vuerthyl Oasis [Zhentarim]  
 **Kontextus:** a karaván megérkezik a sivatag első biztonságos pihenőhelyére: egy zhent erődített, mesterséges oázishoz, amelyet egy lezuhant netheri város romjai mellé építettek. A terv: feltölteni a készleteket és itt tölteni az éjszakát.
+
+</div>
 
 **Akikkel találkoztatok:**
 
@@ -118,9 +130,13 @@ Eligort elf származása megvédi a mágikus altatástól. Feltűnik neki, hogy 
 
 ### Vuerthyl, 2. rész
 
-**Időpont:** Mirtul 11., reggeltől délig
-**Helyszín:** Vuerthyl Oasis [Zhentarim]
+<div class="hm-meta" markdown>
+
+**Időpont:** Mirtul 11., reggeltől délig  
+**Helyszín:** Vuerthyl Oasis [Zhentarim]  
 **Kontextus:** reggel, amíg [Harold](../kanon/npc-jegyzet.md#harold) összekészíti a szekereket, a csapat szétválik, és mindenki megy a maga feje után.
+
+</div>
 
 **A varázslók háza.** [Nero](../karakterek/nero.md) és [Kaya](../karakterek/kaya.md) meglátogatja az oázis „főépületét”, az enklávé varázslóinak szállását. Az előcsarnokban **[Purmezothtal](../kanon/npc-jegyzet.md#purmezoth)** találkoznak: ősöreg férfi ember, súlyos bronzmedált visel a nyakában. Nem engedi őket kutakodni, de az épület bizonyos jellegzetességei gyanút ébresztenek Neróban: azt kezdi sejteni, hogy mostanában valami nincs rendjén a Zhentarimmal.
 
@@ -135,7 +151,11 @@ Eligort elf származása megvédi a mágikus altatástól. Feltűnik neki, hogy 
 
 ### Úton Bhaerlith felé
 
+<div class="hm-meta" markdown>
+
 **Időpont:** Mirtul 11., indulás dél körül; az időugrás kora délután, utána már késő éjszaka van. A barlangban a Mirtul 11-ről 12-re virradó éjszaka.
+
+</div>
 
 **Az időugrás.** A kazetta a szokásosnál intenzívebb és grandiózusabb anomáliát produkál. Kayán kívül mindenki eszméletét veszti, és csak éjszaka tér magához. [Kaya](../karakterek/kaya.md) szerint valamilyen időtorzulás történt, nem egyszerű ájulás: ő végig eszméleténél volt, és úgy érzékelte, hogy egy pillanat alatt lett éjszaka.
 
@@ -162,9 +182,13 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 ### A mélybe vezető létra
 
-**Időpont:** Mirtul 12., reggel
-**Helyszín:** netheri romok egy illúzió-szikla alatt, a tábor közelében
+<div class="hm-meta" markdown>
+
+**Időpont:** Mirtul 12., reggel  
+**Helyszín:** netheri romok egy illúzió-szikla alatt, a tábor közelében  
 **Kontextus:** készülődés közben feltűnik, hogy [Niemeth](../kanon/npc-jegyzet.md#niemeth) az éjszaka vagy a reggel folyamán eltűnt. A nyomait keresve arra jutottok, hogy harcba keveredhetett, és a testét elvonszolták. Egy közeli, hatalmas illúzió-szikla mögött egy nagyon mélyre vezető létrát találtok. [Haroldot](../kanon/npc-jegyzet.md#harold) megkéritek, hogy vigyázzon a kazettára és a karaván felszerelésére, ti pedig leereszkedtek a mélybe, hogy megkeressétek Niemethet.
+
+</div>
 
 **Az első terem.** A hosszú mászás után egy kőterembe értek. Önkívületben lévő bedinek, akik különös, pszichikus képességekkel küzdenek, és egy szintén bedin származású páncélos alak (egy [blackguard](../kanon/bestiarium.md#blackguard)) azonnal rátok támadnak. A fáklyák árnyékaiból [shadow demonok](../kanon/bestiarium.md#shadow-demon) bukkannak elő, és csatlakoznak a harchoz. Az erőforrásaitok nagy részének árán, de győztök.
 
@@ -197,9 +221,13 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 ### Az erőtér túloldalán
 
-**Időpont:** Mirtul 12., a 4. session közvetlen folytatása
-**Helyszín:** az illúzió-szikla alatti netheri romok
+<div class="hm-meta" markdown>
+
+**Időpont:** Mirtul 12., a 4. session közvetlen folytatása  
+**Helyszín:** az illúzió-szikla alatti netheri romok  
 **Kontextus:** az erőtér elzárja a lépcsőt, [Niemeth](../kanon/npc-jegyzet.md#niemeth) valahol lent van, a rövid pihenő után pedig ismét útnak indultok.
+
+</div>
 
 **Az előcsarnok gömbjei.** Leszerelitek a két gömböt. [Kaya](../karakterek/kaya.md) közben rájön, hogy egy figyelő- és kommunikációs hálózat részei, amely pszionikus energiát is képes közvetíteni. Az egyik próba nem sikerül, de aki a gömbhöz ér, belehallgat a hálózat beszélgetésébe. [Eligor](../karakterek/eligor.md) ezt hallja: **„Az Éhség felfalná a jelet. Nem engedhetjük.”** A gömbökből spell slotokat nyertek vissza, és amikor mindkettő kimerül, az erőtér leomlik.
 
@@ -221,7 +249,11 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 ### A fenevad barlangja
 
+<div class="hm-meta" markdown>
+
 **Helyszín:** a pentagrammás teremtől nyugatra eső barlang
+
+</div>
 
 **A lépcsős csarnok.** [Kara](../karakterek/kara.md) a falakon át sziluetteket érzékel: a barlangban sokat, a lépcsős csarnokban kettő aprót és egy nagyot. A csarnokban egy hatalmas kőgólem áll a lépcső előtt, a csarnokban két lángoló koponya lebeg ide-oda. Kara szerint a lépcső melletti fülke felirata egyfajta ó-netheri „használati protokoll”, és ha megtalálja a hozzá tartozó beállítópanelt, vissza tudja állítani a [gólemet](../kanon/bestiarium.md#stone-golem) a gyári beállításaira. A koponyákhoz nem mentek közel, a déli fal mentén haladtok; azok mozognak ugyan, de nem felétek.
 
@@ -231,13 +263,17 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 ### A belső gömbök
 
+<div class="hm-meta" markdown>
+
 **Helyszín:** a lépcsős csarnok és a műhelytől északra eső kis terem
+
+</div>
 
 **A két gömb.** Leszerelitek a [gólemtől](../kanon/bestiarium.md#stone-golem) és a koponyáktól délre álló gömböt, aztán a műhelytől északra eső teremben lévőt is. Az utóbbinál előbb egy súlyos rontás jön, és ezúttal semmit sem lehet hallani. Másodszorra biztosra mentek: [Nero](../karakterek/nero.md) minden segítséget megkap, és tökéletesen sikerül. A gömb lekerül, Nero pedig egyetlen beszélgetésből több foszlányt is hall: **„A kis árnyékszövő nem a hold barátja. A gyászoló edény érik. A gyász jó trágya! Hmmm… Bhaal vére… Jelentsd!”** Nero belezavar a kapcsolatba, és visszafordítja a telepátiát. Még ennyit hall: **„Á! Lát minket, ő is tudja a…”**
 
 *Out of character: ezt csak Nero hallotta. A többieknek mindent elmondott belőle, kivéve a „Bhaal vére” részt.*
 
-**A lapok.** A gömb mellett ó-netheri nyelven írt lapok hevernek. Nero megiszik egy Potion of Comprehend Languages-t, hogy elolvassa őket (a fordítás külön lapon: [Az ó-netheri lapok fordítása](../handoutok/o-netheri-lapok.md)).
+**A lapok.** A gömb mellett ó-netheri nyelven írt lapok hevernek. Nero megiszik egy Potion of Comprehensiont, hogy elolvassa őket (a fordítás külön lapon: [Az ó-netheri lapok fordítása](../handoutok/o-netheri-lapok.md)).
 
 **A hamis hang.** Ahogy [Eligor](../karakterek/eligor.md) dél felé, a műhely felé indul, Garaele hangját hallja a fejében: „Ne menj közelebb! Gyere hozzám, velem biztonságban leszel, és megbocsátok.” Eligor átlát rajta: valaki nagyon nem akarja, hogy arra menjetek.
 

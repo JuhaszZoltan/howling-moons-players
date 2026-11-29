@@ -3,7 +3,7 @@
 <span class="hm-pc-marker" data-pc="fenni" hidden></span>
 
 
-> A játékos saját szövege. Javítva: helyesírás, elírások. Átszerkesztve: fejezetekre és alcímekre tagolva, a bekezdések rendezve. Tartalmilag nem változott.
+> A játékos saját szövege. Javítva: helyesírás, elírások. Átszerkesztve: fejezetekre és alcímekre tagolva, a bekezdések rendezve. A nyelvezet finomítva: néhány nehézkes mondat simítva. Tartalmilag nem változott.
 
 ---
 
@@ -11,13 +11,13 @@
 
 ### A vándorklán
 
-Fenni Hillbrook egy vándorló halfling klánba született. Fiatal éveit a családjával a városok közötti vándorlással töltötte; a városokban kereskedéssel és szórakoztatással foglalkoztak. Fenni szülei fazekasok voltak. Ő ezt nem szívesen gyakorolta, de egyetlen gyerekként muszáj volt vinnie a hagyományt.
+Fenni Hillbrook egy vándorló halfling klánba született. Fiatal éveit a családjával a városok közötti vándorlással töltötte; a városokban kereskedéssel és szórakoztatással foglalkoztak. Fenni szülei fazekasok voltak. Ő ezt nem szívesen gyakorolta, de egyetlen gyerekként muszáj volt továbbvinnie a hagyományt.
 
 A városok közötti vándorlást annál jobban szerette. Gyakran elcsatangolt a karavántól, hogy felfedezze a környező vidéket és állatokkal barátkozzon, és gyakran csatlakozott a felfedezőkhöz, akik a klánnak vadásztak.
 
 ### A goblintámadás
 
-Egy ilyen csatangolása közben goblinhorda támadta meg a karavánt, amikor éjszakára letáboroztak. Amikor visszatért a táborba, már csak a kifosztott romokat és a holttesteket találta. Sietve felmarkolt néhány ottfelejtett tárgyat, és körül sem nézve menekülőre fogta. Közben bűntudat emésztette, hogy ha nem szökik el, talán minden másként történt volna.
+Egyszer, amíg ő csatangolt, egy goblinhorda megtámadta az éjszakára letáborozott karavánt. Amikor visszatért a táborba, már csak a kifosztott romokat és a holttesteket találta. Sietve felmarkolt néhány ottfelejtett tárgyat, és körül sem nézve menekülőre fogta. Közben bűntudat emésztette, hogy ha nem szökik el, talán minden másként történt volna.
 
 ### A druidák
 
@@ -35,7 +35,7 @@ A régi klánjára igyekszik nem gondolni, de néha reménykedik, hogy összefut
 
 Phandalin eseményei után Fenni úgy döntött, nem marad a városban, mert a letelepedés nem neki való. Visszatért Neverwinterbe, ahol egy fogadóban fültanúja volt, ahogy kalandozókat toboroznak egy titkos küldetéshez.
 
-Ennek hallatán visszament a druidákhoz, és kikérdezte őket, mi lehet ez. Egyikük sem sejtette a választ, azt kivéve, hogy búcsút kell venniük Fennitől, mert hajtja a kalandozó vére. Búcsúajándékként egy **köpenyt** adtak neki, és biztosították róla, hogy a körükben mindig szívesen látják.
+Ennek hallatán visszament a druidákhoz, és kikérdezte őket, mi lehet ez. Egyikük sem tudta, csak annyit sejtettek, hogy búcsút kell venniük Fennitől, mert hajtja a kalandozó vére. Búcsúajándékként egy **köpenyt** adtak neki, és biztosították róla, hogy a körükben mindig szívesen látják.
 
 ---
 
@@ -45,9 +45,9 @@ Az Academyn tett sikeres vizsgája után több küldetést is vállalt.
 
 ### Anadia
 
-Anadia bolygóra többször is elküldték tárgyalni az ottani halflingekkel. Tárgyalókészség híján nem egyedül ment, de a jelenléte jelentősen megkönnyítette a folyamatot.
+Többször is elküldték az Anadia bolygóra, hogy az ottani halflingekkel tárgyaljon. Tárgyalókészség híján nem egyedül ment, de a jelenléte jelentősen megkönnyítette a folyamatot.
 
-Az évek alatt megismerkedett a kikötő lakóival, és megismert egy fiút is, akivel kölcsönösen érzelmeket tápláltak egymás iránt. Fenni úgy érezte, megtalálta az övéit, és már készült otthagyni az Academyt, hogy családot alapítson, amikor egy alkalommal rossz hírt kapott: a férfi, akivel a közös jövőjüket tervezgették, megcsalta, mondván, Fenni úgyis csak űrrepülget, így nem lehet rá számítani.
+Az évek alatt megismerkedett a kikötő lakóival, és megismert egy fiút is, akivel kölcsönösen érzelmeket tápláltak egymás iránt. Fenni úgy érezte, megtalálta az övéit, és már készült otthagyni az Academyt, hogy családot alapítson, amikor egy alkalommal rossz hírt kapott: a férfi, akivel a közös jövőjüket tervezgette, megcsalta, mondván, Fenni úgyis csak űrrepülget, így nem lehet rá számítani.
 
 A csalódás után Fenni rájött, hogy egyetlen hűséges társa csakis a farkasa lehet, aki eddig jóban-rosszban mellette állt, és letett a párkapcsolatokról.
 

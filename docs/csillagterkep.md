@@ -7,4 +7,4 @@ hide:
 
 # Csillagtérkép
 
-<p class="hm-soon">Wildspace és a bejárt szférák térképe. Tervezés alatt.</p>
+<p class="hm-soon">Wildspace és a bejárt szférák térképe. Hamarosan.</p>

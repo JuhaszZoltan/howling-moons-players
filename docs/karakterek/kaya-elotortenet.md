@@ -3,7 +3,7 @@
 <span class="hm-pc-marker" data-pc="kaya" hidden></span>
 
 
-> A játékos saját szövege. Javítva: helyesírás, elírások. Átszerkesztve: fejezetekre és alcímekre tagolva, a bekezdések rendezve. Tartalmilag nem változott.
+> A játékos saját szövege. Javítva: helyesírás, elírások. Átszerkesztve: fejezetekre és alcímekre tagolva, a bekezdések rendezve. A nyelvezet finomítva: a trágár kifejezések tompítva, néhány mondat simítva. Tartalmilag nem változott.
 
 ---
 
@@ -26,17 +26,17 @@ Leleményes tieflingünk arra a következtetésre jutott, hogy ha erővel nem me
 
 ### A waterdeepi őrség
 
-Ekkorra felkeltette egy helyi őrkapitány és az egyik helyi „basszájba” érdeklődését is. Szerencséjére a kapitány lépett először, és a szárnyai alá vette a lányt.
+Ekkorra felkeltette egy helyi őrkapitány és az egyik helyi bandavezér érdeklődését is. Szerencséjére a kapitány lépett először, és a szárnyai alá vette a lányt.
 
 A waterdeepi őrségben a kisebbségi komplexusos Kaya megtanulta:
 
-> „Hiába vagy okos, az arcod irányába tartó öklöt ez a legkevésbé sem fogja érdekelni, és jó lenne, ha kibasznád magad, mint a kurva élet.”
+> „Hiába vagy okos, az arcod irányába tartó öklöt ez a legkevésbé sem fogja érdekelni, és jó lenne, ha kigyúrnád magad, de nagyon.”
 
 Mivel a komplexusai hajtották, pár év alatt elérte azt a fizikumot, amit az apró termetéből ki lehetett hozni.
 
 ### Ami lett belőle
 
-Egy nagyon jó ész-erő egyveleget képező, analitikus, mentálisan folyamatosan jelen lévő harcos nevelkedett belőle. Élete során egész sok high profile munkát végzett, és a városőrségi múltja miatt csapatban a legjobb.
+Az ész és az erő jó egyvelegéből analitikus, mentálisan mindig jelen lévő harcos lett. Élete során egész sok nagy tétű munkát végzett, a városőrségi múltja miatt pedig csapatban a legjobb.
 
 
 ---

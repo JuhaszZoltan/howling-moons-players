@@ -1,18 +1,18 @@
 /* Utazási térkép (Leaflet, CRS.Simple) David Bishop „Faerûn 1372 DR” térképén (4096×3072 px). A koordináták képpontok: [y, x].
-   Vuerthyl, Bhaerlith és az Oasis of Vipers a térkép három név nélküli oázisjelölőjén van, Phandalin a Neverwinter melletti jelölőn (Emp, 2026-11-29). */
+   Vuerthyl, Bhaerlith és az Oasis of Vipers a térkép három név nélküli oázisjelölőjén van, Phandalin a Neverwinter melletti jelölőn. */
 (function () {
   var el = document.getElementById("hm-map");
   if (!el || typeof L === "undefined") return;
 
   var W = 4096, H = 3072;
-  var IMAGE = el.dataset.image || "../../assets/faerun.jpg";
+  var IMAGE = el.dataset.image || "../../assets/faerun.webp";
   var STOPS = [
     { pos: [435, 537], name: "Phandalin", date: "kb. egy hónapja", text: "A csapat egy része itt, a Kardparton csatlakozott a karavánhoz. Az odáig vezető út a térképen csak jelzés.", kind: "start" },
     { pos: [497, 1506], name: "Sivatagi karavántábor", date: "Mirtul 10.", text: "A phaerimm támadása a táborra.", link: "../kampanynaplo/#1-session", kind: "done" },
     { pos: [496, 1514], name: "Agávéfarm", date: "Mirtul 10., napközben", text: "Megálló a Black Road mentén.", link: "../kampanynaplo/#2-session", kind: "done" },
     { pos: [495, 1522], name: "Vuerthyl Oasis", date: "Mirtul 10–11.", text: "Zhentarim oázis a Black Roadon. Este érkezés, másnap dél körül indulás.", link: "../kampanynaplo/#2-session", kind: "done" },
     { pos: [493, 1544], name: "Lakatlan barlang", date: "Mirtul 11–12., éjszaka", text: "Az időugrás utáni éjszakai tábor; a kazetta rúnákat vetít a falra.", link: "../kampanynaplo/#3-session", kind: "done" },
-    { pos: [492, 1553], name: "Az illúzió-szikla alatti romok", date: "Mirtul 12.", text: "Egy hatalmas illúzió-szikla mögött mélyre vezető létra.", link: "../kampanynaplo/#4-session", kind: "here" },
+    { pos: [492, 1553], name: "Az illúzió-szikla alatti romok", date: "Mirtul 12.", text: "Egy hatalmas illúzió-szikla mögött mélyre vezető létra.", link: "../kampanynaplo/#5-session", kind: "here" },
     { pos: [484, 1639], name: "Bhaerlith", date: "a következő cél", text: "A karaván következő úti célja a Black Roadon.", kind: "next" },
     { pos: [445, 1807], name: "Oasis of Vipers", date: "a Black Roadon", text: "Oázis a Black Road keleti szakaszán.", kind: "later" },
     { pos: [415, 2227], name: "Zhentil Keep", date: "végcél", text: "Ide kell eljuttatni a fekete adamantiumkazettát.", kind: "goal" }
@@ -42,5 +42,7 @@
     L.marker(ll(s.pos), { icon: icon, title: s.name }).addTo(map).bindPopup(html);
   });
 
-  map.fitBounds([[-640, 1380], [-320, 2320]]);
+  // telefonon szűkebb kezdő nézet: Vuerthyltől Bhaerlithig
+  if (el.clientWidth < 600) map.fitBounds([[-545, 1470], [-430, 1670]]);
+  else map.fitBounds([[-640, 1380], [-320, 2320]]);
 })();

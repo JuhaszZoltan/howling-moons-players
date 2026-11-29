@@ -5,7 +5,7 @@
 
 <img src="../../assets/pcs/Avatar.Nero.webp" alt="Nero portréja" width="300" align="right">
 
-*Shadow sorcerer, egykori Bhaal-kultista; a mágiája a Shadow Weave-ből merít (lásd a vázlatot).*
+*Shadow sorcerer, egykori Bhaal-kultista; a mágiája a Shadow Weave-ből merít.*
 
 | | |
 | --- | --- |
@@ -13,11 +13,13 @@
 | **Faj** | [Human](https://5e.tools/races.html#human_xphb) |
 | **Háttér** | [Acolyte](https://5e.tools/backgrounds.html#acolyte_xphb) |
 | **Alignment** | Chaotic Good |
-| **Hit** | Ex Baal cultist |
-| **Alkat** | Férfi, 34 éves, Medium, 6', 150 lb |
+| **Hit** | Ex-Bhaal cultist (Bhaal egykori kultistája) |
+| **Alkat** | Férfi, 34 éves, Medium, 183 cm, 68 kg |
 | **Külső** | Bőr: természetellenesen sápadt fehér · Szem: zöld · Haj: hosszú, fekete |
 | **XP** | 51 753 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
-**Előtörténet:** [Nero előtörténete](nero-elotortenet.md)
+
+
+[Nero előtörténete →](nero-elotortenet.md){ .md-button .hm-backstory-btn }
 
 <br clear="right">
 
@@ -49,6 +51,8 @@
 
 **Skills**
 
+<div class="hm-skills-wide" markdown>
+
 | Skill | | Bónusz | Skill | | Bónusz |
 | --- | --- | --- | --- | --- | --- |
 | Acrobatics (DEX) |  | +0 | Medicine (WIS) |  | +0 |
@@ -61,6 +65,32 @@
 | **Intimidation** (CHA) | ● | +7 | Stealth (DEX) |  | +0 |
 | **Investigation** (INT) | ● | +5 | Survival (WIS) |  | +0 |
 
+</div>
+
+<div class="hm-skills-narrow" markdown>
+
+| Skill | | Bónusz |
+| --- | --- | --- |
+| Acrobatics (DEX) |  | +0 |
+| Animal Handling (WIS) |  | +0 |
+| **Arcana** (INT) | ● | +5 |
+| Athletics (STR) |  | -1 |
+| Deception (CHA) |  | +4 |
+| History (INT) |  | +2 |
+| **Insight** (WIS) | ● | +3 |
+| **Intimidation** (CHA) | ● | +7 |
+| **Investigation** (INT) | ● | +5 |
+| Medicine (WIS) |  | +0 |
+| Nature (INT) |  | +2 |
+| Perception (WIS) |  | +0 |
+| Performance (CHA) |  | +4 |
+| Persuasion (CHA) |  | +4 |
+| **Religion** (INT) | ● | +5 |
+| Sleight of Hand (DEX) |  | +0 |
+| Stealth (DEX) |  | +0 |
+| Survival (WIS) |  | +0 |
+
+</div>
 **Jártasságok**
 
 - **Armor:** nincs
@@ -70,10 +100,14 @@
 
 **Támadások**
 
+<div class="hm-attacks" markdown>
+
 | Név | Találat | Sebzés | Megjegyzés |
 | --- | --- | --- | --- |
 | [Sorcerous Burst](https://5e.tools/spells.html#sorcerous%20burst_xphb) | +7 | 2d8 Acid | V, S |
 | Unarmed Strike | +2 | 0 Bludgeoning |  |
+
+</div>
 
 ---
 
@@ -126,7 +160,7 @@
 
 **Mágikus tárgyak:** [Wand of the War Mage, +1](https://5e.tools/items.html#%2B1%20wand%20of%20the%20war%20mage_xdmg) · [Club of Warning](https://5e.tools/items.html#club%20of%20warning_xdmg)
 
-**Bájitalok és fogyóeszközök:** [Potion of Comprehension](https://5e.tools/items.html#potion%20of%20comprehension_xdmg) ×2 · [Potion of Healing](https://5e.tools/items.html#potion%20of%20healing_xdmg) ×3
+**Bájitalok és fogyóeszközök:** [Potion of Comprehension](https://5e.tools/items.html#potion%20of%20comprehension_xdmg) ×1 (az 5. ülésen egyet megivott az ó-netheri lapokhoz) · [Potion of Healing](https://5e.tools/items.html#potion%20of%20healing_xdmg) ×3
 
 **Egyéb felszerelés:** [Backpack](https://5e.tools/items.html#backpack_xphb) · [Robe](https://5e.tools/items.html#robe_xphb) · [Crystal](https://5e.tools/items.html#crystal_xphb) · [Dagger](https://5e.tools/items.html#dagger_xphb) · [Oil](https://5e.tools/items.html#oil_xphb) ×2 · [Parchment](https://5e.tools/items.html#parchment_xphb) ×10 · [Calligrapher's Supplies](https://5e.tools/items.html#calligrapher%27s%20supplies_xphb) · [Rations](https://5e.tools/items.html#rations_xphb) ×10 · [Rope](https://5e.tools/items.html#rope_xphb) · [Tinderbox](https://5e.tools/items.html#tinderbox_xphb) · [Torch](https://5e.tools/items.html#torch_xphb) ×10 · [Book](https://5e.tools/items.html#book_xphb) · [Waterskin](https://5e.tools/items.html#waterskin_xphb) · [Caltrops](https://5e.tools/items.html#caltrops_xphb) ×20 · Holy Symbol · [Crowbar](https://5e.tools/items.html#crowbar_xphb)
 

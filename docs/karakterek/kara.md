@@ -15,10 +15,12 @@
 | **Háttér** | [Artisan](https://5e.tools/backgrounds.html#artisan_xphb) |
 | **Alignment** | Lawful Neutral |
 | **Hit** | Gond |
-| **Alkat** | Medium |
-| **Külső** | – |
+| **Alkat** | Nő, Medium (kor, magasság, súly: nincs megadva) |
+| **Külső** | nincs megadva |
 | **XP** | 51 753 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
-**Előtörténet:** [Kara előtörténete](kara-elotortenet.md)
+
+
+[Kara előtörténete →](kara-elotortenet.md){ .md-button .hm-backstory-btn }
 
 <br clear="right">
 
@@ -51,6 +53,8 @@
 
 **Skills**
 
+<div class="hm-skills-wide" markdown>
+
 | Skill | | Bónusz | Skill | | Bónusz |
 | --- | --- | --- | --- | --- | --- |
 | Acrobatics (DEX) |  | +0 | Medicine (WIS) |  | +2 |
@@ -63,6 +67,32 @@
 | Intimidation (CHA) |  | +0 | Stealth (DEX) |  | +0 |
 | **Investigation** (INT) | ● | +3 | Survival (WIS) |  | +2 |
 
+</div>
+
+<div class="hm-skills-narrow" markdown>
+
+| Skill | | Bónusz |
+| --- | --- | --- |
+| Acrobatics (DEX) |  | +0 |
+| Animal Handling (WIS) |  | +2 |
+| Arcana (INT) |  | +0 |
+| **Athletics** (STR) | ● | +5 |
+| Deception (CHA) |  | +0 |
+| **History** (INT) | ● | +3 |
+| Insight (WIS) |  | +2 |
+| Intimidation (CHA) |  | +0 |
+| **Investigation** (INT) | ● | +3 |
+| Medicine (WIS) |  | +2 |
+| Nature (INT) |  | +0 |
+| Perception (WIS) |  | +2 |
+| Performance (CHA) |  | +0 |
+| **Persuasion** (CHA) | ● | +3 |
+| Religion (INT) |  | +0 |
+| Sleight of Hand (DEX) |  | +0 |
+| Stealth (DEX) |  | +0 |
+| Survival (WIS) |  | +2 |
+
+</div>
 **Jártasságok**
 
 - **Armor:** Heavy Armor, Light Armor, Medium Armor, Shields
@@ -72,10 +102,14 @@
 
 **Támadások**
 
+<div class="hm-attacks" markdown>
+
 | Név | Találat | Sebzés | Megjegyzés |
 | --- | --- | --- | --- |
 | [Lightbringer](https://5e.tools/items.html#lightbringer_pabtso) | +6 | 1d6+3 Bludgeoning | Simple, Sap; világítás közben +1d6 Radiant Undead ellen |
 | Unarmed Strike | +5 | 3 Bludgeoning |  |
+
+</div>
 
 ---
 

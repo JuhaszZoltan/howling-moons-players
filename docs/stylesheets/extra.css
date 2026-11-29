@@ -14,7 +14,7 @@
   --hm-handout-bg: #1E1B16;
   --hm-handout-text: #EDE4D3;
   --hm-handout-border: #9E7B43;
-  --hm-handout-note: #8FBCCB;
+  --hm-handout-note: #A8977C;
   --hm-xp-muted: rgba(169, 180, 201, 0.32);
   --hm-xp-track: rgba(169, 180, 201, 0.12);
   --hm-glow: rgba(224, 180, 99, 0.35);
@@ -49,7 +49,7 @@
   --hm-handout-bg: #EDE3CE;
   --hm-handout-text: #1A2238;
   --hm-handout-border: #B8A482;
-  --hm-handout-note: #2E6275;
+  --hm-handout-note: #6E5F46;
   --hm-xp-muted: rgba(75, 85, 107, 0.28);
   --hm-xp-track: rgba(75, 85, 107, 0.12);
   --hm-glow: rgba(143, 94, 18, 0.25);
@@ -148,7 +148,7 @@
 
 /* Kezdőlap: hero */
 .md-typeset .hm-hero {
-  margin: -1.2rem -1.2rem 2rem;
+  margin: -1.2rem -0.8rem 2rem;
   padding: 8rem 1rem 6rem;
   text-align: center;
   background:
@@ -213,14 +213,27 @@
   font-family: "Cormorant Garamond", serif;
   font-weight: 700;
   font-size: 1.35rem;
+  line-height: 1.2;
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: manual;
 }
 .hm-tile__meta { font-size: 0.8rem; color: var(--hm-text-2); }
 
+@media screen and (min-width: 76.25em) { .md-typeset .hm-hero { margin-left: -1.2rem; margin-right: -1.2rem; } }
+@media screen and (min-width: 48em) { .md-typeset .hm-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media screen and (max-width: 48em) {
   .md-typeset .hm-hero { padding: 3.5rem 1rem 2.5rem; }
   .md-typeset .hm-hero h1 { font-size: 2rem; }
-  .md-typeset .hm-tiles { grid-template-columns: 1fr 1fr; }
+  .md-typeset .hm-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem; }
 }
+/* telefonon kisebb csempecím, szó közben nem törik; nagyon keskeny kijelzőn egy oszlop */
+@media screen and (max-width: 30em) {
+  .md-typeset a.hm-tile { padding: 0.75rem 0.85rem; }
+  .hm-tile__title { font-size: 1.1rem; }
+  .hm-tile__meta { font-size: 0.72rem; }
+}
+@media screen and (max-width: 22em) { .md-typeset .hm-tiles { grid-template-columns: 1fr; } }
 
 /* Még nem elérhető menüpontok (A hajó, Csillagtérkép): látszanak, de nem kattinthatók */
 .md-tabs__link[href$="hajo/"], .md-tabs__link[href$="csillagterkep/"],
@@ -248,7 +261,12 @@
   min-height: 420px;
   border: 1px solid var(--hm-border);
   border-radius: 8px;
+  /* a Leaflet rétegei (z-index 400–1000) ne csússzanak a ragadós fejléc és a mobil menü fölé */
+  position: relative;
+  z-index: 0;
+  isolation: isolate;
 }
+@media screen and (max-width: 35em) { .hm-map { height: 55vh; min-height: 340px; } }
 .leaflet-container { font-family: inherit; }
 .hm-map.leaflet-container { background-color: #E9DFC6; }
 .hm-marker { border-radius: 50%; border: 2px solid #1A2238; box-shadow: 0 0 0 2px rgba(236, 232, 223, 0.8); }
@@ -292,7 +310,8 @@
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
 }
 .md-tabs__item.hm-has-dropdown:hover > .hm-dropdown,
-.md-tabs__item.hm-has-dropdown:focus-within > .hm-dropdown { display: block; }
+.md-tabs__item.hm-has-dropdown:focus-within > .hm-dropdown,
+.md-tabs__item.hm-has-dropdown.hm-open > .hm-dropdown { display: block; }
 .hm-dropdown a {
   display: block;
   padding: 0.35rem 1rem;
@@ -470,7 +489,7 @@
 
 /* Karakteroldalak: egyedi színséma (a --pc-a/--pc-b változókat a generált pcs.css adja a jelölő alapján) */
 body:has(.hm-pc-marker) { --pc-ink: color-mix(in srgb, var(--pc-a) 62%, #fff); }
-[data-md-color-scheme="default"]:has(.hm-pc-marker) { --pc-ink: color-mix(in srgb, var(--pc-a) 80%, #000); }
+[data-md-color-scheme="default"]:has(.hm-pc-marker) { --pc-ink: color-mix(in srgb, var(--pc-a) 55%, #1A2238); }
 body:has(.hm-pc-marker) .md-header { border-bottom: 2px solid transparent; border-image: linear-gradient(90deg, var(--pc-a), var(--pc-b)) 1; }
 body:has(.hm-pc-marker) .md-typeset { --md-typeset-a-color: var(--pc-ink); }
 body:has(.hm-pc-marker) .md-typeset h1 { color: var(--pc-ink); }
@@ -479,11 +498,13 @@ body:has(.hm-pc-marker) .md-typeset h3 { color: color-mix(in srgb, var(--pc-b) 5
 body:has(.hm-pc-marker) .md-typeset table:not([class]) th { background: color-mix(in srgb, var(--pc-a) 22%, var(--hm-surface)); }
 body:has(.hm-pc-marker) .md-typeset img[align="right"] { border-radius: 10px; border: 2px solid var(--pc-a); box-shadow: 0 0 18px color-mix(in srgb, var(--pc-a) 35%, transparent); }
 body:has(.hm-pc-marker) .md-typeset hr::before { color: var(--pc-ink); }
-body:has(.hm-pc-marker) .md-nav__link--active, body:has(.hm-pc-marker) .md-tabs__item--active .md-tabs__link { color: var(--pc-ink); }
+body:has(.hm-pc-marker) .md-nav__link--active { color: var(--pc-ink); }
+/* a felső fülsáv mindkét témában sötét: ott a világosított szín látszik */
+body:has(.hm-pc-marker) .md-tabs__item--active .md-tabs__link { color: color-mix(in srgb, var(--pc-a) 62%, #fff); }
 
 /* Bal menü: a karakterek neve előtt kis portré, hoverre a karakter színe */
 .md-nav__link.hm-nav-pc { justify-content: flex-start; align-items: center; gap: 0.5em; --pc-ink: color-mix(in srgb, var(--pc-a) 62%, #fff); }
-[data-md-color-scheme="default"] .md-nav__link.hm-nav-pc { --pc-ink: color-mix(in srgb, var(--pc-a) 80%, #000); }
+[data-md-color-scheme="default"] .md-nav__link.hm-nav-pc { --pc-ink: color-mix(in srgb, var(--pc-a) 55%, #1A2238); }
 .hm-nav-pc__img { width: 1.5rem; height: 1.5rem; flex: none; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 1.5px solid var(--pc-a); }
 .md-nav__link.hm-nav-pc:hover, .md-nav__link.hm-nav-pc:focus { color: var(--pc-ink); }
 .md-nav__link.hm-nav-pc.md-nav__link--active { color: var(--pc-ink); }
@@ -506,3 +527,55 @@ body:has(.hm-beast-fig) .md-typeset h2 { clear: both; }
 .md-typeset .hm-npc-ph svg { width: 78%; height: auto; }
 .md-typeset .hm-npc-ph__q { font-family: "Cinzel", serif; font-size: 30px; font-weight: 700; fill: var(--hm-surface); }
 .md-typeset .hm-beast-fig--placeholder { width: 11rem; }
+
+/* Karakterkártyák, telefon: a hat képességérték két oszlopban, hogy ne lógjon ki a kártyából */
+@media screen and (max-width: 30em) {
+  .hm-pc-card__abil { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.25rem; }
+  .hm-pc-card__abil > span { font-size: 0.64rem; padding: 0.15rem 0.2rem; gap: 0.25em; white-space: nowrap; min-width: 0; }
+}
+
+/* Karakterlapok, telefon: a portré nem úszik a szöveg mellett, hanem fölötte, középen */
+@media screen and (max-width: 35em) {
+  .md-typeset img[align="right"] { float: none; display: block; margin: 0 auto 1rem; width: min(300px, 80%); height: auto; }
+}
+
+/* Karakterlapok: üres fejlécű kulcs–érték táblák fejléce rejtve */
+.md-typeset table:not([class]) thead:not(:has(th:not(:empty))) { display: none; }
+.md-typeset .md-button.hm-backstory-btn { font-size: 0.8rem; padding: 0.4em 1.2em; margin-top: 0.4em; border-color: var(--pc-a, var(--hm-accent)); color: var(--md-typeset-a-color); }
+.md-typeset .md-button.hm-backstory-btn:hover { background: color-mix(in srgb, var(--pc-a, var(--hm-accent)) 22%, transparent); color: var(--md-typeset-a-color); }
+
+/* Skills: széles kijelzőn a 2×3 oszlopos tábla, 700 px alatt az egyoszlopos (ábécérendű) változat */
+.hm-skills-narrow { display: none; }
+@media screen and (max-width: 43.75em) {
+  .hm-skills-wide { display: none; }
+  .hm-skills-narrow { display: block; }
+  /* Támadások: a Megjegyzés külön sorba kerül */
+  .md-typeset .hm-attacks table:not([class]) { display: block; }
+  .md-typeset .hm-attacks table:not([class]) thead, .md-typeset .hm-attacks table:not([class]) tbody { display: block; }
+  .md-typeset .hm-attacks table:not([class]) tr { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; }
+  .md-typeset .hm-attacks table:not([class]) th:nth-child(4) { display: none; }
+  .md-typeset .hm-attacks table:not([class]) td:nth-child(4) { grid-column: 1 / -1; padding-top: 0; border-top: 0; color: var(--hm-text-2); font-size: 0.9em; }
+  .md-typeset .hm-attacks table:not([class]) td:nth-child(4):empty { display: none; }
+}
+
+/* Kampánynapló: Időpont / Helyszín / Kontextus külön sorban, halványabban, egyforma címkeszélességgel */
+.md-typeset .hm-meta { font-size: 0.9em; color: var(--hm-text-2); border-left: 2px solid var(--hm-border); padding-left: 0.8em; margin: 0.6em 0 1.2em; }
+.md-typeset .hm-meta p { margin: 0; }
+.md-typeset .hm-meta strong { display: inline-block; min-width: 6.2em; color: var(--hm-text); font-weight: 600; }
+
+/* Handoutok gyűjtőoldala: papírszínű kártyák */
+.md-typeset .hm-handout-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; margin-top: 1.5em; }
+.md-typeset .hm-handout-grid p { display: contents; }
+.md-typeset a.hm-handout-card {
+  display: flex; flex-direction: column; gap: 0.4rem;
+  padding: 1.2rem 1.3rem;
+  font-family: "Spectral", serif;
+  background: var(--hm-handout-bg); color: var(--hm-handout-text);
+  border: 1px solid var(--hm-handout-border); outline: 1px solid var(--hm-handout-border); outline-offset: -5px;
+  border-radius: 4px;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.md-typeset a.hm-handout-card:hover, .md-typeset a.hm-handout-card:focus-visible { transform: translateY(-2px); box-shadow: 0 6px 18px var(--hm-glow); color: var(--hm-handout-text); }
+.hm-handout-card__title { font-family: "Cormorant Garamond", serif; font-weight: 700; font-size: 1.3rem; line-height: 1.2; }
+.hm-handout-card__text { font-style: italic; font-size: 0.9rem; line-height: 1.5; flex: 1; }
+.hm-handout-card__meta { font-family: Inter, sans-serif; font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--hm-handout-border); }

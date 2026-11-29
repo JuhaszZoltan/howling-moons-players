@@ -3,7 +3,7 @@
 <span class="hm-pc-marker" data-pc="kara" hidden></span>
 
 
-> A játékos saját szövege. Javítva: helyesírás, elírások. Átszerkesztve: fejezetekre és alcímekre tagolva, a bekezdések rendezve. Tartalmilag nem változott.
+> A játékos saját szövege. Javítva: helyesírás, elírások. Átszerkesztve: fejezetekre és alcímekre tagolva, a bekezdések rendezve. A nyelvezet finomítva: néhány nehézkes mondat simítva. Tartalmilag nem változott.
 
 ---
 
@@ -19,7 +19,7 @@ Fiatalon sosem vonzotta az erjesztőhordók és kádak andalító dala. Inkább 
 
 Ezzel eleinte nem is volt gond. Csendben figyelte a munkásokat, és néha besegített kisebb munkákba, de a család befolyásától félve egyik mester sem akarta tanítványául fogadni. Így Kara csendben figyelt és tanult.
 
-Ez a csend sajnos nem tartott sokáig: minél többet lesett el a mesterek munkájából, annál több hozzáfűznivalója akadt az éppen folyó munkákhoz. Ezt a szokását sajnos nem sikerült kinőnie. Ahogy telt az idő, egyre kevésbé tekintettek rá aranyos és segítőkész lánykaként, és egyre inkább a napi munkát megnehezítő, állandó zajforrásként. Szólni viszont senki sem mert neki, a család befolyása és gazdagsága miatt.
+Ez a csend nem tartott sokáig: minél többet lesett el a mesterek munkájából, annál több hozzáfűznivalója akadt az éppen folyó munkákhoz. Ezt a szokását sajnos nem sikerült kinőnie. Ahogy telt az idő, egyre kevésbé tekintettek rá aranyos és segítőkész lánykaként, és egyre inkább a napi munkát megnehezítő, állandó zajforrásként. A család befolyása és gazdagsága miatt viszont senki sem mert szólni neki.
 
 ### Az „égi jel”
 
@@ -45,13 +45,13 @@ A családja ezt rendkívül rossz néven vette, és el sem akarta engedni, de a 
 
 ### Bányatiszt és háztulajdonos
 
-A bánya újranyitása után Kara úgy gondolta, hogy Gond nem véletlenül vezette őt erre a helyre, és minden „szaktudását” bevetette, hogy a bánya újra régi dicsőségében tündököljön. Kapott egy régi, romos ingatlant is a városka határában (a lakók legnagyobb örömére). Ebben örömét lelte, mert mindig volt min javítania és újítania. A modora ellenére a helyiek egy idő után elismeréssel tekintettek rá: hátha tényleg van valami abban, amit olyan bőszen hirdet.
+A bánya újranyitása után Kara úgy gondolta, hogy Gond nem véletlenül vezette őt erre a helyre, és minden „szaktudását” bevetette, hogy a bánya újra régi dicsőségében tündököljön. Kapott egy régi, romos ingatlant is a városka határában (a lakók legnagyobb örömére). Ebben kedvét lelte, mert mindig volt min javítania és újítania. A modora ellenére a helyiek egy idő után elismeréssel tekintettek rá: hátha tényleg van valami abban, amit olyan bőszen hirdet.
 
-A bánya munkásai ezzel szemben az idő múlásával elfelejtették korábbi hőstetteit, a főnökösködő, „soha semmi sem jó” hozzáállása miatt, amíg bányatisztként tevékenykedett odalent. Kifogásolták, hogy minden adandó alkalommal akadályozta a bányában lévő **Moradin-szentély** helyreállítását és újraszentelését, mert, bár tisztelte az istenséget, mindenáron Gond nevére akarta újraszentelni a romos csarnokot.
+A bánya munkásai viszont idővel elfelejtették a korábbi hőstetteit, mert bányatisztként odalent folyton főnökösködött, és „soha semmi sem volt jó” neki. Kifogásolták, hogy minden adandó alkalommal akadályozta a bányában lévő **Moradin-szentély** helyreállítását és újraszentelését, mert, bár tisztelte az istenséget, mindenáron Gond nevére akarta újraszentelni a romos csarnokot.
 
 ### A szentély ügye
 
-A végső összetűzés akkor csúcsosodott ki, amikor Kara hazalátogatott a távoli családjához, hogy beszámoljon a kalandjairól, az újdonsült vagyonáról és a földjéről. Közben a város megegyezett, hogy azonnal rendbe hozzák Moradin oltárát. Ebben a település minden lakója segédkezett, és mire Kara visszaért, már nem volt hely Gond szentélyének.
+Az ellentét akkor csúcsosodott ki, amikor Kara hazalátogatott a távoli családjához, hogy beszámoljon a kalandjairól, az újdonsült vagyonáról és a földjéről. Közben a város megegyezett, hogy azonnal rendbe hozzák Moradin oltárát. Ebben a település minden lakója segédkezett, és mire Kara visszaért, már nem volt hely Gond szentélyének.
 
 Próbáltak megegyezni vele, hogy a bejáratnál akár egy kápolnát is felhúznak az innováció istenének, de hajthatatlan volt. Kijelentette, hogy a lakosok még nem értek meg Gond isteni fényére, és bejelentette a zarándoklatát: hogy jobban elmélyüljön a hitben, és igazi lelkipásztorként térhessen vissza, ezzel is példát mutatva az örökös fejlődésben!
 
@@ -65,7 +65,7 @@ Gond híveinek legközelebbi nagyobb központja Baldur's Gate-ben volt, így arr
 
 ### A Csodák Csarnoka
 
-Amikor végül megérkezett, úgy gondolta, dicső fogadtatásban lesz része, hiszen ő Gond kiválasztottja. A **Csodák Csarnokának** (High Hall of Wonders) mesterei viszont csak egy zarándokot láttak benne. Nem akart feszültséget kelteni, de mivel a saját hittársai is csak zarándokként bántak vele, a türelme napról napra fogyott.
+Amikor végül megérkezett, úgy gondolta, dicső fogadtatásban lesz része, hiszen ő Gond kiválasztottja. A **Csodák Csarnokának** (High House of Wonders) mesterei viszont csak egy zarándokot láttak benne. Nem akart feszültséget kelteni, de mivel a saját hittársai is csak zarándokként bántak vele, a türelme napról napra fogyott.
 
 Az érzés kölcsönös volt: valódi feltalálás és szerelgetés helyett inkább a tőle már megszokott módon „buzdította” a mesterembereket, és egyre többet sérelmezte, hogy nem nevezték ki egyenesen Artificernek. Eleinte néhányan viccesnek találták, de ahogy telt az idő, és a fejlődés semmi jelét nem mutatta, a helyiek türelme is egyre fogyott.
 
@@ -91,7 +91,7 @@ Természetesen akadtak fülek, amelyek befogadták az „Új Gondita Igét”, �
 
 ### Találkozás Fennivel és Eligorral
 
-Neverwinter egyik forgalmasabb fogadójában botlott bele Fenniba és Eligorba, éppen amikor az új könyvét és a Gondita Reformációt népszerűsítette. Amint meglátták, Eligor már fordult is volna ki, de Kara hamarabb vette észre Fennit, és rögtön odasietett régi „barátjához”.
+Neverwinter egyik forgalmasabb fogadójában botlott bele Fennibe és Eligorba, éppen amikor az új könyvét és a Gondita Reformációt népszerűsítette. Amint meglátták, Eligor már fordult is volna ki, de Kara hamarabb vette észre Fennit, és rögtön odasietett régi „barátjához”.
 
 Először megkérdezte, ki ez a vén félelf, akivel együtt kalandozik. Eligor egy pillanatra fellélegzett, hogy nem ismerte meg. Ez azonban nem tartott sokáig, mert Fenni újra bemutatta őket egymásnak (főleg a saját szórakoztatására).
 

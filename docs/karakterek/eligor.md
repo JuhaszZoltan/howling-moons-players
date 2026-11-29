@@ -14,10 +14,12 @@
 | **Háttér** | [Noble](https://5e.tools/backgrounds.html#noble_xphb) |
 | **Alignment** | Chaotic Good |
 | **Hit** | Tymora |
-| **Alkat** | Férfi, 30 éves, Medium, 176 cm, 155 lb |
-| **Külső** | Bőr: pale brown · Szem: green/brown · Haj: gray |
+| **Alkat** | Férfi, 30 éves, Medium, 176 cm, 70 kg |
+| **Külső** | Bőr: halványbarna · Szem: zöldesbarna · Haj: ősz |
 | **XP** | 51 753 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
-**Előtörténet:** [Eligor előtörténete](eligor-elotortenet.md)
+
+
+[Eligor előtörténete →](eligor-elotortenet.md){ .md-button .hm-backstory-btn }
 
 <br clear="right">
 
@@ -50,6 +52,8 @@
 
 **Skills**
 
+<div class="hm-skills-wide" markdown>
+
 | Skill | | Bónusz | Skill | | Bónusz |
 | --- | --- | --- | --- | --- | --- |
 | Acrobatics (DEX) | ½ | +3 | Medicine (WIS) | ½ | +2 |
@@ -62,6 +66,32 @@
 | **Intimidation** (CHA) | ● | +8 | **Stealth** (DEX) | ● | +5 |
 | Investigation (INT) | ½ | +2 | Survival (WIS) | ½ | +2 |
 
+</div>
+
+<div class="hm-skills-narrow" markdown>
+
+| Skill | | Bónusz |
+| --- | --- | --- |
+| Acrobatics (DEX) | ½ | +3 |
+| Animal Handling (WIS) | ½ | +2 |
+| **Arcana** (INT) | ● | +4 |
+| Athletics (STR) | ½ | +0 |
+| **Deception** (CHA) | ● | +8 |
+| **History** (INT) | ● | +4 |
+| **Insight** (WIS) | ● | +4 |
+| **Intimidation** (CHA) | ● | +8 |
+| Investigation (INT) | ½ | +2 |
+| Medicine (WIS) | ½ | +2 |
+| Nature (INT) | ½ | +2 |
+| **Perception** (WIS) | ● | +4 |
+| **Performance** (CHA) | ●● | +11 |
+| **Persuasion** (CHA) | ●● | +11 |
+| Religion (INT) | ½ | +2 |
+| Sleight of Hand (DEX) | ½ | +3 |
+| **Stealth** (DEX) | ● | +5 |
+| Survival (WIS) | ½ | +2 |
+
+</div>
 **Jártasságok**
 
 - **Armor:** Light Armor
@@ -71,11 +101,15 @@
 
 **Támadások**
 
+<div class="hm-attacks" markdown>
+
 | Név | Találat | Sebzés | Megjegyzés |
 | --- | --- | --- | --- |
 | [Crossbow, Light](https://5e.tools/items.html#light%20crossbow_xphb) | +5 | 1d8+2 Piercing | Simple, Ammunition, Loading, Range, Two-Handed, Slow, Range (80/320) |
 | [Fire Bolt](https://5e.tools/spells.html#fire%20bolt_xphb) | +8 | 2d10 Fire | V, S |
 | Unarmed Strike | +2 | 0 Bludgeoning |  |
+
+</div>
 
 ---
 

@@ -114,5 +114,5 @@ A spinoff „mi lett volna, ha” részét mindenki ismeri; ezek a hozzá tartoz
 [^zhentilkeep]: A wiki szerint Zhentil Keepet 1383 DR-ben lerombolták. Hogy 1501 DR-ben milyen állapotban van, az a kampányban derül ki.
 [^mythallar]: A kánonban a mythallarok a netheri repülő városokat táplálták. Az illúzió-szikla alatti romok gömbjei egy kisebb, valószínűleg módosított hálózat részei, saját működéssel.
 [^garaele]: A kánonban Garaele él, és Phandalinban szolgál. A mi vonalunkon Bowgentle lichje megölte.
-[^bowgentle]: A kánonban Bowgentle régen halott varázsló. A mi vonalunkon lichként tért vissza, és ő ölte meg Garaele-t.
+[^bowgentle]: A kánonban Bowgentle régen halott varázsló. A mi vonalunkon lichként tért vissza, és ő ölte meg Garaele-t. Eligor előtörténetében a magyarított nevén, **Gavallér**ként szerepel.
 [^gunpowder]: A Sewer Rats-ban Realmspace-ben a hagyományos puskapor nem működik, mert Gond „visszavette” a használatát a halandóktól; ez a mi vonalunk sajátja.

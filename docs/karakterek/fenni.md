@@ -15,10 +15,12 @@
 | **Háttér** | [Merchant](https://5e.tools/backgrounds.html#merchant_xphb) |
 | **Alignment** | Chaotic Good |
 | **Hit** | Nature |
-| **Alkat** | Nő, 30 éves, Small, 81 cm, 35 lb |
-| **Külső** | Bőr: fair · Szem: brown · Haj: brown, rövid |
+| **Alkat** | Nő, 30 éves, Small, 81 cm, 16 kg |
+| **Külső** | Bőr: világos · Szem: barna · Haj: barna, rövid |
 | **XP** | 51 753 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
-**Előtörténet:** [Fenni előtörténete](fenni-elotortenet.md)
+
+
+[Fenni előtörténete →](fenni-elotortenet.md){ .md-button .hm-backstory-btn }
 
 <br clear="right">
 
@@ -51,6 +53,8 @@
 
 **Skills**
 
+<div class="hm-skills-wide" markdown>
+
 | Skill | | Bónusz | Skill | | Bónusz |
 | --- | --- | --- | --- | --- | --- |
 | Acrobatics (DEX) |  | +2 | Medicine (WIS) |  | +4 |
@@ -63,6 +67,32 @@
 | Intimidation (CHA) |  | +0 | **Stealth** (DEX) | ● | +5 |
 | Investigation (INT) |  | +0 | **Survival** (WIS) | ● | +7 |
 
+</div>
+
+<div class="hm-skills-narrow" markdown>
+
+| Skill | | Bónusz |
+| --- | --- | --- |
+| Acrobatics (DEX) |  | +2 |
+| **Animal Handling** (WIS) | ●● | +10 |
+| Arcana (INT) |  | +0 |
+| Athletics (STR) |  | -1 |
+| Deception (CHA) |  | +0 |
+| History (INT) |  | +0 |
+| Insight (WIS) |  | +4 |
+| Intimidation (CHA) |  | +0 |
+| Investigation (INT) |  | +0 |
+| Medicine (WIS) |  | +4 |
+| Nature (INT) |  | +0 |
+| **Perception** (WIS) | ● | +7 |
+| Performance (CHA) |  | +0 |
+| **Persuasion** (CHA) | ● | +3 |
+| Religion (INT) |  | +0 |
+| Sleight of Hand (DEX) |  | +2 |
+| **Stealth** (DEX) | ● | +5 |
+| **Survival** (WIS) | ● | +7 |
+
+</div>
 **Jártasságok**
 
 - **Armor:** Light Armor, Medium Armor, Shields
@@ -72,12 +102,16 @@
 
 **Támadások**
 
+<div class="hm-attacks" markdown>
+
 | Név | Találat | Sebzés | Megjegyzés |
 | --- | --- | --- | --- |
 | [Club, +1](https://5e.tools/items.html#%2B1%20club_xdmg) | +3 | 1d4 Bludgeoning | Simple, Light, Slow |
 | [Shillelagh](https://5e.tools/spells.html#shillelagh_xphb) | +7 | 1d10+4 Bludgeoning | V, S, M, 1 perc |
 | [Starry Wisp](https://5e.tools/spells.html#starry%20wisp_xphb) | +7 | 2d8 Radiant | V, S |
 | Unarmed Strike | +2 | 0 Bludgeoning |  |
+
+</div>
 
 ---
 
@@ -127,7 +161,7 @@
 
 ## Felszerelés
 
-**Mágikus tárgyak:** [Goggles of Night](https://5e.tools/items.html#goggles%20of%20night_xdmg) · [Ring of Protection](https://5e.tools/items.html#ring%20of%20protection_xdmg) *(attuned)* · [Club, +1](https://5e.tools/items.html#%2B1%20club_xdmg) · [Sentinel Shield](https://5e.tools/items.html#sentinel%20shield_xdmg) · [Bag of Holding](https://5e.tools/items.html#bag%20of%20holding_xdmg) · [Cloak of Elvenkind](https://5e.tools/items.html#cloak%20of%20elvenkind_xdmg) *(attuned)* · [Mariner's Breastplate](https://5e.tools/items.html#mariner%27s%20breastplate_xdmg) · [Rope of Mending](https://5e.tools/items.html#rope%20of%20mending_xdmg)
+**Mágikus tárgyak:** [Goggles of Night](https://5e.tools/items.html#goggles%20of%20night_xdmg) · [Ring of Protection](https://5e.tools/items.html#ring%20of%20protection_xdmg) *(attuned)* · [Club, +1](https://5e.tools/items.html#%2B1%20club_xdmg) · [Sentinel Shield](https://5e.tools/items.html#sentinel%20shield_xdmg) · [Bag of Holding](https://5e.tools/items.html#bag%20of%20holding_xdmg) · [Cloak of Elvenkind](https://5e.tools/items.html#cloak%20of%20elvenkind_xdmg) *(attuned)* · [Mariner's Breastplate](https://5e.tools/items.html#mariner%27s%20breastplate_xdmg) · [Rope of Mending](https://5e.tools/items.html#rope%20of%20mending_xdmg) · [Sending Stone](https://5e.tools/items.html#sending%20stones_xdmg) (a pár egyik köve; a másik Mirtnél van)
 
 **Bájitalok és fogyóeszközök:** [Potion of Healing](https://5e.tools/items.html#potion%20of%20healing_xdmg) ×2 · [Potion of Climbing](https://5e.tools/items.html#potion%20of%20climbing_xdmg) · [Potion of Fire Resistance](https://5e.tools/items.html#potion%20of%20fire%20resistance_xdmg) · [Potion of Cold Resistance](https://5e.tools/items.html#potion%20of%20cold%20resistance_xdmg) · [Potion of Growth](https://5e.tools/items.html#potion%20of%20growth_xdmg)
 

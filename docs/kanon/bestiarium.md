@@ -13,9 +13,9 @@ hide:
 
 ## Spell Leech
 
-<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Creatures/Spell%20Leech.webp" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <a href="https://5e.tools/">5e.tools</a></figcaption></figure>
+<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Creatures/Spell%20Leech.webp" alt="Spell Leech" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <cite>Monsters of Drakkenheim</cite></figcaption></figure>
 
-*Fekete, kövér, nyálkás test, olajosan csillogó bőr. Tekereg és mászik, aztán éles visítással a prédájára veti magát.*
+*Kék, kövér, nyálkás test, olajosan csillogó bőr. Tekereg és mászik, aztán éles visítással a prédájára veti magát.*
 
 A piócák a vérrel dolgozó alkimisták és gyógyítók régi segédei: érvágásra és vérátömlesztésre tartják őket, nagy számban. A kísérletező fajta tudósok aztán új piócákat tenyésztettek belőlük. Úgy tartják, hogy a született varázshasználók tehetsége a vérükben öröklődik, és a spell leech ennek a hitnek a gyümölcse: olyan pióca, amely a vérrel együtt a varázserőt is kiszívja. A kísérletek többsége kudarc lett vagy csak rövid ideig működött, de ez a lény megmaradt.
 
@@ -23,13 +23,13 @@ A spell leech rátapad az áldozatára, és a varázserejét a saját mirigyeibe
 
 Hogy honnan kerültek Anauroch homokjába, nem tudjátok.
 
-**Ahol találkoztatok vele:** 1. session. A karavántábort elárasztották a „mágiaszívó csigák”, közvetlenül azelőtt, hogy a [phaerimm](bestiarium.md#phaerimm) megtámadta a tábort. [Niemeth](npc-jegyzet.md#niemeth) látványosan kiborult a láttukon.
+**Ahol találkoztatok velük:** 1. session. A karavántábort elárasztották a „mágiaszívó csigák”, közvetlenül azelőtt, hogy a [phaerimm](bestiarium.md#phaerimm) megtámadta a tábort. [Niemeth](npc-jegyzet.md#niemeth) látványosan kiborult a láttukon.
 
 ---
 
 ## Phaerimm
 
-<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/FRAiF/Phaerimm%20Agent.webp" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <a href="https://5e.tools/">5e.tools</a></figcaption></figure>
+<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/FRAiF/Phaerimm%20Agent.webp" alt="Phaerimm" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <cite>Forgotten Realms: Adventures in Faerûn</cite></figcaption></figure>
 
 *Kúp alakú test, amely hullámozva siklik a levegőben. Elöl széles, lapos száj, körülötte négy finom kar, hátul mérges fullánk.*
 
@@ -43,7 +43,7 @@ Az ősi phaerimmek pusztították el a hajdan hatalmas Netheril birodalmát: els
 
 ## Bedin thrallok (a „bábok”)
 
-<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/bestiary/bedine-thrall.webp" alt="" loading="lazy"></figure>
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/bestiary/bedine-thrall.webp" alt="Bedin thrallok (a bábok)" loading="lazy"></figure>
 
 *Bedin harcos üveges, lilán derengő szemmel, a handzsárja markolatából kékes idegszálak futnak a karjába.*
 
@@ -57,7 +57,7 @@ Az ősi phaerimmek pusztították el a hajdan hatalmas Netheril birodalmát: els
 
 ## Blackguard
 
-<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/bedine-blackguard.webp" alt="" loading="lazy"></figure>
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/bedine-blackguard.webp" alt="Blackguard" loading="lazy"></figure>
 
 *Páncélos alak, akinek a fegyverzetén és a jelenlétén is ott ül valami baljós.*
 
@@ -69,43 +69,43 @@ A blackguardok olyan paladinok, akik megszegték szent esküjüket, és azóta a
 
 ## Shadow Demon
 
-<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/XMM/Shadow%20Demon.webp" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <a href="https://5e.tools/">5e.tools</a></figcaption></figure>
+<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/XMM/Shadow%20Demon.webp" alt="Shadow Demon" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <cite>Monster Manual (2025)</cite></figcaption></figure>
 
 *Testetlen, sötét alak, amely csak homályosan emlékeztet arra, ami egykor volt.*
 
 A shadow demon akkor születik, amikor egy kivételesen gonosz démont elpusztítanak, és nem tud újra testet ölteni az Abyssban. Ami marad belőle, az a gonoszsága testetlen maradéka. Sötét helyeken lapul, és arra törekszik, hogy visszanyerje egykori hatalmát, és bosszút álljon azokon, akik elpusztították. Ehhez gyakran erősebb démonok vagy halandó varázshasználók szolgálatába szegődik, és alkudozik, fenyeget vagy lelkeket romlaszt meg. A visszatérés évszázadokba telhet, ha egyáltalán sikerül.
 
-**Ahol találkoztatok vele:** 4. session, a romok első terme. A fáklyák árnyékaiból bukkantak elő, és csatlakoztak a harchoz. A harc után a testük eltűnt.
+**Ahol találkoztatok velük:** 4. session, a romok első terme. A fáklyák árnyékaiból bukkantak elő, és csatlakoztak a harchoz. A harc után a testük eltűnt.
 
 ---
 
 ## Ghoul
 
-<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/XMM/Ghouls.webp" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <a href="https://5e.tools/">5e.tools</a></figcaption></figure>
+<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/XMM/Ghouls.webp" alt="Ghoul" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <cite>Monster Manual (2025)</cite></figcaption></figure>
 
 *Csontsovány, élő hullák, természetellenesen hosszú nyelvvel.*
 
 A ghoulok falkában járják a katakombákat és romokat, és a halottak húsára vadásznak, meg azokéra, akik nemsokára halottak lesznek. A karmuk megbéníthatja az áldozatot.
 
-**Ahol találkoztatok vele:** 5. session. [Tarik](npc-jegyzet.md#tarik) idézte elő őket a harcban; kettő [Nero](../karakterek/nero.md) Lightning Boltjától azonnal elporladt.
+**Ahol találkoztatok velük:** 5. session. [Tarik](npc-jegyzet.md#tarik) idézte elő őket a harcban; kettő [Nero](../karakterek/nero.md) Lightning Boltjától azonnal elporladt.
 
 ---
 
 ## Helmed Horror
 
-<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/XMM/Helmed%20Horror.webp" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <a href="https://5e.tools/">5e.tools</a></figcaption></figure>
+<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/XMM/Helmed%20Horror.webp" alt="Helmed Horror" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <cite>Monster Manual (2025)</cite></figcaption></figure>
 
 *Üres páncél, amely katona módjára mozog és harcol.*
 
 Mágiával életre keltett páncél. Nem esztelen gépezet: van benne egy katona ravaszsága, és ellenáll a pusztító mágiának. A neve baljós, de hűségesen szolgálja a teremtőjét, és azt a feladatot végzi, amelyet kapott, legyen az őrzés, kíséret vagy vadászat.
 
-**Ahol találkoztatok vele:** 5. session. [Tarik](npc-jegyzet.md#tarik) két páncélos őrszeme a barlang bejáratát védte a halála után is, amíg távolról le nem szedtétek őket.
+**Ahol találkoztatok velük:** 5. session. [Tarik](npc-jegyzet.md#tarik) két páncélos őrszeme a barlang bejáratát védte a halála után is, amíg távolról le nem szedtétek őket.
 
 ---
 
 ## Umber Hulk
 
-<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/XMM/Umber%20Hulk.webp" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <a href="https://5e.tools/">5e.tools</a></figcaption></figure>
+<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/XMM/Umber%20Hulk.webp" alt="Umber Hulk" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <cite>Monster Manual (2025)</cite></figcaption></figure>
 
 *Ökörnél nagyobb, páncélos hátú, kétlábú fenevad, hatalmas rágókkal.*
 
@@ -117,19 +117,19 @@ Az umber hulkok a föld mélyén ásnak, és mindent felfalnak, amit a rágóik 
 
 ## Swarm of Insects
 
-<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/XMM/Swarm%20of%20Insects.webp" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <a href="https://5e.tools/">5e.tools</a></figcaption></figure>
+<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/XMM/Swarm%20of%20Insects.webp" alt="Swarm of Insects" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <cite>Monster Manual (2025)</cite></figcaption></figure>
 
 *Húsevő rovarok tömege, amely egyetlen lényként mozog.*
 
 A rovarraj egyenként jelentéktelen, de együtt veszélyes: elárasztja az áldozatát, befurakodik a páncél alá, és ezer apró harapással marcangol. Fegyverrel nehéz ellene védekezni; a tűz és a nagy területre ható varázslat jobban hat rá.
 
-**Ahol találkoztatok vele:** 5. session, a fenevad barlangja. Az egyik gubóból törtek elő, és [Kara](../karakterek/kara.md) páncélja alá másztak. [Eligor](../karakterek/eligor.md) Heat Metalja égette meg őket.
+**Ahol találkoztatok velük:** 5. session, a fenevad barlangja. Az egyik gubóból törtek elő, és [Kara](../karakterek/kara.md) páncélja alá másztak. [Eligor](../karakterek/eligor.md) Heat Metalja égette meg őket.
 
 ---
 
 ## Stone Golem
 
-<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/XMM/Stone%20Golem.webp" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <a href="https://5e.tools/">5e.tools</a></figcaption></figure>
+<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/XMM/Stone%20Golem.webp" alt="Stone Golem" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <cite>Monster Manual (2025)</cite></figcaption></figure>
 
 *Hatalmas, faragott kőalak.*
 
@@ -141,10 +141,10 @@ A kőgólemeket mágia kelti életre, és ettől erősebbek, mint a kő, amelyb�
 
 ## Flameskull
 
-<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/XMM/Flameskull.webp" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <a href="https://5e.tools/">5e.tools</a></figcaption></figure>
+<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/XMM/Flameskull.webp" alt="Flameskull" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <cite>Monster Manual (2025)</cite></figcaption></figure>
 
 *Mágikus tűzben lángoló, lebegő koponya.*
 
 A lángoló koponyák halott varázshasználók maradványaiból kelnek életre: vagy egy nekromanta támasztja fel őket, vagy a saját mágikus megszállottságuk hajtja őket tovább a halálon túl. Sokszor a teremtőjüket szolgálják őrként. Tűzzel és pusztító varázslatokkal támadnak, és a lángjuk feltámad, ha dühösek.
 
-**Ahol találkoztatok vele:** 5. session, a lépcsős csarnok. Kettő lebeg ide-oda a [gólem](bestiarium.md#stone-golem) körül. Mozognak, de nem felétek; nem mentetek a közelükbe.
+**Ahol találkoztatok velük:** 5. session, a lépcsős csarnok. Kettő lebeg ide-oda a [gólem](bestiarium.md#stone-golem) körül. Mozognak, de nem felétek; nem mentetek a közelükbe.

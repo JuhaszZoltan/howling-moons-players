@@ -1,7 +1,13 @@
 {% extends "base.html" %}
+{% set hm_map = page and page.url == "naplo/terkep/" %}
 {% block extrahead %}
   <meta name="robots" content="noindex, nofollow">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap&subset=latin-ext" rel="stylesheet">
+  {% if hm_map %}<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">{% endif %}
+{% endblock %}
+{% block scripts %}
+  {% if hm_map %}<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>{% endif %}
+  {{ super() }}
 {% endblock %}

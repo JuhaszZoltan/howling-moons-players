@@ -51,12 +51,10 @@ markdown_extensions:
   - pymdownx.details
 
 extra_css:
-  - https://unpkg.com/leaflet@1.9.4/dist/leaflet.css
   - stylesheets/extra.css
   - stylesheets/pcs.css
 
 extra_javascript:
-  - https://unpkg.com/leaflet@1.9.4/dist/leaflet.js
   - javascripts/map.js
   - javascripts/nav-dropdown.js
   - javascripts/pcs.js
@@ -78,6 +76,7 @@ nav:
       - Bestiárium: kanon/bestiarium.md
       - NPC-jegyzet: kanon/npc-jegyzet.md
   - Handoutok:
+      - handoutok/index.md
       - Yger levele Hopannak: handoutok/yger-level.md
       - Tarik naplója: handoutok/tarik-naploja.md
       - Az ó-netheri lapok fordítása: handoutok/o-netheri-lapok.md

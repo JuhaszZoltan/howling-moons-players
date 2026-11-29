@@ -22,6 +22,42 @@
     tab.classList.add("hm-has-dropdown");
     tab.appendChild(ul);
   });
+
+  /* Érintőképernyőn (tablet) az első bökés csak kinyitja a legördülőt, a második visz az oldalra. */
+  var touch = false;
+  document.addEventListener("pointerdown", function (e) { touch = e.pointerType === "touch" || e.pointerType === "pen"; }, true);
+  document.querySelectorAll(".md-tabs__item.hm-has-dropdown > .md-tabs__link").forEach(function (a) {
+    a.setAttribute("aria-haspopup", "true");
+    a.setAttribute("aria-expanded", "false");
+    a.addEventListener("click", function (e) {
+      var item = a.parentElement;
+      if (!touch || item.classList.contains("hm-open")) return;
+      e.preventDefault();
+      document.querySelectorAll(".md-tabs__item.hm-open").forEach(function (o) {
+        o.classList.remove("hm-open");
+        o.querySelector(".md-tabs__link").setAttribute("aria-expanded", "false");
+      });
+      item.classList.add("hm-open");
+      a.setAttribute("aria-expanded", "true");
+    });
+  });
+  document.addEventListener("click", function (e) {
+    if (e.target.closest(".md-tabs__item.hm-has-dropdown")) return;
+    document.querySelectorAll(".md-tabs__item.hm-open").forEach(function (o) {
+      o.classList.remove("hm-open");
+      o.querySelector(".md-tabs__link").setAttribute("aria-expanded", "false");
+    });
+  });
+})();
+
+/* A még nem elérhető menüpontok (A hajó, Csillagtérkép) billentyűzettel se legyenek elérhetők. */
+(function () {
+  document.querySelectorAll('a[href$="hajo/"], a[href$="csillagterkep/"]').forEach(function (a) {
+    if (!a.closest(".md-tabs, .md-nav")) return;
+    a.setAttribute("tabindex", "-1");
+    a.setAttribute("aria-disabled", "true");
+    a.addEventListener("click", function (e) { e.preventDefault(); });
+  });
 })();
 
 /* A fejléc címe (Howling Moons) is a kezdőlapra visz, mint a logó; külön Kezdőlap menüpont nincs. */

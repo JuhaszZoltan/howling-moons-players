@@ -14,10 +14,12 @@
 | **Háttér** | [Guard](https://5e.tools/backgrounds.html#guard_xphb) |
 | **Alignment** | Lawful Neutral |
 | **Hit** | – |
-| **Alkat** | Medium |
-| **Külső** | – |
+| **Alkat** | Nő, 30 éves, Medium (alacsony, a Medium alsó határán; magasság, súly: nincs megadva) |
+| **Külső** | nincs megadva |
 | **XP** | 51 753 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
-**Előtörténet:** [Kaya előtörténete](kaya-elotortenet.md)
+
+
+[Kaya előtörténete →](kaya-elotortenet.md){ .md-button .hm-backstory-btn }
 
 <br clear="right">
 
@@ -49,6 +51,8 @@
 
 **Skills**
 
+<div class="hm-skills-wide" markdown>
+
 | Skill | | Bónusz | Skill | | Bónusz |
 | --- | --- | --- | --- | --- | --- |
 | Acrobatics (DEX) |  | +1 | Medicine (WIS) |  | +0 |
@@ -61,6 +65,32 @@
 | Intimidation (CHA) |  | +0 | Stealth (DEX) |  | +1 |
 | **Investigation** (INT) | ●● | +9 | **Survival** (WIS) | ● | +3 |
 
+</div>
+
+<div class="hm-skills-narrow" markdown>
+
+| Skill | | Bónusz |
+| --- | --- | --- |
+| Acrobatics (DEX) |  | +1 |
+| Animal Handling (WIS) |  | +0 |
+| Arcana (INT) |  | +3 |
+| **Athletics** (STR) | ● | +7 |
+| Deception (CHA) |  | +0 |
+| History (INT) |  | +3 |
+| **Insight** (WIS) | ● | +3 |
+| Intimidation (CHA) |  | +0 |
+| **Investigation** (INT) | ●● | +9 |
+| Medicine (WIS) |  | +0 |
+| Nature (INT) |  | +3 |
+| **Perception** (WIS) | ● | +3 |
+| Performance (CHA) |  | +0 |
+| Persuasion (CHA) |  | +0 |
+| Religion (INT) |  | +3 |
+| Sleight of Hand (DEX) |  | +1 |
+| Stealth (DEX) |  | +1 |
+| **Survival** (WIS) | ● | +3 |
+
+</div>
 **Jártasságok**
 
 - **Armor:** Heavy Armor, Light Armor, Medium Armor, Shields
@@ -70,11 +100,15 @@
 
 **Támadások**
 
+<div class="hm-attacks" markdown>
+
 | Név | Találat | Sebzés | Megjegyzés |
 | --- | --- | --- | --- |
 | [Morningstar of Warning](https://5e.tools/items.html#morningstar%20of%20warning_xdmg) | +7 | 1d8+4 Piercing | Martial, Sap |
 | [Poison Spray](https://5e.tools/spells.html#poison%20spray_xphb) | +6 | 2d12 Poison | V, S |
 | Unarmed Strike | +7 | 5 Bludgeoning |  |
+
+</div>
 
 ---
 

@@ -13,6 +13,6 @@ A térkép Faerûn 1372 DR-es állapotát mutatja, ezért néhány név a kampá
 
 ## Források
 
-- **Térkép:** *Faerûn 1372 DR*, David Bishop, 2021 (rajongói térkép). Megjelent: [r/TyrannyOfDragons](https://www.reddit.com/r/TyrannyOfDragons/comments/157u4ri/map_of_faerun/). Változtatás nélkül.
+- **Térkép:** *Faerûn 1372 DR*, David Bishop, 2021 (rajongói térkép). Megjelent: [r/TyrannyOfDragons](https://www.reddit.com/r/TyrannyOfDragons/comments/157u4ri/map_of_faerun/). Tartalmilag változatlan, webre tömörítve.
 - **Térképmotor:** [Leaflet](https://leafletjs.com/) (BSD-2 licenc).
 - **Helyszínek:** a kampánynapló és a [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Anauroch).
