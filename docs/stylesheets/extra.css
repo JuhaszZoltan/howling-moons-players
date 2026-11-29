@@ -374,12 +374,12 @@
 }
 .hm-pc-card__img {
   display: block;
-  aspect-ratio: 1 / 1;
+  overflow: hidden;
   border-bottom: 4px solid transparent;
   border-image: linear-gradient(90deg, var(--pc-a), var(--pc-b)) 1;
   background: var(--hm-elevated);
 }
-.md-typeset .hm-pc-card__img img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+.md-typeset .hm-pc-card__img img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 20%; }
 .hm-pc-card__body { display: flex; flex-direction: column; gap: 0.25rem; padding: 0.9rem 1.1rem 1.1rem; flex: 1; }
 .hm-pc-card__name {
   font-family: "Cinzel", serif;
