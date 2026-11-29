@@ -1,5 +1,8 @@
 # Kara
 
+<span class="hm-pc-marker" data-pc="kara" hidden></span>
+
+
 <img src="../../assets/pcs/Avatar.Kara.webp" alt="Kara portréja" width="300" align="right">
 
 *Gond háborús papja, törpe kézműves; nehéz páncélban, pajzzsal.*
@@ -14,9 +17,7 @@
 | **Hit** | Gond |
 | **Alkat** | Medium |
 | **Külső** | – |
-| **XP** | 40,000 |
-
-
+| **XP** | 51 753 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
 **Előtörténet:** [Kara előtörténete](kara-elotortenet.md)
 
 <br clear="right">
@@ -123,7 +124,7 @@ A prepared és a mindig prepared spellek; a többi lent, összecsukva.
 - **3rd level:** [Mass Healing Word](https://5e.tools/spells.html#mass%20healing%20word_xphb), [Aura of Vitality](https://5e.tools/spells.html#aura%20of%20vitality_xphb), [Speak with Dead](https://5e.tools/spells.html#speak%20with%20dead_xphb), [Beacon of Hope](https://5e.tools/spells.html#beacon%20of%20hope_xphb), ★ [Spirit Guardians](https://5e.tools/spells.html#spirit%20guardians_xphb), ★ [Crusader's Mantle](https://5e.tools/spells.html#crusader%27s%20mantle_xphb)
 - **4th level:** [Locate Creature](https://5e.tools/spells.html#locate%20creature_xphb), [Stone Shape](https://5e.tools/spells.html#stone%20shape_xphb), [Aura of Life](https://5e.tools/spells.html#aura%20of%20life_xphb), ★ [Freedom of Movement](https://5e.tools/spells.html#freedom%20of%20movement_xphb), ★ [Fire Shield](https://5e.tools/spells.html#fire%20shield_xphb)
 
-<details><summary>A többi elérhető cleric spell</summary>
+<details markdown="1"><summary>A többi elérhető cleric spell</summary>
 
 - **1st level:** [Bane](https://5e.tools/spells.html#bane_xphb), [Protection from Evil and Good](https://5e.tools/spells.html#protection%20from%20evil%20and%20good_xphb), [Purify Food and Drink](https://5e.tools/spells.html#purify%20food%20and%20drink_xphb) (ritual), [Command](https://5e.tools/spells.html#command_xphb), [Sanctuary](https://5e.tools/spells.html#sanctuary_xphb), [Create or Destroy Water](https://5e.tools/spells.html#create%20or%20destroy%20water_xphb), [Detect Evil and Good](https://5e.tools/spells.html#detect%20evil%20and%20good_xphb), [Detect Poison and Disease](https://5e.tools/spells.html#detect%20poison%20and%20disease_xphb) (ritual), [Detect Magic](https://5e.tools/spells.html#detect%20magic_xphb) (ritual), [Inflict Wounds](https://5e.tools/spells.html#inflict%20wounds_xphb)
 - **2nd level:** [Aid](https://5e.tools/spells.html#aid_xphb), [Prayer of Healing](https://5e.tools/spells.html#prayer%20of%20healing_xphb), [Protection from Poison](https://5e.tools/spells.html#protection%20from%20poison_xphb), [Blindness/Deafness](https://5e.tools/spells.html#blindness%2Fdeafness_xphb), [Gentle Repose](https://5e.tools/spells.html#gentle%20repose_xphb) (ritual), [Calm Emotions](https://5e.tools/spells.html#calm%20emotions_xphb), [Locate Object](https://5e.tools/spells.html#locate%20object_xphb), [Lesser Restoration](https://5e.tools/spells.html#lesser%20restoration_xphb), [Silence](https://5e.tools/spells.html#silence_xphb) (ritual), [Continual Flame](https://5e.tools/spells.html#continual%20flame_xphb), [Hold Person](https://5e.tools/spells.html#hold%20person_xphb), [Enhance Ability](https://5e.tools/spells.html#enhance%20ability_xphb), [Warding Bond](https://5e.tools/spells.html#warding%20bond_xphb), [Zone of Truth](https://5e.tools/spells.html#zone%20of%20truth_xphb)

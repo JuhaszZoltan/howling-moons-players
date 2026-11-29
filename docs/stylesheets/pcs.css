@@ -1,0 +1,6 @@
+/* A sync-player-site.py generálja a PC_COLORS táblából; kézzel ne szerkeszd. */
+body:has(.hm-pc-marker[data-pc="eligor"]), .hm-nav-pc[data-pc="eligor"] { --pc-a: #AB6DAC; --pc-b: #3E8E8A; }
+body:has(.hm-pc-marker[data-pc="fenni"]), .hm-nav-pc[data-pc="fenni"] { --pc-a: #507F62; --pc-b: #C9A227; }
+body:has(.hm-pc-marker[data-pc="kara"]), .hm-nav-pc[data-pc="kara"] { --pc-a: #91A1B2; --pc-b: #A0612E; }
+body:has(.hm-pc-marker[data-pc="kaya"]), .hm-nav-pc[data-pc="kaya"] { --pc-a: #7F513E; --pc-b: #8E3A6E; }
+body:has(.hm-pc-marker[data-pc="nero"]), .hm-nav-pc[data-pc="nero"] { --pc-a: #992E2E; --pc-b: #5F7FA8; }

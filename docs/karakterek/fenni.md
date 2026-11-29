@@ -1,5 +1,8 @@
 # Fenni
 
+<span class="hm-pc-marker" data-pc="fenni" hidden></span>
+
+
 <img src="../../assets/pcs/Avatar.Fenni.webp" alt="Fenni portréja" width="300" align="right">
 
 *Beast Master ranger halfling; nála van a Mirttel összekötő sending stone.*
@@ -14,9 +17,7 @@
 | **Hit** | Nature |
 | **Alkat** | Nő, 30 éves, Small, 81 cm, 35 lb |
 | **Külső** | Bőr: fair · Szem: brown · Haj: brown, rövid |
-| **XP** | 40,000 |
-
-
+| **XP** | 51 753 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
 **Előtörténet:** [Fenni előtörténete](fenni-elotortenet.md)
 
 <br clear="right">

@@ -53,11 +53,13 @@ markdown_extensions:
 extra_css:
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.css
   - stylesheets/extra.css
+  - stylesheets/pcs.css
 
 extra_javascript:
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.js
   - javascripts/map.js
   - javascripts/nav-dropdown.js
+  - javascripts/pcs.js
 
 nav:
   - Kampánynapló: naplo/kampanynaplo.md
@@ -73,6 +75,8 @@ nav:
       - Spelljammer: kanon/spelljammer.md
       - Sewer Rats Story: kanon/sewer-rats-story.md
       - Térkép: naplo/terkep.md
+      - Bestiárium: kanon/bestiarium.md
+      - NPC-jegyzet: kanon/npc-jegyzet.md
   - Handoutok:
       - Yger levele Hopannak: handoutok/yger-level.md
       - Tarik naplója: handoutok/tarik-naploja.md

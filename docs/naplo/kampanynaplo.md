@@ -1,8 +1,26 @@
-# Howling Moons – az eddigi sessionök
+---
+hide:
+  - navigation
+---
+
+<span class="hm-toc-left" hidden></span>
+
+# Howling Moons – az eddigi kalandok
 
 > Ez az eddigi játékülések rövid összefoglalója, ahogy a karakterek átélték őket.
 > A dátumok a Harptos-naptár szerint, Dale Reckoning (DR) évszámítással.
 > **Kérés:** olvassátok el, és ha szerintetek valami kimaradt, rosszul emlékszem rá, vagy a karakteretek mást tud róla, írjátok meg!
+
+
+## A csapat állása {#a-csapat-allasa}
+
+<div class="hm-xp-status">
+<div class="hm-xp-top"><span class="hm-xp-lvl">8. szint</span><span class="hm-xp-total">51 753<small>XP</small></span><span class="hm-xp-note">közös: mindenkinek ugyanannyi, akkor is, ha nem volt ott az ülésen</span></div>
+<div class="hm-xp-frame"><div class="hm-xpbar"><span class="hm-xp-harc" style="width:6.43%"></span><span class="hm-xp-quest" style="width:3.57%"></span><span class="hm-xp-quest" style="width:7.14%"></span><span class="hm-xp-skill" style="width:7.14%"></span><span class="hm-xp-skill" style="width:3.57%"></span><span class="hm-xp-skill" style="width:3.57%"></span><span class="hm-xp-quest" style="width:7.14%"></span><span class="hm-xp-harc" style="width:23.00%"></span><span class="hm-xp-quest" style="width:3.57%"></span><span class="hm-xp-skill" style="width:12.14%"></span><span class="hm-xp-skill" style="width:3.57%"></span><span class="hm-xp-harc" style="width:11.43%"></span><span class="hm-xp-quest" style="width:3.57%"></span><span class="hm-xp-harc" style="width:4.14%"></span></div><div class="hm-xp-lbl"><span><svg class="hm-lantern" width="12" height="16" viewBox="0 0 18 22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 3h6M9 1v2"/><path d="M4 6h10l-1 2v8l1 2H4l1-2V8z"/><path d="M9 10.5c1.2 1 1.2 2.6 0 3.6-1.2-1-1.2-2.6 0-3.6z" fill="currentColor"/></svg>A 9. szint megvan: a következő biztonságos helyen léptek</span><span>14 000 / 14 000</span></div></div><div class="hm-xp-over"><div class="hm-xpbar hm-xpbar--thin"><span class="hm-xp-harc" style="width:0.33%"></span><span class="hm-xp-quest" style="width:6.25%"></span><span class="hm-xp-skill" style="width:10.62%"></span><span class="hm-xp-quest" style="width:3.12%"></span><span class="hm-xp-skill" style="width:3.12%"></span></div><div class="hm-xp-lbl"><span>9 → 10. szint (már gyűlik)</span><span>3 753 / 16 000</span></div></div>
+<div class="hm-xp-legend"><span><i class="hm-xp-harc"></i>harc</span><span><i class="hm-xp-skill"></i>skill: próbatétel harc nélkül</span><span><i class="hm-xp-quest"></i>quest: a küldetés fontos lépése</span><span><i class="hm-xp-prev"></i>korábbi sessionök</span></div>
+<p class="hm-xp-pol">Szintet lépni csak biztonságos helyen lehet; ami addig összegyűlik, nem vész el.</p>
+</div>
+
 
 ---
 
@@ -17,6 +35,9 @@ Egy karaván egy fekete adamantiumkazettát szállít Zhentil Keepbe, Anauroch s
 
 ## 1. session {#1-session}
 
+<span class="hm-xp-plus">+1 400 XP</span>
+<div class="hm-xp-sbar"><div class="hm-xpbar"><span class="hm-xp-harc" style="width:6.43%"></span><span class="hm-xp-quest" style="width:3.57%"></span></div><div class="hm-xp-lbl"><span>8 → 9. szint</span><span>a 9. szintig még <b>12 600 XP</b></span></div></div>
+
 </summary>
 
 **Időpont:** 1501 DR, Mirtul 10.
@@ -27,11 +48,13 @@ Egy karaván egy fekete adamantiumkazettát szállít Zhentil Keepbe, Anauroch s
 Furcsa, kék „mágiaszívó csigák” (valójában piócák) kezdenek előmászni mindenhonnan, majd a semmiből egy phaerimm támad a táborra. A csapat legyőzi.
 
 **Amit levontatok:**
+
 - Mihamarabb biztonságos helyre kell érni.
 - A phaerimm valószínűleg a kazettát akarta „megenni”.
 - Niemeth látványosan kiborult a piócák láttán, de nem beszélt róla.
 
----
+<div class="hm-xp-block" id="1-session-tapasztalat"><p class="hm-xp-title">Tapasztalat <span class="hm-xp-sum">+1 400 XP</span></p><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--harc">HARC</span><span class="hm-xp-text">Legyőzitek a tábort megtámadó phaerimmet és a mágiaszívó piócákat, Niemeth és Harold segítségével</span><span class="hm-xp-n">900</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Megvéditek a kazettát, és rájöttök, hogy a phaerimm épp azt akarta</span><span class="hm-xp-n">500</span></div><div class="hm-xp-foot"><span>A csapat ezzel együtt</span><b>35 400 XP</b></div></div>
+
 
 </details>
 
@@ -39,6 +62,9 @@ Furcsa, kék „mágiaszívó csigák” (valójában piócák) kezdenek előmá
 <summary markdown="block">
 
 ## 2. session {#2-session}
+
+<span class="hm-xp-plus">+2 500 XP</span>
+<div class="hm-xp-sbar"><div class="hm-xpbar"><span class="hm-xp-prev" style="width:10.00%"></span><span class="hm-xp-quest" style="width:7.14%"></span><span class="hm-xp-skill" style="width:7.14%"></span><span class="hm-xp-skill" style="width:3.57%"></span></div><div class="hm-xp-lbl"><span>8 → 9. szint</span><span>a 9. szintig még <b>10 100 XP</b></span></div></div>
 
 </summary>
 
@@ -56,6 +82,7 @@ Egy suhanc fiú (látszólag shade és bedin keverék) vámdíjat kér a „kara
 **Kontextus:** a karaván megérkezik a sivatag első biztonságos pihenőhelyére: egy zhent erődített, mesterséges oázishoz, amelyet egy lezuhant netheri város romjai mellé építettek. A terv: feltölteni a készleteket és itt tölteni az éjszakát.
 
 **Akikkel találkoztatok:**
+
 - **Urgran:** ork csapos, veterán katona. Készségesen beszélget, és itatja az utazókat.
 - **Annabel:** zhent felderítő. Hallottátok, ahogy phaerimm-támadásokról és komoly emberveszteségekről számol be az itt állomásozó katonáknak. Beszéltetek is vele: csapatot gyűjt egy tárgy visszaszerzésére.
 - **Larry:** lebegő, kristályszemű koponya. Állandóan fecseg, roppant idegesítő, és semmi haszna; a netheri romok alatt találták, azóta a helyőrségen van. A zhentek már átnéznek rajta.
@@ -74,7 +101,8 @@ Eligort elf származása megvédi a mágikus altatástól. Feltűnik neki, hogy 
 
 *Out of character: a beszélgetést mindannyian hallottátok, de a karakterek közül csak Nero tudja, mi hangzott el.*
 
----
+<div class="hm-xp-block" id="2-session-tapasztalat"><p class="hm-xp-title">Tapasztalat <span class="hm-xp-sum">+2 500 XP</span></p><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Biztonságban eléritek Vuerthylt, a sivatag első biztonságos pontját</span><span class="hm-xp-n">1 000</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Megnyeritek a vuerthyli dalpárbajt</span><span class="hm-xp-n">1 000</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">A kazetta átvizsgálásakor kitértek Eucolon faggatózása elől</span><span class="hm-xp-n">500</span></div><div class="hm-xp-foot"><span>A csapat ezzel együtt</span><b>37 900 XP</b></div></div>
+
 
 </details>
 
@@ -82,6 +110,9 @@ Eligort elf származása megvédi a mágikus altatástól. Feltűnik neki, hogy 
 <summary markdown="block">
 
 ## 3. session {#3-session}
+
+<span class="hm-xp-plus">+500 XP</span>
+<div class="hm-xp-sbar"><div class="hm-xpbar"><span class="hm-xp-prev" style="width:27.86%"></span><span class="hm-xp-skill" style="width:3.57%"></span></div><div class="hm-xp-lbl"><span>8 → 9. szint</span><span>a 9. szintig még <b>9 600 XP</b></span></div></div>
 
 </summary>
 
@@ -96,6 +127,7 @@ Eligort elf származása megvédi a mágikus altatástól. Feltűnik neki, hogy 
 **Az öntözőrendszer.** Kara megjavítja az oázis öntözőrendszerét. A helyőrség hálás, és Kara kap egy bizonylatot egy későbbi kifizetésről, amelyet a szervezet értéklerakatát őrző helyőrségekben pénzre válthat.
 
 **Egyéb:**
+
 - Larryt egész nap nem láttátok, de nem is hiányzott különösebben.
 - Nero és Eligor a lovaglógyíkjaik helyett zhent csatamént kap: **Sambuca** (kanca) Eligoré, **Ferris** (csődör) Neróé. A lovak továbbra is a Fekete Hálózat tulajdonai, de amíg az útjukat használjátok és a szállítólevelükkel utaztok, a rendelkezésetekre állnak. A többiek továbbra is szekéren utaznak.
 
@@ -113,7 +145,8 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 **A rúnák.** Fenni és Bundás éjszakai őrsége alatt a kazetta ismeretlen eredetű rúnák képét kezdi vetíteni a barlang falára. Nem tűnik veszélyesnek, inkább lenyűgözőnek, ezért Fenni nem zavarja meg a társai pihenését. A falon az egyik rúna élesebben felvillan; Fenni megjegyzi a helyét. Reggel tüzetesen átkutatjátok a barlangot, de teljesen üresnek találjátok. Ott, ahol a rúna felvillant, annak tükörképe van a sziklába vésve, és a véset ősréginek tűnik. Érdemi következtetést nem sikerült levonni.
 
----
+<div class="hm-xp-block" id="3-session-tapasztalat"><p class="hm-xp-title">Tapasztalat <span class="hm-xp-sum">+500 XP</span></p><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Megjavítjátok az oázis öntözőrendszerét</span><span class="hm-xp-n">500</span></div><div class="hm-xp-foot"><span>A csapat ezzel együtt</span><b>38 400 XP</b></div></div>
+
 
 </details>
 
@@ -121,6 +154,9 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 <summary markdown="block">
 
 ## 4. session {#4-session}
+
+<span class="hm-xp-plus">+4 720 XP</span>
+<div class="hm-xp-sbar"><div class="hm-xpbar"><span class="hm-xp-prev" style="width:31.43%"></span><span class="hm-xp-quest" style="width:7.14%"></span><span class="hm-xp-harc" style="width:23.00%"></span><span class="hm-xp-quest" style="width:3.57%"></span></div><div class="hm-xp-lbl"><span>8 → 9. szint</span><span>a 9. szintig még <b>4 880 XP</b></span></div></div>
 
 </summary>
 
@@ -139,11 +175,13 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 **Fenni felismerése.** Fenninek bevillan, honnan ismerős ez a harcmodor: **a githyanki kalózok harcolnak így.** A githyankik a mind flayerek ősi nemezisei: a népük évezredekig a rabszolgájuk volt, és a mai napig zsigerből gyűlölik és vadásszák egymást.
 
 **Amit levontatok:**
+
 - Valaki vagy valami idelent a hálózaton keresztül irányítja a bedineket.
 - A harcmodoruk githyanki, a githyankik ellensége pedig a mind flayer.
 - A zsákmányt a csapat közös felszerelésében találjátok.
 
----
+<div class="hm-xp-block" id="4-session-tapasztalat"><p class="hm-xp-title">Tapasztalat <span class="hm-xp-sum">+4 720 XP</span></p><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Megtaláljátok az illúzió-szikla mögötti, mélybe vezető létrát</span><span class="hm-xp-n">1 000</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--harc">HARC</span><span class="hm-xp-text">Legyőzitek a bábokat, a blackguardot és a shadow demonokat</span><span class="hm-xp-n">3 220</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Felismeritek a thrallok harcmodorát</span><span class="hm-xp-n">500</span></div><div class="hm-xp-foot"><span>A csapat ezzel együtt</span><b>43 120 XP</b></div></div>
+
 
 </details>
 
@@ -151,6 +189,9 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 <summary markdown="block">
 
 ## 5. session <span class="hm-session-date">(2026. 11. 28.)</span> {#5-session}
+
+<span class="hm-xp-plus">+8 633 XP</span>
+<div class="hm-xp-sbar"><div class="hm-xp-frame"><div class="hm-xpbar"><span class="hm-xp-prev" style="width:65.14%"></span><span class="hm-xp-skill" style="width:12.14%"></span><span class="hm-xp-skill" style="width:3.57%"></span><span class="hm-xp-harc" style="width:11.43%"></span><span class="hm-xp-quest" style="width:3.57%"></span><span class="hm-xp-harc" style="width:4.14%"></span></div><div class="hm-xp-lbl"><span><svg class="hm-lantern" width="12" height="16" viewBox="0 0 18 22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 3h6M9 1v2"/><path d="M4 6h10l-1 2v8l1 2H4l1-2V8z"/><path d="M9 10.5c1.2 1 1.2 2.6 0 3.6-1.2-1-1.2-2.6 0-3.6z" fill="currentColor"/></svg>A 9. szint megvan: a következő biztonságos helyen léptek</span><span>14 000 / 14 000</span></div></div><div class="hm-xp-over"><div class="hm-xpbar hm-xpbar--thin"><span class="hm-xp-harc" style="width:0.33%"></span><span class="hm-xp-quest" style="width:6.25%"></span><span class="hm-xp-skill" style="width:10.62%"></span><span class="hm-xp-quest" style="width:3.12%"></span><span class="hm-xp-skill" style="width:3.12%"></span></div><div class="hm-xp-lbl"><span>9 → 10. szint (már gyűlik)</span><span>3 753 / 16 000</span></div></div></div>
 
 </summary>
 
@@ -173,6 +214,7 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 **Eligor és Nero.** Az „isteni vér” és a Nero közelében megmozduló vér után Eligor számon kéri Nerót: ez mégis mi volt? Nero kitér a válasz elől, és megígéri, hogy később elmagyarázza.
 
 **Amit levontatok:**
+
 - Sejteni kezditek, hogy valaki áll a szálak mögött.
 - Idelent ketten vannak, a „csápos” és a „féreg”, és nem ugyanazt akarják. Az elszólásaikból és a hálózat beszélgetéseiből úgy sejtitek, hogy egy illithid és egy phaerimm.
 - A gömbök szemek.
@@ -200,12 +242,14 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 **A hamis hang.** Ahogy Eligor dél felé, a műhely felé indul, Garaele hangját hallja a fejében: „Ne menj közelebb! Gyere hozzám, velem biztonságban leszel, és megbocsátok.” Eligor átlát rajta: valaki nagyon nem akarja, hogy arra menjetek.
 
 **Ahol tartotok:**
+
 - A műhelytől északra eső teremben álltok. A varázslataitok és a Hit Dice-otok gyakorlatilag elfogytak.
 - A két belső gömb töltve nálatok van.
 - Niemeth még ellenáll, de minden pihenővel fogy az ideje.
 - A tervetek: hosszú pihenő, aztán dél felé, a műhelybe. A két gömböt „gránátnak” tartogatjátok.
 
----
+<div class="hm-xp-block" id="5-session-tapasztalat"><p class="hm-xp-title">Tapasztalat <span class="hm-xp-sum">+8 633 XP</span></p><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Leszerelitek az előcsarnok gömbjeit, és leomlik az erőtér</span><span class="hm-xp-n">1 700</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Tárgyaltok Tarikkal, és megtudjátok, hol van Niemeth</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--harc">HARC</span><span class="hm-xp-text">Legyőzitek Tarikot és az őrszemeit</span><span class="hm-xp-n">1 600</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Megszerzitek Tarik naplóját</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--harc">HARC</span><span class="hm-xp-text">Legyőzitek az umber hulkot a fenevad barlangjában</span><span class="hm-xp-n">633</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Kimentitek a foglyokat</span><span class="hm-xp-n">1 000</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Leszerelitek a két belső gömböt</span><span class="hm-xp-n">1 700</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Lefordítjátok az ó-netheri lapokat</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Átláttok a hamis hangon, amely el akar téríteni benneteket</span><span class="hm-xp-n">500</span></div><div class="hm-xp-foot"><span>A csapat ezzel együtt</span><b>51 753 XP</b></div></div>
+
 
 </details>
 

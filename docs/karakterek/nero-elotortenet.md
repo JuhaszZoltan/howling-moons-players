@@ -1,5 +1,8 @@
 # Nero – karakterkoncepció
 
+<span class="hm-pc-marker" data-pc="nero" hidden></span>
+
+
 > A játékos saját szövege. Javítva: ékezetek, helyesírás, elírások. Átszerkesztve: fejezetekre és alcímekre tagolva, a bekezdések rendezve. Tartalmilag nem változott.
 
 ---

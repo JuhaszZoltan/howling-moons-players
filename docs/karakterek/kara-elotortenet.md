@@ -1,5 +1,8 @@
 # Kara Greybrew – előtörténet
 
+<span class="hm-pc-marker" data-pc="kara" hidden></span>
+
+
 > A játékos saját szövege. Javítva: helyesírás, elírások. Átszerkesztve: fejezetekre és alcímekre tagolva, a bekezdések rendezve. Tartalmilag nem változott.
 
 ---

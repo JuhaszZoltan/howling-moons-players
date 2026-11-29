@@ -1,21 +1,22 @@
 # Eligor
 
+<span class="hm-pc-marker" data-pc="eligor" hidden></span>
+
+
 <img src="../../assets/pcs/Avatar.Eligor.webp" alt="Eligor portréja" width="300" align="right">
 
-*Bárd a College of Glamourből; elf nemes, Tymora híve.*
+*Bárd a College of Glamourből; félelf nemes, Tymora híve.*
 
 | | |
 | --- | --- |
 | **Kaszt** | [Bard](https://5e.tools/classes.html#bard_xphb) 8 ([College of Glamour](https://5e.tools/classes.html#bard_xphb,state:sub_glamour_xphb=b1)) |
-| **Faj** | [Elf](https://5e.tools/races.html#elf_xphb) (High Elf lineage) |
+| **Faj** | Half-Elf (játéktechnikailag [Elf](https://5e.tools/races.html#elf_xphb), High Elf lineage) |
 | **Háttér** | [Noble](https://5e.tools/backgrounds.html#noble_xphb) |
 | **Alignment** | Chaotic Good |
 | **Hit** | Tymora |
 | **Alkat** | Férfi, 30 éves, Medium, 176 cm, 155 lb |
 | **Külső** | Bőr: pale brown · Szem: green/brown · Haj: gray |
-| **XP** | 40,000 |
-
-
+| **XP** | 51 753 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
 **Előtörténet:** [Eligor előtörténete](eligor-elotortenet.md)
 
 <br clear="right">

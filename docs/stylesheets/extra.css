@@ -15,6 +15,9 @@
   --hm-handout-text: #EDE4D3;
   --hm-handout-border: #9E7B43;
   --hm-handout-note: #8FBCCB;
+  --hm-xp-muted: rgba(169, 180, 201, 0.32);
+  --hm-xp-track: rgba(169, 180, 201, 0.12);
+  --hm-glow: rgba(224, 180, 99, 0.35);
 
   --md-hue: 225;
   --md-default-bg-color: var(--hm-bg);
@@ -47,6 +50,9 @@
   --hm-handout-text: #1A2238;
   --hm-handout-border: #B8A482;
   --hm-handout-note: #2E6275;
+  --hm-xp-muted: rgba(75, 85, 107, 0.28);
+  --hm-xp-track: rgba(75, 85, 107, 0.12);
+  --hm-glow: rgba(143, 94, 18, 0.25);
 
   --md-default-bg-color: var(--hm-bg);
   --md-default-fg-color: var(--hm-text);
@@ -391,19 +397,101 @@
 .hm-pc-card__class { font-weight: 600; font-size: 0.85rem; color: color-mix(in srgb, var(--pc-a) 35%, var(--hm-text)); }
 .hm-pc-card__meta { font-size: 0.78rem; color: color-mix(in srgb, var(--pc-b) 35%, var(--hm-text-2)); }
 .hm-pc-card__tag { font-family: "Spectral", serif; font-style: italic; font-size: 0.85rem; color: var(--hm-text-2); line-height: 1.45; margin-top: 0.3rem; }
-.hm-pc-card__stats { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: auto; padding-top: 0.7rem; }
-.hm-pc-card__stats > span {
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.72rem;
-  padding: 0.15rem 0.5rem;
-  border-radius: 999px;
-  border: 1px solid color-mix(in srgb, var(--pc-b) 60%, var(--hm-border));
-  background: color-mix(in srgb, var(--pc-b) 14%, transparent);
-}
-.hm-pc-card__stats b { color: var(--hm-text-2); font-weight: 600; margin-right: 0.2em; }
 @media screen and (max-width: 30em) {
   .md-typeset .hm-pc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem; }
   .hm-pc-card__body { padding: 0.6rem 0.7rem 0.8rem; }
   .hm-pc-card__name { font-size: 1.1rem; }
   .hm-pc-card__tag { display: none; }
 }
+
+/* Kártya: a hat képességérték */
+.hm-pc-card__abil { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.35rem; margin-top: auto; padding-top: 0.8rem; }
+.hm-pc-card__abil > span {
+  display: flex; align-items: baseline; justify-content: center; gap: 0.3em;
+  font-family: "JetBrains Mono", monospace; font-size: 0.72rem;
+  padding: 0.2rem 0.3rem; border-radius: 6px;
+  border: 1px solid color-mix(in srgb, var(--pc-b) 55%, var(--hm-border));
+  background: color-mix(in srgb, var(--pc-b) 12%, transparent);
+}
+.hm-pc-card__abil b { color: var(--hm-text-2); font-weight: 600; font-size: 0.9em; }
+.hm-pc-card__abil small { color: var(--hm-text-2); font-size: 0.85em; }
+
+/* Bal oldali tartalomjegyzék (kampánynapló, bestiárium, NPC-jegyzet): a bal menü rejtve, a tartalomjegyzék balra kerül */
+@media screen and (min-width: 76.25em) {
+  .md-main__inner:has(.hm-toc-left) .md-sidebar--secondary { order: -1; }
+  .md-main__inner:has(.hm-toc-left) .md-content { margin-left: 1.2rem; }
+}
+
+/* Kampánynapló: XP (a csapat állása, sessionönkénti csík, Tapasztalat-blokk) */
+.hm-xpbar { display: flex; height: 9px; border-radius: 5px; background: var(--hm-xp-track); overflow: hidden; }
+.hm-xpbar > span { height: 100%; box-shadow: inset -1px 0 0 var(--hm-surface); }
+.hm-xpbar--thin { height: 5px; }
+.hm-xp-prev { background: var(--hm-xp-muted); }
+.hm-xp-harc { background: var(--hm-danger); }
+.hm-xp-skill { background: var(--hm-primary); }
+.hm-xp-quest { background: var(--hm-accent); }
+.md-typeset .hm-xp-lbl { display: flex; justify-content: space-between; gap: 0.8rem; font-size: 0.72rem; line-height: 1.4; color: var(--hm-text-2); margin-top: 0.35rem; font-family: Inter, sans-serif; font-weight: 400; letter-spacing: 0; }
+.md-typeset .hm-xp-lbl b { color: var(--hm-text); font-weight: 600; }
+.hm-xp-frame { border: 1.5px solid var(--hm-accent); border-radius: 8px; padding: 0.4rem 0.5rem 0.45rem; box-shadow: 0 0 14px var(--hm-glow); }
+.md-typeset .hm-xp-frame .hm-xp-lbl { color: var(--hm-accent); }
+.hm-lantern { display: inline-block; vertical-align: -3px; margin-right: 0.3em; }
+.hm-xp-over { margin-top: 0.5rem; }
+.md-typeset .hm-xp-status { background: var(--hm-surface); border: 1px solid var(--hm-border); border-radius: 10px; padding: 1rem 1.1rem 0.9rem; margin: 0.6em 0 1em; }
+.hm-xp-top { display: flex; align-items: baseline; gap: 0.9rem; flex-wrap: wrap; margin-bottom: 0.75rem; }
+.hm-xp-lvl { font-family: "Cinzel", serif; font-size: 1.35rem; font-weight: 700; }
+.hm-xp-total { font-size: 1.35rem; font-weight: 700; }
+.hm-xp-total small { font-size: 0.72rem; color: var(--hm-text-2); font-weight: 400; margin-left: 0.2em; }
+.hm-xp-note { font-size: 0.78rem; color: var(--hm-text-2); }
+.hm-xp-legend { display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.72rem; color: var(--hm-text-2); margin-top: 0.6rem; }
+.hm-xp-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 0.35em; vertical-align: -1px; }
+.md-typeset .hm-xp-pol { font-size: 0.78rem; color: var(--hm-text-2); margin: 0.5rem 0 0; }
+.md-typeset details.hm-session > summary { position: relative; }
+.md-typeset details.hm-session > summary h2 { padding-right: 6.5rem; }
+.hm-xp-plus { position: absolute; right: 2.6rem; top: 1rem; font-weight: 700; color: var(--hm-accent); font-size: 0.85rem; white-space: nowrap; }
+.hm-xp-sbar { margin-top: 0.5rem; }
+.md-typeset .hm-xp-sum { font-family: Inter, sans-serif; font-size: 0.6em; color: var(--hm-accent); font-weight: 700; margin-left: 0.4em; }
+.md-typeset .hm-xp-block { margin: 0.2em 0 1em; }
+.hm-xp-row { display: flex; align-items: center; gap: 0.75rem; padding: 0.45rem 0; border-bottom: 1px solid var(--hm-border); }
+.hm-xp-text { flex: 1; }
+.hm-xp-n { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
+.hm-xp-pill { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.08em; border-radius: 20px; padding: 0.1rem 0.55rem; border: 1px solid; min-width: 4.2rem; text-align: center; }
+.hm-xp-pill--harc { color: var(--hm-danger); }
+.hm-xp-pill--skill { color: var(--hm-primary); }
+.hm-xp-pill--quest { color: var(--hm-accent); }
+.hm-xp-foot { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--hm-text-2); margin-top: 0.5rem; }
+.hm-xp-foot b { color: var(--hm-text); }
+@media screen and (max-width: 35em) {
+  .md-typeset details.hm-session > summary h2 { padding-right: 0; }
+  .hm-xp-plus { position: static; display: block; margin-top: 0.2rem; }
+  .hm-xp-row { flex-wrap: wrap; gap: 0.25rem 0.6rem; }
+  .hm-xp-text { flex-basis: 100%; order: 3; }
+  .hm-xp-n { margin-left: auto; }
+}
+
+/* Karakteroldalak: egyedi színséma (a --pc-a/--pc-b változókat a generált pcs.css adja a jelölő alapján) */
+body:has(.hm-pc-marker) { --pc-ink: color-mix(in srgb, var(--pc-a) 62%, #fff); }
+[data-md-color-scheme="default"]:has(.hm-pc-marker) { --pc-ink: color-mix(in srgb, var(--pc-a) 80%, #000); }
+body:has(.hm-pc-marker) .md-header { border-bottom: 2px solid transparent; border-image: linear-gradient(90deg, var(--pc-a), var(--pc-b)) 1; }
+body:has(.hm-pc-marker) .md-typeset { --md-typeset-a-color: var(--pc-ink); }
+body:has(.hm-pc-marker) .md-typeset h1 { color: var(--pc-ink); }
+body:has(.hm-pc-marker) .md-typeset h2 { color: var(--pc-ink); border-bottom: 2px solid transparent; border-image: linear-gradient(90deg, var(--pc-a), var(--pc-b) 60%, transparent) 1; padding-bottom: 0.15em; }
+body:has(.hm-pc-marker) .md-typeset h3 { color: color-mix(in srgb, var(--pc-b) 55%, var(--hm-text)); }
+body:has(.hm-pc-marker) .md-typeset table:not([class]) th { background: color-mix(in srgb, var(--pc-a) 22%, var(--hm-surface)); }
+body:has(.hm-pc-marker) .md-typeset img[align="right"] { border-radius: 10px; border: 2px solid var(--pc-a); box-shadow: 0 0 18px color-mix(in srgb, var(--pc-a) 35%, transparent); }
+body:has(.hm-pc-marker) .md-typeset hr::before { color: var(--pc-ink); }
+body:has(.hm-pc-marker) .md-nav__link--active, body:has(.hm-pc-marker) .md-tabs__item--active .md-tabs__link { color: var(--pc-ink); }
+
+/* Bal menü: a karakterek neve előtt kis portré, hoverre a karakter színe */
+.md-nav__link.hm-nav-pc { justify-content: flex-start; align-items: center; gap: 0.5em; --pc-ink: color-mix(in srgb, var(--pc-a) 62%, #fff); }
+[data-md-color-scheme="default"] .md-nav__link.hm-nav-pc { --pc-ink: color-mix(in srgb, var(--pc-a) 80%, #000); }
+.hm-nav-pc__img { width: 1.5rem; height: 1.5rem; flex: none; border-radius: 50%; object-fit: cover; object-position: center 20%; border: 1.5px solid var(--pc-a); }
+.md-nav__link.hm-nav-pc:hover, .md-nav__link.hm-nav-pc:focus { color: var(--pc-ink); }
+.md-nav__link.hm-nav-pc.md-nav__link--active { color: var(--pc-ink); }
+
+/* Bestiárium: külső forrású kép a leírás mellett */
+.md-typeset .hm-beast-fig { float: right; width: 15rem; max-width: 45%; margin: 0 0 1rem 1.2rem; }
+.md-typeset .hm-beast-fig img { border-radius: 8px; background: var(--hm-surface); }
+.md-typeset .hm-beast-fig figcaption { font-size: 0.68rem; color: var(--hm-text-2); margin-top: 0.3rem; }
+body:has(.hm-beast-fig) .md-typeset h2 { clear: both; }
+@media screen and (max-width: 35em) { .md-typeset .hm-beast-fig { float: none; width: 100%; max-width: none; margin: 0 0 1rem; } }
+.md-typeset .hm-xp-title { font-family: "Cormorant Garamond", serif; font-weight: 700; font-size: 1.35em; margin: 1.2em 0 0.3em; padding-top: 0.6em; border-top: 1px solid var(--hm-border); }

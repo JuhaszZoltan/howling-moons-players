@@ -1,5 +1,8 @@
 # Kaya
 
+<span class="hm-pc-marker" data-pc="kaya" hidden></span>
+
+
 <img src="../../assets/pcs/Avatar.Kaya.webp" alt="Kaya portréja" width="300" align="right">
 
 *Battle Master harcos, tiefling, Guard háttérrel.*
@@ -13,9 +16,7 @@
 | **Hit** | – |
 | **Alkat** | Medium |
 | **Külső** | – |
-| **XP** | 40,000 |
-
-
+| **XP** | 51 753 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
 **Előtörténet:** [Kaya előtörténete](kaya-elotortenet.md)
 
 <br clear="right">

@@ -1,5 +1,8 @@
 # Nero
 
+<span class="hm-pc-marker" data-pc="nero" hidden></span>
+
+
 <img src="../../assets/pcs/Avatar.Nero.webp" alt="Nero portréja" width="300" align="right">
 
 *Shadow sorcerer, egykori Bhaal-kultista; a mágiája a Shadow Weave-ből merít (lásd a vázlatot).*
@@ -13,9 +16,7 @@
 | **Hit** | Ex Baal cultist |
 | **Alkat** | Férfi, 34 éves, Medium, 6', 150 lb |
 | **Külső** | Bőr: természetellenesen sápadt fehér · Szem: zöld · Haj: hosszú, fekete |
-| **XP** | 40,000 |
-
-
+| **XP** | 51 753 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
 **Előtörténet:** [Nero előtörténete](nero-elotortenet.md)
 
 <br clear="right">
