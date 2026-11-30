@@ -10,9 +10,7 @@ theme:
   language: hu
   icon:
     logo: material/moon-waning-crescent
-  font:
-    text: Inter
-    code: JetBrains Mono
+  font: false
   palette:
     - scheme: slate
       primary: custom
@@ -51,6 +49,7 @@ markdown_extensions:
   - pymdownx.details
 
 extra_css:
+  - stylesheets/fonts.css
   - stylesheets/extra.css
   - stylesheets/pcs.css
 
@@ -63,11 +62,21 @@ nav:
   - Kampánynapló: naplo/kampanynaplo.md
   - Játékos karakterek:
       - karakterek/index.md
-      - Eligor: karakterek/eligor.md
-      - Fenni: karakterek/fenni.md
-      - Kara: karakterek/kara.md
-      - Kaya: karakterek/kaya.md
-      - Nero: karakterek/nero.md
+      - Eligor:
+          - Adatlap: karakterek/eligor.md
+          - Előtörténet: karakterek/eligor-elotortenet.md
+      - Fenni:
+          - Adatlap: karakterek/fenni.md
+          - Előtörténet: karakterek/fenni-elotortenet.md
+      - Kara:
+          - Adatlap: karakterek/kara.md
+          - Előtörténet: karakterek/kara-elotortenet.md
+      - Kaya:
+          - Adatlap: karakterek/kaya.md
+          - Előtörténet: karakterek/kaya-elotortenet.md
+      - Nero:
+          - Adatlap: karakterek/nero.md
+          - Előtörténet: karakterek/nero-elotortenet.md
   - Kánon:
       - Forgotten Realms: kanon/forgotten-realms.md
       - Spelljammer: kanon/spelljammer.md
@@ -80,5 +89,6 @@ nav:
       - Yger levele Hopannak: handoutok/yger-level.md
       - Tarik naplója: handoutok/tarik-naploja.md
       - Az ó-netheri lapok fordítása: handoutok/o-netheri-lapok.md
+  - Újdonságok: ujdonsagok.md
   - A hajó: hajo.md
   - Csillagtérkép: csillagterkep.md

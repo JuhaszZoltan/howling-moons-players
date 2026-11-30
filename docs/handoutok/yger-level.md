@@ -1,6 +1,6 @@
 # Yger levele Hopannak
 
-<div class="hm-handout" markdown>
+<div class="hm-handout hm-handout--letter" markdown>
 
 *Drága Hopan,*
 
@@ -12,6 +12,6 @@
 
 *Gyújts gyertyát, takard el a füled, védd a kobakod, vegyél egy nagy levegőt, majd ölts fel egy jó vastag kabátot… vagy csak használd a brosst, és térj vissza a Kapuk Városába. Üzenj, ha ott vagy, és küldök érted valakit!*
 
-*Yger von Rhand'reh*
+<p class="hm-signature">Yger von Rhand'reh</p>
 
 </div>

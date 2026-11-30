@@ -35,6 +35,8 @@ Egy karaván egy fekete adamantiumkazettát szállít Zhentil Keepbe, Anauroch s
 
 ## 1. session <span class="hm-session-date">(2026. 09. 27.)</span> {#1-session}
 
+<p class="hm-session-sub"><span class="hm-session-ig">Mirtul 10.</span><span class="hm-session-teaser">A sivatagi táborban mágiaszívó piócák másznak elő mindenhonnan, aztán a semmiből egy phaerimm csap le a karavánra.</span></p>
+
 <span class="hm-xp-plus">+1 400 XP</span>
 <div class="hm-xp-sbar"><div class="hm-xpbar"><span class="hm-xp-harc" style="width:6.43%"></span><span class="hm-xp-quest" style="width:3.57%"></span></div><div class="hm-xp-lbl"><span>8 → 9. szint</span><span>a 9. szintig még <b>12 600 XP</b></span></div></div>
 
@@ -66,6 +68,8 @@ Furcsa, kék „[mágiaszívó csigák](../kanon/bestiarium.md#spell-leech)” (
 <summary markdown="block">
 
 ## 2. session <span class="hm-session-date">(2026. 10. 10.)</span> {#2-session}
+
+<p class="hm-session-sub"><span class="hm-session-ig">Mirtul 10.</span><span class="hm-session-teaser">Egy fillérekért megfizetett hídvám, egy zhent oázis, egy fényesen megnyert dalpárbaj, és egy láncra vert illithid, aki az éjszaka közepén Nerónak suttog.</span></p>
 
 <span class="hm-xp-plus">+2 500 XP</span>
 <div class="hm-xp-sbar"><div class="hm-xpbar"><span class="hm-xp-prev" style="width:10.00%"></span><span class="hm-xp-quest" style="width:7.14%"></span><span class="hm-xp-skill" style="width:7.14%"></span><span class="hm-xp-skill" style="width:3.57%"></span></div><div class="hm-xp-lbl"><span>8 → 9. szint</span><span>a 9. szintig még <b>10 100 XP</b></span></div></div>
@@ -123,6 +127,8 @@ Eligort elf származása megvédi a mágikus altatástól. Feltűnik neki, hogy 
 
 ## 3. session <span class="hm-session-date">(2026. 10. 23.)</span> {#3-session}
 
+<p class="hm-session-sub"><span class="hm-session-ig">Mirtul 11–12.</span><span class="hm-session-teaser">Vuerthylből továbbindulva a kazetta elnyel egy fél napot, kiköp magából egy levelet, és ősi rúnákat vetít egy barlang falára.</span></p>
+
 <span class="hm-xp-plus">+500 XP</span>
 <div class="hm-xp-sbar"><div class="hm-xpbar"><span class="hm-xp-prev" style="width:27.86%"></span><span class="hm-xp-skill" style="width:3.57%"></span></div><div class="hm-xp-lbl"><span>8 → 9. szint</span><span>a 9. szintig még <b>9 600 XP</b></span></div></div>
 
@@ -175,6 +181,8 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 ## 4. session <span class="hm-session-date">(2026. 11. 08.)</span> {#4-session}
 
+<p class="hm-session-sub"><span class="hm-session-ig">Mirtul 12.</span><span class="hm-session-teaser">Niemeth eltűnik, a csapat egy illúzió-szikla alatt a mélybe ereszkedik, és idegen akarattól rángatott bedinekkel kell megküzdenie.</span></p>
+
 <span class="hm-xp-plus">+4 720 XP</span>
 <div class="hm-xp-sbar"><div class="hm-xpbar"><span class="hm-xp-prev" style="width:31.43%"></span><span class="hm-xp-quest" style="width:7.14%"></span><span class="hm-xp-harc" style="width:23.00%"></span><span class="hm-xp-quest" style="width:3.57%"></span></div><div class="hm-xp-lbl"><span>8 → 9. szint</span><span>a 9. szintig még <b>4 880 XP</b></span></div></div>
 
@@ -213,6 +221,8 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 <summary markdown="block">
 
 ## 5. session <span class="hm-session-date">(2026. 11. 28.)</span> {#5-session}
+
+<p class="hm-session-sub"><span class="hm-session-ig">Mirtul 12.</span><span class="hm-session-teaser">Egy gyászoló nekromanta, egy umber hulk barlangja és a gömbökből kihallgatott suttogások: a romok urai már tudják, hogy ott vagytok.</span></p>
 
 <span class="hm-xp-plus">+8 633 XP</span>
 <div class="hm-xp-sbar"><div class="hm-xp-frame"><div class="hm-xpbar"><span class="hm-xp-prev" style="width:65.14%"></span><span class="hm-xp-skill" style="width:12.14%"></span><span class="hm-xp-skill" style="width:3.57%"></span><span class="hm-xp-harc" style="width:11.43%"></span><span class="hm-xp-quest" style="width:3.57%"></span><span class="hm-xp-harc" style="width:4.14%"></span></div><div class="hm-xp-lbl"><span><svg class="hm-lantern" width="12" height="16" viewBox="0 0 18 22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 3h6M9 1v2"/><path d="M4 6h10l-1 2v8l1 2H4l1-2V8z"/><path d="M9 10.5c1.2 1 1.2 2.6 0 3.6-1.2-1-1.2-2.6 0-3.6z" fill="currentColor"/></svg>A 9. szint megvan: a következő biztonságos helyen léptek</span><span>14 000 / 14 000</span></div></div><div class="hm-xp-over"><div class="hm-xpbar hm-xpbar--thin"><span class="hm-xp-harc" style="width:0.33%"></span><span class="hm-xp-quest" style="width:6.25%"></span><span class="hm-xp-skill" style="width:10.62%"></span><span class="hm-xp-quest" style="width:3.12%"></span><span class="hm-xp-skill" style="width:3.12%"></span></div><div class="hm-xp-lbl"><span>9 → 10. szint (már gyűlik)</span><span>3 753 / 16 000</span></div></div></div>

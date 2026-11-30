@@ -1,0 +1,10 @@
+<div class="md-copyright">
+  {% if config.copyright %}
+    <div class="md-copyright__highlight">
+      {{ config.copyright }}
+    </div>
+  {% endif %}
+  <div class="hm-footer-meta">
+    Utolsó frissítés: {{ build_date_utc.strftime("%Y. %m. %d.") }} · <a href="{{ 'ujdonsagok/' | url }}">Újdonságok</a> · Ikonok: <a href="https://game-icons.net/" target="_blank" rel="noopener">game-icons.net</a> (Lorc, Delapouite, Skoll; CC BY 3.0)
+  </div>
+</div>

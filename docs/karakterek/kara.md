@@ -3,7 +3,7 @@
 <span class="hm-pc-marker" data-pc="kara" hidden></span>
 
 
-<img src="../../assets/pcs/Avatar.Kara.webp" alt="Kara portréja" width="300" align="right">
+<img src="../../assets/pcs/kara.webp" alt="Kara portréja" width="300" align="right">
 
 *Gond háborús papja, törpe kézműves; nehéz páncélban, pajzzsal.*
 
@@ -24,18 +24,23 @@
 
 <br clear="right">
 
+<div class="hm-stat-tiles">
+<div class="hm-stat"><span class="hm-stat__k">AC</span><span class="hm-stat__v">21</span></div>
+<div class="hm-stat"><span class="hm-stat__k">HP</span><span class="hm-stat__v">75</span><span class="hm-stat__s">Hit Dice 8d8</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Speed</span><span class="hm-stat__v">30<small>ft.</small></span><span class="hm-stat__s">Mithral Plate; STR 15-tel sima Plate-ben is 30 ft.</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+0</span></div>
+<div class="hm-stat"><span class="hm-stat__k">PB</span><span class="hm-stat__v">+3</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Spell DC</span><span class="hm-stat__v">13</span><span class="hm-stat__s">WIS</span></div>
+</div>
+
+
+
 ---
 
 ## Harci adatok
 
 | | |
 | --- | --- |
-| **AC** | 21 |
-| **Initiative** | +0 |
-| **HP** | 75 (Hit Dice: 8d8) |
-| **Speed** | 30 ft. (Mithral Plate; STR 15-tel sima Plate-ben is 30 ft.) |
-| **Proficiency Bonus** | +3 |
-| **Spellcasting** | WIS, spell save DC 13 |
 | **Senses** | Darkvision 120 ft.; Passive Perception 12 |
 | **Passive Insight / Investigation** | 12 / 13 |
 | **Védelmek** | Resistance: Poison; Advantage: Poisoned elleni mentők |

@@ -1,6 +1,6 @@
 # Az ó-netheri lapok fordítása
 
-<div class="hm-handout" markdown>
+<div class="hm-handout hm-handout--netherese" markdown>
 
 *Megsárgult, merev lapok, sűrű ó-netheri írással. Ez a legjobb fordítás, amit a bájital ideje alatt össze lehetett rakni: a bájital a szavak szó szerinti jelentését adja vissza, nem azt, amit egy netheri mesterember értett rajtuk. Ahol a nyelvnek nincs mai megfelelője, ott az eredeti szó áll, szögletes zárójelben pedig az, amit a szótöve még jelenthet, vagy amire hasonlít.*
 

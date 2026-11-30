@@ -3,7 +3,7 @@
 <span class="hm-pc-marker" data-pc="kaya" hidden></span>
 
 
-<img src="../../assets/pcs/Avatar.Kaya.webp" alt="Kaya portréja" width="300" align="right">
+<img src="../../assets/pcs/kaya.webp" alt="Kaya portréja" width="300" align="right">
 
 *Battle Master harcos, tiefling, Guard háttérrel.*
 
@@ -23,17 +23,22 @@
 
 <br clear="right">
 
+<div class="hm-stat-tiles">
+<div class="hm-stat"><span class="hm-stat__k">AC</span><span class="hm-stat__v">21</span></div>
+<div class="hm-stat"><span class="hm-stat__k">HP</span><span class="hm-stat__v">68</span><span class="hm-stat__s">Hit Dice 8d10</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Speed</span><span class="hm-stat__v">30<small>ft.</small></span></div>
+<div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+4</span></div>
+<div class="hm-stat"><span class="hm-stat__k">PB</span><span class="hm-stat__v">+3</span></div>
+</div>
+
+
+
 ---
 
 ## Harci adatok
 
 | | |
 | --- | --- |
-| **AC** | 21 |
-| **Initiative** | +4 |
-| **HP** | 68 (Hit Dice: 8d10) |
-| **Speed** | 30 ft. |
-| **Proficiency Bonus** | +3 |
 | **Senses** | Darkvision 60 ft.; Passive Perception 13 |
 | **Passive Insight / Investigation** | 13 / 19 |
 | **Védelmek** | Resistance: Poison |

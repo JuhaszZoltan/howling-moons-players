@@ -3,7 +3,7 @@
 <span class="hm-pc-marker" data-pc="eligor" hidden></span>
 
 
-<img src="../../assets/pcs/Avatar.Eligor.webp" alt="Eligor portréja" width="300" align="right">
+<img src="../../assets/pcs/eligor.webp" alt="Eligor portréja" width="300" align="right">
 
 *Bárd a College of Glamourből; félelf nemes, Tymora híve.*
 
@@ -23,18 +23,23 @@
 
 <br clear="right">
 
+<div class="hm-stat-tiles">
+<div class="hm-stat"><span class="hm-stat__k">AC</span><span class="hm-stat__v">16</span></div>
+<div class="hm-stat"><span class="hm-stat__k">HP</span><span class="hm-stat__v">51</span><span class="hm-stat__s">Hit Dice 8d8</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Speed</span><span class="hm-stat__v">30<small>ft.</small></span></div>
+<div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+2</span></div>
+<div class="hm-stat"><span class="hm-stat__k">PB</span><span class="hm-stat__v">+3</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Spell DC</span><span class="hm-stat__v">16</span><span class="hm-stat__s">CHA</span></div>
+</div>
+
+
+
 ---
 
 ## Harci adatok
 
 | | |
 | --- | --- |
-| **AC** | 16 |
-| **Initiative** | +2 |
-| **HP** | 51 (Hit Dice: 8d8) |
-| **Speed** | 30 ft. |
-| **Proficiency Bonus** | +3 |
-| **Spellcasting** | CHA, spell save DC 16 |
 | **Senses** | Darkvision 60 ft.; Passive Perception 14 |
 | **Passive Insight / Investigation** | 14 / 12 |
 | **Védelmek** | Immunity: mágikus alvás; +1 minden mentőre; Advantage: Charmed elleni mentők |

@@ -3,7 +3,7 @@
 <span class="hm-pc-marker" data-pc="nero" hidden></span>
 
 
-<img src="../../assets/pcs/Avatar.Nero.webp" alt="Nero portréja" width="300" align="right">
+<img src="../../assets/pcs/nero.webp" alt="Nero portréja" width="300" align="right">
 
 *Shadow sorcerer, egykori Bhaal-kultista; a mágiája a Shadow Weave-ből merít.*
 
@@ -23,18 +23,23 @@
 
 <br clear="right">
 
+<div class="hm-stat-tiles">
+<div class="hm-stat"><span class="hm-stat__k">AC</span><span class="hm-stat__v">10</span></div>
+<div class="hm-stat"><span class="hm-stat__k">HP</span><span class="hm-stat__v">82</span><span class="hm-stat__s">Hit Dice 8d6</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Speed</span><span class="hm-stat__v">30<small>ft.</small></span></div>
+<div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+0</span></div>
+<div class="hm-stat"><span class="hm-stat__k">PB</span><span class="hm-stat__v">+3</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Spell DC</span><span class="hm-stat__v">15</span><span class="hm-stat__s">CHA</span></div>
+</div>
+
+
+
 ---
 
 ## Harci adatok
 
 | | |
 | --- | --- |
-| **AC** | 10 |
-| **Initiative** | +0 |
-| **HP** | 82 (Hit Dice: 8d6) |
-| **Speed** | 30 ft. |
-| **Proficiency Bonus** | +3 |
-| **Spellcasting** | CHA, spell save DC 15 |
 | **Senses** | Blindsight 10 ft., Darkvision 120 ft.; Passive Perception 10 |
 | **Passive Insight / Investigation** | 13 / 15 |
 

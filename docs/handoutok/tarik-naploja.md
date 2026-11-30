@@ -1,6 +1,6 @@
 # Tarik naplója
 
-<div class="hm-handout" markdown>
+<div class="hm-handout hm-handout--journal" markdown>
 
 *Kopott, bőrbe kötött füzet, a gerincét ín tartja össze. Az első lapjait kitépték. Az írás eleinte gondos, hátrafelé egyre kapkodóbb. A bejegyzések fölött nincs dátum, csak egy-egy vonás választja el őket.*
 

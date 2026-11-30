@@ -3,7 +3,7 @@
 <span class="hm-pc-marker" data-pc="fenni" hidden></span>
 
 
-<img src="../../assets/pcs/Avatar.Fenni.webp" alt="Fenni portréja" width="300" align="right">
+<img src="../../assets/pcs/fenni.webp" alt="Fenni portréja" width="300" align="right">
 
 *Beast Master ranger halfling; nála van a Mirttel összekötő sending stone.*
 
@@ -24,18 +24,23 @@
 
 <br clear="right">
 
+<div class="hm-stat-tiles">
+<div class="hm-stat"><span class="hm-stat__k">AC</span><span class="hm-stat__v">19</span><span class="hm-stat__s">a <a href="https://5e.tools/items.html#sentinel%20shield_xdmg">Sentinel Shield</a> a kézben</span></div>
+<div class="hm-stat"><span class="hm-stat__k">HP</span><span class="hm-stat__v">76</span><span class="hm-stat__s">Hit Dice 8d10</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Speed</span><span class="hm-stat__v">40<small>ft.</small></span><span class="hm-stat__s">40 ft. Climb, 40 ft. Swim</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+2</span></div>
+<div class="hm-stat"><span class="hm-stat__k">PB</span><span class="hm-stat__v">+3</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Spell DC</span><span class="hm-stat__v">15</span><span class="hm-stat__s">WIS</span></div>
+</div>
+
+
+
 ---
 
 ## Harci adatok
 
 | | |
 | --- | --- |
-| **AC** | 19 (a [Sentinel Shield](https://5e.tools/items.html#sentinel%20shield_xdmg) a kézben) |
-| **Initiative** | +2 |
-| **HP** | 76 (Hit Dice: 8d10) |
-| **Speed** | 40 ft., 40 ft. Climb, 40 ft. Swim |
-| **Proficiency Bonus** | +3 |
-| **Spellcasting** | WIS, spell save DC 15 |
 | **Senses** | Darkvision 60 ft.; Passive Perception 22 (Sentinel Shielddel: Advantage a Perceptionre, ezért 10 + 7 + 5) |
 | **Passive Insight / Investigation** | 14 / 10 |
 | **Védelmek** | +1 minden mentőre; Advantage: Frightened elleni mentők |

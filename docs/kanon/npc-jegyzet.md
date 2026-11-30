@@ -5,15 +5,22 @@ hide:
 
 <span class="hm-toc-left" hidden></span>
 
+<span class="hm-npc-page" hidden></span>
+
 # NPC-jegyzet
 
-> Akikkel a csapat eddig találkozott, vagy akikről hallott. Csak az szerepel itt, amit a karakterek tudnak róluk; ami ennél több, azt még ki kell derítenetek. A sorrend: a karaván, Vuerthyl, az út, a romok, végül akiket csak hírből vagy levélből ismertek.
+> Akikkel a csapat eddig találkozott, vagy akikről hallott. Csak az szerepel itt, amit a karakterek tudnak róluk; ami ennél több, azt még ki kell derítenetek.
 
 ---
 
-## Mirt
+## Karaván
+
+### Mirt
+
+<p class="hm-npc-status hm-npc-status--el">él</p>
 
 <figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/WDH/Mirt.webp" alt="Mirt" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <cite>Waterdeep: Dragon Heist</cite></figcaption></figure>
+
 
 **A megbízó.** Mirt, akit „the Merciless” néven is ismernek, a Spelljammer Academy vezetője. Ő rendelte el a fedett műveletet: egy háromszekeres „kereskedőkaravánt” kell kísérni a Kardpartról Zhentil Keepbe. A rakomány álca, valójában a fekete adamantiumkazettát kell eljuttatni az Erődbe.
 
@@ -23,9 +30,12 @@ hide:
 
 ---
 
-## Harold
+### Harold
+
+<p class="hm-npc-status hm-npc-status--el">él</p>
 
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/npc/harold.webp" alt="Harold" loading="lazy"></figure>
+
 
 **A karavánmester.** Ötvenes évei közepén járó cormyri veterán harcos. Húszas évei végéig egy Purple Dragon Knight fegyverhordozója volt, de nem tette le az esküt, mert megnősült. Utána városőr és karavánvédelmi headman lett, ma az Academy kiképzőtisztje. Ott nem veszik túl komolyan, mert éles háborús tapasztalata nincs, de tizenvalahány évig kísért karavánokat, és ért hozzá.
 
@@ -35,21 +45,27 @@ hide:
 
 ---
 
-## Niemeth
+### Niemeth
+
+<p class="hm-npc-status hm-npc-status--eltunt">eltűnt</p>
 
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/npc/niemeth.webp" alt="Niemeth" loading="lazy"></figure>
 
-**Az Academy ügynöke.** Fiatalos, csinos forest gnome nő. Körülbelül egy évvel [Fenni](../karakterek/fenni.md) előtt kezdett az Academyn, és négy évig tartalékos, alvó ügynök volt. Egy illithid nautiloiddal vívott ütközetben komoly pszichikus sokk érte, utána szabadságra ment, és csak pár hete tért vissza. Sok kitüntetése van.
+
+**Az Academy ügynöke.** Fiatalos, csinos forest gnome nő. Körülbelül egy évvel [Fenni](../karakterek/fenni.md) előtt kezdett az Academyn, és négy évig tartalékos, alvó ügynök volt. Sok kitüntetése van.
 
 - **Shadow dancer.** Az árnyékok között lép egyik helyről a másikra, árnyékból idézett késekkel harcol, ismeri a Darkness varázslatot, és egy Mage Armorhoz hasonló árnyékpáncélt is használ. Ezt az 1. session harcában láttátok.
-- A [mágiaszívó piócák](bestiarium.md#spell-leech) láttán látványosan kiborult, de nem beszélt róla.
+- A [mágiaszívó piócák](bestiarium.md#spell-leech) láttán látványosan kiborult, de nem beszélt róla, és hogy miért, azt nem tudjátok.
 - Mirtul 12-én reggel egyedül ment félre, és elrabolták. [Tarik](npc-jegyzet.md#tarik) szerint a műhelyben van. Még ellenáll, de minden pihenővel fogy az ideje.
 
 ---
 
-## Barat
+### Barat
+
+<p class="hm-npc-status hm-npc-status--eltunt">eltűnt</p>
 
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/npc/barat.webp" alt="Barat" loading="lazy"></figure>
+
 
 **A hótigris.** Állítólag druida, de a nap huszonnégy órájában hótigris alakjában van. Kicsit „kattos”, de a hűsége [Mirt](npc-jegyzet.md#mirt) iránt megkérdőjelezhetetlen, és állítólag az Academy alapítása óta ott van.
 
@@ -57,49 +73,71 @@ hide:
 
 ---
 
-## A hídvámos fiú
+## Úton
+
+### A hídvámos fiú
+
+<p class="hm-npc-status hm-npc-status--el">él</p>
 
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/toll-boy.webp" alt="A hídvámos fiú" loading="lazy"></figure>
+
 
 **Az agávéfarmon.** Suhanc fiú, látszólag shade és bedin keverék. Vámot szedett a „karavántól” a szakadékhídért, amelyet az apja épített. Kifizettétek a nevetségesen alacsony összeget, és a farmon feltöltöttétek a vízkészleteteket.
 
 ---
 
-## Urgran
+## Vuerthyl
+
+### Urgran
+
+<p class="hm-npc-status hm-npc-status--el">él</p>
 
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/urgran.webp" alt="Urgran" loading="lazy"></figure>
+
 
 **Vuerthyl.** Ork csapos, veterán katona. Készségesen beszélget, és itatja az utazókat.
 
 ---
 
-## Annabel
+### Annabel
+
+<p class="hm-npc-status hm-npc-status--el">él</p>
 
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/annabel.webp" alt="Annabel" loading="lazy"></figure>
+
 
 **Vuerthyl.** Zhent felderítő. Hallottátok, ahogy [phaerimm](bestiarium.md#phaerimm)-támadásokról és komoly emberveszteségekről számol be az ott állomásozó katonáknak. Beszéltetek is vele: csapatot gyűjt egy tárgy visszaszerzésére.
 
 ---
 
-## Larry
+### Larry
+
+<p class="hm-npc-status hm-npc-status--ismeretlen">ismeretlen</p>
 
 <figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/XMM/Demilich.webp" alt="Larry" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <cite>Monster Manual (2025)</cite></figcaption></figure>
+
 
 **Vuerthyl.** Lebegő, kristályszemű koponya. Állandóan fecseg, roppant idegesítő, és semmi haszna. A netheri romok alatt találták, azóta a helyőrségen van; a zhentek már átnéznek rajta. A 3. session napján egész nap nem láttátok, de nem is hiányzott különösebben.
 
 ---
 
-## Eucolon
+### Eucolon
+
+<p class="hm-npc-status hm-npc-status--el">él</p>
 
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/eucolon.webp" alt="Eucolon" loading="lazy"></figure>
+
 
 **Vuerthyl helyőrségének parancsnoka.** Transmuter varázsló: kopasz, alacsony, randa arcú, diplomatikus, de ellentmondást nem tűrő. Egy társával követelte, hogy átvizsgálhassa a szállítmányt; a társa divination varázslatot próbált a kazettán, de a mágia visszapattant, és eszméletét vesztette. Eucolon faggatózott, de nem kapott érdemi választ. Megtiltotta, hogy a kazettát a katonák közelében tartsátok, ezért éjszakára le kellett vinnetek a tömlöcbe.
 
 ---
 
-## A vuerthyli illithid
+### A vuerthyli illithid
+
+<p class="hm-npc-status hm-npc-status--el">él</p>
 
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/vuerthyl-illithid.webp" alt="A vuerthyli illithid" loading="lazy"></figure>
+
 
 **A tömlöc rabja.** Láncra vert mind flayer. A börtönőr szerint a fején lévő szerkezet gátolja a pszionikus képességeit és az érzékelését; nem táplálkozik, de a szerkezet mágiája életben tartja. [Kara](../karakterek/kara.md) szerint a szerkezet hibás, és meg tudná javítani; [Kaya](../karakterek/kaya.md) nem értett vele egyet.
 
@@ -110,33 +148,36 @@ hide:
 
 ---
 
-## Ailanthis
+### Purmezoth
 
-<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/ailanthis.webp" alt="Ailanthis" loading="lazy"></figure>
-
-**Csak hírből.** A börtönőr és [Larry](npc-jegyzet.md#larry) pletykái szerint nekromanta, az enklávé varázslója. Kísérleteket végez az illithiden, ezért nem engedi kivégezni. Nem találkoztatok vele.
-
----
-
-## Purmezoth
+<p class="hm-npc-status hm-npc-status--el">él</p>
 
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/purmezoth.webp" alt="Purmezoth" loading="lazy"></figure>
+
 
 **Vuerthyl, a varázslók háza.** Ősöreg férfi ember, súlyos bronzmedált visel a nyakában. [Nero](../karakterek/nero.md) és [Kaya](../karakterek/kaya.md) az enklávé varázslóinak szállása előcsarnokában találkozott vele. Nem engedte őket kutakodni, de az épület bizonyos jellegzetességei miatt Nero azt kezdte sejteni, hogy mostanában valami nincs rendjén a Zhentarimmal.
 
 ---
 
-## A ketrecbe zárt bedin
+### A ketrecbe zárt bedin
+
+<p class="hm-npc-status hm-npc-status--ismeretlen">ismeretlen</p>
 
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/caged-bedine.webp" alt="A ketrecbe zárt bedin" loading="lazy"></figure>
+
 
 **Vuerthyl, a keleti kapu.** Egy ketrecbe zárt bedin; állítólag kémkedett, ezért zárták be. Megitattátok, de nem ártottátok bele magatokat az ügybe.
 
 ---
 
-## Tarik
+## A romok alatt
+
+### Tarik
+
+<p class="hm-npc-status hm-npc-status--halott">halott</p>
 
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/npc/tarik.webp" alt="Tarik" loading="lazy"></figure>
+
 
 **Bedin nekromanta a romok alatt.** Az erőtér túloldaláról szólított meg benneteket. Azt mondta, ott biztonságban beszélhettek, mert ott nincsenek szemek. A „csápos” és a „féreg” nem a barátai, de csak ők tudják visszaadni neki a halott feleségét, [Samirát](npc-jegyzet.md#samira). Ha elhozzátok neki a táblát, amelyet keres, nem bánt benneteket, és segít.
 
@@ -145,18 +186,58 @@ hide:
 
 ---
 
-## Samira
+### Samira
+
+<p class="hm-npc-status hm-npc-status--halott">halott</p>
 
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/samira.webp" alt="Samira" loading="lazy"></figure>
+
 
 **[Tarik](npc-jegyzet.md#tarik) halott felesége.** A teste Tarik pentagrammájában feküdt. Egyetlen pillanatra megmozdult, kimondta Tarik nevét a saját hangján, aztán porrá omlott.
 
 ---
 
-## Hassan al-Murr
+### A kimentett foglyok
 
+<p class="hm-npc-status hm-npc-status--el">él</p>
+
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/rescued-prisoners.webp" alt="A kimentett foglyok" loading="lazy"></figure>
+
+
+**A fenevad barlangja.** Megkötözött bedinek a barlangban. Az [umber hulk](bestiarium.md#umber-hulk) egyiküket megölte; öten élték túl, köztük egy idős férfi. A létrához kísértétek őket, és azt mondtátok nekik, hogy [Harolddal](npc-jegyzet.md#harold) várjanak a táborban. Hálásak. Hogy miért voltak ott, azt nem kérdeztétek meg.
+
+---
+
+### A „csápos” és a „féreg”
+
+<p class="hm-npc-status hm-npc-status--el">él</p>
+
+<figure class="hm-beast-fig hm-beast-fig--placeholder" aria-hidden="true"><span class="hm-npc-ph"><svg viewBox="0 0 120 160" fill="currentColor"><path d="M60 22c-17 0-29 14-29 32 0 13 6 23 14 28-17 5-31 18-35 36-2 9 4 18 13 18h74c9 0 15-9 13-18-4-18-18-31-35-36 8-5 14-15 14-28 0-18-12-32-29-32z"/><text x="60" y="68" text-anchor="middle" class="hm-npc-ph__q">?</text></svg></span><figcaption>Még nem találkoztatok velük</figcaption></figure>
+
+
+**A romok urai, akiket még nem láttatok.** [Tarik](npc-jegyzet.md#tarik) így nevezte őket. A gömbök hálózatán át hallott beszélgetésekből és az elszólásokból úgy sejtitek, hogy a „csápos” egy illithid, a „féreg” (vagy „az Éhség”) pedig egy [phaerimm](bestiarium.md#phaerimm), és nem ugyanazt akarják. A gömbök a szemeik. Valaki közülük tud rólatok: „Á! Lát minket…” Amikor [Eligor](../karakterek/eligor.md) a műhely felé indult, egy hamis hang Garaele hangján próbálta eltéríteni.
+
+---
+
+## Hírből és levélből
+
+### Ailanthis
+
+<p class="hm-npc-status hm-npc-status--ismeretlen">ismeretlen</p>
 
 <figure class="hm-beast-fig hm-beast-fig--placeholder" aria-hidden="true"><span class="hm-npc-ph"><svg viewBox="0 0 120 160" fill="currentColor"><path d="M60 22c-17 0-29 14-29 32 0 13 6 23 14 28-17 5-31 18-35 36-2 9 4 18 13 18h74c9 0 15-9 13-18-4-18-18-31-35-36 8-5 14-15 14-28 0-18-12-32-29-32z"/><text x="60" y="68" text-anchor="middle" class="hm-npc-ph__q">?</text></svg></span><figcaption>Csak hírből ismeritek</figcaption></figure>
+
+
+**Csak hírből.** A börtönőr és [Larry](npc-jegyzet.md#larry) pletykái szerint nekromanta, az enklávé varázslója. Kísérleteket végez az illithiden, ezért nem engedi kivégezni. Nem találkoztatok vele.
+
+---
+
+### Hassan al-Murr
+
+<p class="hm-npc-status hm-npc-status--eltunt">eltűnt</p>
+
+<figure class="hm-beast-fig hm-beast-fig--placeholder" aria-hidden="true"><span class="hm-npc-ph"><svg viewBox="0 0 120 160" fill="currentColor"><path d="M60 22c-17 0-29 14-29 32 0 13 6 23 14 28-17 5-31 18-35 36-2 9 4 18 13 18h74c9 0 15-9 13-18-4-18-18-31-35-36 8-5 14-15 14-28 0-18-12-32-29-32z"/><text x="60" y="68" text-anchor="middle" class="hm-npc-ph__q">?</text></svg></span><figcaption>Csak hírből ismeritek</figcaption></figure>
+
 
 **Csak [Tarik naplójából](../handoutok/tarik-naploja.md).** A törzs vezető alakja, akinek a szava a tűznél törvény. Amikor [Samira](npc-jegyzet.md#samira) meghalt, azt mondta, napnyugta előtt adják vissza a homoknak, ahogy szokás. Mindenki előtt kimondta: idegen varázslóhoz nem fordulnak, a holtakat nem háborgatják, a mágia a férget hívja. [Tarik](npc-jegyzet.md#tarik) szerint mióta az eszét tudja, ugyanezt mondja.
 
@@ -165,26 +246,11 @@ hide:
 
 ---
 
-## A kimentett foglyok
+### Yger von Rhand'reh és Hopan
 
-<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/rescued-prisoners.webp" alt="A kimentett foglyok" loading="lazy"></figure>
-
-**A fenevad barlangja.** Megkötözött bedinek a barlangban. Az [umber hulk](bestiarium.md#umber-hulk) egyiküket megölte; öten élték túl, köztük egy idős férfi. A létrához kísértétek őket, és azt mondtátok nekik, hogy [Harolddal](npc-jegyzet.md#harold) várjanak a táborban. Hálásak. Hogy miért voltak ott, azt nem kérdeztétek meg.
-
----
-
-## A „csápos” és a „féreg”
-
+<p class="hm-npc-status hm-npc-status--ismeretlen">ismeretlen</p>
 
 <figure class="hm-beast-fig hm-beast-fig--placeholder" aria-hidden="true"><span class="hm-npc-ph"><svg viewBox="0 0 120 160" fill="currentColor"><path d="M60 22c-17 0-29 14-29 32 0 13 6 23 14 28-17 5-31 18-35 36-2 9 4 18 13 18h74c9 0 15-9 13-18-4-18-18-31-35-36 8-5 14-15 14-28 0-18-12-32-29-32z"/><text x="60" y="68" text-anchor="middle" class="hm-npc-ph__q">?</text></svg></span><figcaption>Még nem találkoztatok velük</figcaption></figure>
 
-**A romok urai, akiket még nem láttatok.** [Tarik](npc-jegyzet.md#tarik) így nevezte őket. A gömbök hálózatán át hallott beszélgetésekből és az elszólásokból úgy sejtitek, hogy a „csápos” egy illithid, a „féreg” (vagy „az Éhség”) pedig egy [phaerimm](bestiarium.md#phaerimm), és nem ugyanazt akarják. A gömbök a szemeik. Valaki közülük tud rólatok: „Á! Lát minket…” Amikor [Eligor](../karakterek/eligor.md) a műhely felé indult, egy hamis hang Garaele hangján próbálta eltéríteni.
-
----
-
-## Yger von Rhand'reh és Hopan
-
-
-<figure class="hm-beast-fig hm-beast-fig--placeholder" aria-hidden="true"><span class="hm-npc-ph"><svg viewBox="0 0 120 160" fill="currentColor"><path d="M60 22c-17 0-29 14-29 32 0 13 6 23 14 28-17 5-31 18-35 36-2 9 4 18 13 18h74c9 0 15-9 13-18-4-18-18-31-35-36 8-5 14-15 14-28 0-18-12-32-29-32z"/><text x="60" y="68" text-anchor="middle" class="hm-npc-ph__q">?</text></svg></span><figcaption>Még nem találkoztatok velük</figcaption></figure>
 
 **Csak a levélből.** Az időugrás után a kazetta egy pillanatra kinyílt, és kiköpött magából egy levelet, amelyet egy bizonyos Yger von Rhand'reh írt Hopannak (lásd: [Yger levele Hopannak](../handoutok/yger-level.md)). Egyiküket sem ismeritek.

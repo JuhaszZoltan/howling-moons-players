@@ -5,14 +5,14 @@
   var logo = document.querySelector("a.md-header__button.md-logo");
   if (!logo) return;
   var root = logo.getAttribute("href").replace(/\/?$/, "/");
-  document.querySelectorAll(".md-nav--primary a.md-nav__link").forEach(function (a) {
+  document.querySelectorAll(".md-nav--primary .md-nav__link").forEach(function (a) {
     var t = a.textContent.trim();
     if (pcs.indexOf(t) < 0 || a.querySelector(".hm-nav-pc__img")) return;
     a.classList.add("hm-nav-pc");
     a.setAttribute("data-pc", t.toLowerCase());
     var img = document.createElement("img");
     img.className = "hm-nav-pc__img";
-    img.src = root + "assets/pcs/Avatar." + t + ".webp";
+    img.src = root + "assets/pcs/" + t.toLowerCase() + ".webp";
     img.alt = "";
     a.insertBefore(img, a.firstChild);
   });
