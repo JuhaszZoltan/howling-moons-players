@@ -225,7 +225,7 @@ hide:
 
 <p class="hm-npc-status hm-npc-status--ismeretlen">ismeretlen</p>
 
-<figure class="hm-beast-fig hm-beast-fig--placeholder" aria-hidden="true"><span class="hm-npc-ph"><svg viewBox="0 0 120 160" fill="currentColor"><path d="M60 22c-17 0-29 14-29 32 0 13 6 23 14 28-17 5-31 18-35 36-2 9 4 18 13 18h74c9 0 15-9 13-18-4-18-18-31-35-36 8-5 14-15 14-28 0-18-12-32-29-32z"/><text x="60" y="68" text-anchor="middle" class="hm-npc-ph__q">?</text></svg></span><figcaption>Csak hírből ismeritek</figcaption></figure>
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/ailanthis.webp" alt="Ailanthis" loading="lazy"></figure>
 
 
 **Csak hírből.** A börtönőr és [Larry](npc-jegyzet.md#larry) pletykái szerint nekromanta, az enklávé varázslója. Kísérleteket végez az illithiden, ezért nem engedi kivégezni. Nem találkoztatok vele.

@@ -582,7 +582,7 @@ body:has(.hm-beast-fig) .md-typeset h2 { clear: both; }
 .hm-handout-card__text { font-style: italic; font-size: 0.9rem; line-height: 1.5; flex: 1; }
 .hm-handout-card__meta { font-family: Inter, sans-serif; font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--hm-handout-border); }
 
-/* ---- 2026-11-30: design-döntések (player-site-decisions.md 5.) ---- */
+/* ---- 2026-11-30: design-döntések ---- */
 
 /* Tipográfia: a címekben és a menüben lining számok (a Cormorant régies számai miatt az „1” „I”-nek látszott) */
 .md-typeset h1, .md-typeset h2, .md-typeset h3, .md-typeset h4, .md-nav, .md-tabs, .hm-tile__title, .md-typeset .hm-hero__sub, .hm-pc-card__name,
