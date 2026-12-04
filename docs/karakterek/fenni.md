@@ -20,7 +20,7 @@
 | **XP** | 51 753 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
 
 
-[Fenni előtörténete →](fenni-elotortenet.md){ .md-button .hm-backstory-btn }
+[Fenni előtörténete →](fenni-elotortenet.md){ .md-button .hm-backstory-btn } [Fenni naplója →](../handoutok/fenni-naploja.md){ .md-button .hm-backstory-btn }
 
 <br clear="right">
 

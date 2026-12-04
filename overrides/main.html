@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% set hm_map = page and page.url == "naplo/terkep/" %}
+{% set hm_diary = page and page.url == "handoutok/fenni-naploja/" %}
 {% block extrahead %}
   <meta name="robots" content="noindex, nofollow">
   {% set hm_title = page.title ~ " · " ~ config.site_name if page and page.title and not page.is_homepage else config.site_name %}
@@ -14,8 +15,10 @@
   <meta property="og:locale" content="hu_HU">
   <meta name="twitter:card" content="summary_large_image">
   {% if hm_map %}<link rel="stylesheet" href="{{ 'assets/leaflet/leaflet.css' | url }}">{% endif %}
+  {% if hm_diary %}<link rel="stylesheet" href="{{ 'stylesheets/diary.css' | url }}">{% endif %}
 {% endblock %}
 {% block scripts %}
   {% if hm_map %}<script src="{{ 'assets/leaflet/leaflet.js' | url }}"></script>{% endif %}
   {{ super() }}
+  {% if hm_diary %}<script src="{{ 'javascripts/diary.js' | url }}"></script>{% endif %}
 {% endblock %}

@@ -1,0 +1,123 @@
+/* Fenni naplója: lapozható könyv (diary.js). A lap színe a rajzok papírjáé; a képek a lapba olvadnak
+   (világosítás, „darken” keverés, elhalványuló szélek), a képfájlok bájtra érintetlenek. */
+:root {
+  --hm-paper: #E4E2DD;
+  --hm-ink: #2B2A33;
+  --hm-ink-2: #6E6A66;
+  --hm-leather: #2F4A39;
+  --hm-leather-2: #3E604A;
+  --hm-gilt: #C9A227;
+}
+
+/* JavaScript nélkül (és a keresőnek): a bejegyzések egymás alatt, papír háttéren */
+.hm-diary { max-width: 40rem; margin: 1.5rem auto; padding: 1.5rem 1.8rem; background: var(--hm-paper); color: var(--hm-ink);
+  border-radius: 4px; font-family: "Caveat", cursive; font-size: 1.15rem; line-height: 1.35; }
+.hm-diary__entry + .hm-diary__entry { margin-top: 1.4rem; padding-top: 1rem; border-top: 1px dashed rgba(43, 42, 51, 0.25); }
+.hm-diary__text p { margin: 0 0 0.5em; }
+.hm-diary__entry img { display: block; max-width: min(100%, 22rem); height: auto; margin: 0.6rem auto; }
+.hm-diary img { filter: grayscale(1) brightness(var(--hm-b, 1.45)) brightness(1.04) contrast(1.2); mix-blend-mode: darken; }
+.hm-diary.hm-diary--js { display: none; }
+
+/* ---- a könyv ---- */
+.hm-book-wrap { margin: 1rem 0 0.5rem; display: flex; flex-direction: column; align-items: center; }
+.hm-book { --pw: 420px; --ph: 580px; --pad: 14px; --fs: 21px; --sw: calc(var(--pw) + var(--pad)); --sh: calc(var(--ph) + 2 * var(--pad)); }
+.hm-book__stage { position: relative; width: calc(2 * var(--sw)); height: var(--sh); perspective: 2200px; transition: transform 0.8s cubic-bezier(0.4, 0.2, 0.2, 1);
+  cursor: pointer; -webkit-tap-highlight-color: transparent; user-select: none; }
+.hm-book__stage[data-state="closed-front"] { transform: translateX(-25%); }
+.hm-book__stage[data-state="closed-back"] { transform: translateX(25%); }
+.hm-book.is-single .hm-book__stage { width: var(--sw); overflow: hidden; }
+
+/* tábla (bőrkötés): a lap körül; üres oldalon nincs */
+.hm-board { box-sizing: border-box; background:
+    radial-gradient(120% 90% at 30% 20%, var(--hm-leather-2), transparent 60%),
+    radial-gradient(90% 120% at 80% 90%, rgba(0, 0, 0, 0.35), transparent 60%),
+    var(--hm-leather); }
+.hm-board--l { padding: var(--pad) 0 var(--pad) var(--pad); border-radius: 10px 2px 2px 10px; }
+.hm-board--r { padding: var(--pad) var(--pad) var(--pad) 0; border-radius: 2px 10px 10px 2px; }
+.hm-book.is-single .hm-board--r { padding-left: calc(var(--pad) / 2); }
+.hm-board.is-empty { background: none; box-shadow: none; }
+.hm-board.is-cover { padding: 0; }
+.hm-book__slot { position: absolute; top: 0; width: var(--sw); height: var(--sh); }
+.hm-book__slot.hm-board--l { left: 0; box-shadow: -6px 10px 24px rgba(0, 0, 0, 0.35); }
+.hm-book__slot.hm-board--r { left: var(--sw); box-shadow: 6px 10px 24px rgba(0, 0, 0, 0.35); }
+.hm-book.is-single .hm-book__slot.hm-board--r { left: 0; }
+.hm-book__slot.is-empty { box-shadow: none; }
+.hm-book__measure { visibility: hidden; pointer-events: none; z-index: -1; }
+
+/* ---- lapok ---- */
+.hm-page { position: relative; box-sizing: border-box; width: var(--pw); height: var(--ph); overflow: hidden; isolation: isolate;
+  background: var(--hm-paper); color: var(--hm-ink); font-family: "Caveat", cursive; font-size: var(--fs); line-height: 1.32; }
+.hm-board.is-cover > .hm-page { width: 100%; height: 100%; }
+/* a gerinc felőli árnyék */
+.hm-board--l > .hm-page::after, .hm-board--r > .hm-page::after { content: ""; position: absolute; top: 0; bottom: 0; width: 12%; pointer-events: none; z-index: 2; }
+.hm-board--l > .hm-page::after { right: 0; background: linear-gradient(to left, rgba(60, 50, 40, 0.28), transparent); }
+.hm-board--r > .hm-page::after { left: 0; background: linear-gradient(to right, rgba(60, 50, 40, 0.28), transparent); }
+.hm-book.is-single .hm-board--r > .hm-page::after { width: 6%; }
+.hm-board.is-cover > .hm-page::after, .hm-page--endpaper::after { display: none; }
+
+.hm-page__text { position: absolute; inset: 7% 9% 9% 10%; overflow: hidden; }
+.hm-board--l .hm-page__text { inset: 7% 11% 9% 8%; }
+.hm-page__text p { margin: 0 0 0.45em; text-indent: 1.1em; }
+.hm-page__text p:first-child, .hm-page__text p.cont { text-indent: 0; }
+.hm-page__num { position: absolute; bottom: 3.5%; font-size: 0.8em; color: var(--hm-ink-2); }
+.hm-board--r .hm-page__num { right: 7%; }
+.hm-board--l .hm-page__num { left: 7%; }
+
+/* képek: világosítva, a lapba olvadva */
+.hm-page__imgs { position: absolute; inset: 5% 6% 7%; display: flex; align-items: center; justify-content: center; }
+.hm-page__imgs img { display: block; width: auto; height: auto; max-width: 100%; max-height: 100%;
+  filter: grayscale(1) brightness(var(--hm-b, 1.45)) brightness(1.04) contrast(1.2); mix-blend-mode: darken;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent), linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
+  -webkit-mask-composite: source-in; mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent), linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent);
+  mask-composite: intersect; }
+.hm-page__imgs--2 { display: block; }
+.hm-page__imgs--2 img { position: absolute; max-width: 80%; max-height: 54%; }
+.hm-page__imgs--2 img:first-child { top: 0; left: 0; transform: rotate(-1.5deg); }
+.hm-page__imgs--2 img:last-child { bottom: 0; right: 0; transform: rotate(1.5deg); }
+
+/* borító, előzék, címlap */
+.hm-page--cover, .hm-page--back { background:
+    radial-gradient(120% 90% at 30% 20%, var(--hm-leather-2), transparent 60%),
+    radial-gradient(90% 120% at 80% 90%, rgba(0, 0, 0, 0.35), transparent 60%),
+    var(--hm-leather);
+  box-shadow: inset 0 0 0 7px var(--hm-leather), inset 0 0 0 8.5px rgba(201, 162, 39, 0.65); }
+.hm-board--r > .hm-page--cover, .hm-board--r > .hm-page--back { border-radius: 2px 10px 10px 2px; }
+.hm-board--l > .hm-page--cover, .hm-board--l > .hm-page--back { border-radius: 10px 2px 2px 10px; }
+.hm-page--cover::before, .hm-page--back::before { content: ""; position: absolute; inset: 14px; border: 1.5px dashed rgba(201, 162, 39, 0.55); border-radius: 6px; }
+.hm-cover__label { position: absolute; left: 18%; right: 18%; top: 30%; padding: 0.9em 0.6em; background: var(--hm-paper); border-radius: 3px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4), inset 0 0 0 4px var(--hm-paper), inset 0 0 0 5px rgba(43, 42, 51, 0.35); text-align: center; transform: rotate(-1deg); }
+.hm-cover__label span { font-size: 1.9em; font-weight: 600; line-height: 1.1; }
+.hm-page--endpaper { background-color: #C7B98F; background-image:
+    radial-gradient(circle at 25% 25%, rgba(80, 127, 98, 0.35) 0 2px, transparent 2.5px),
+    radial-gradient(circle at 75% 75%, rgba(201, 162, 39, 0.45) 0 2px, transparent 2.5px);
+  background-size: 22px 22px; }
+.hm-page__title { position: absolute; top: 30%; left: 0; right: 0; text-align: center; font-size: 2.2em; font-weight: 600; }
+.hm-page__flourish { position: absolute; top: calc(30% + 2.9em * 1.32); left: 25%; width: 50%; height: auto; fill: none; stroke: var(--hm-ink); stroke-width: 2; stroke-linecap: round; opacity: 0.8; }
+
+/* ---- a lapozó lap ---- */
+.hm-leaf { position: absolute; z-index: 5; transform-style: preserve-3d; transition: transform 0.85s cubic-bezier(0.45, 0.15, 0.25, 1); }
+.hm-leaf--r { transform-origin: left center; }
+.hm-leaf--l { transform-origin: right center; }
+.hm-leaf--r.is-turning, .hm-leaf--r.is-turned { transform: rotateY(-180deg); }
+.hm-leaf--l.is-turning { transform: rotateY(180deg); }
+.hm-leaf.is-turned { transition: none; }
+.hm-leaf__face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; }
+.hm-leaf__face > .hm-page { width: 100%; height: 100%; }
+.hm-leaf__face.hm-board > .hm-page { width: var(--pw); height: var(--ph); }
+.hm-leaf__face.hm-board.is-cover > .hm-page { width: 100%; height: 100%; }
+.hm-leaf__back { transform: rotateY(180deg); }
+.hm-leaf__face::after { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 3; opacity: 0;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.25), rgba(255, 255, 255, 0.08) 45%, rgba(0, 0, 0, 0.18)); }
+.hm-leaf.is-turning .hm-leaf__face::after { animation: hm-leaf-shade 0.85s ease-in-out; }
+@keyframes hm-leaf-shade { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+.hm-page--verso { background: var(--hm-paper); }
+
+/* ---- lapozó gombok ---- */
+.hm-book__nav { display: flex; align-items: center; gap: 1.2rem; margin-top: 1rem; }
+.hm-book__btn { width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1.5px solid var(--pc-a, var(--hm-accent)); background: none; color: var(--md-typeset-color);
+  font-size: 1.5rem; line-height: 1; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; padding: 0 0 0.15rem; }
+.hm-book__btn:hover:not(:disabled), .hm-book__btn:focus-visible { background: color-mix(in srgb, var(--pc-a, var(--hm-accent)) 22%, transparent); }
+.hm-book__btn:disabled { opacity: 0.35; cursor: default; }
+.hm-book__count { min-width: 8.5rem; text-align: center; font-family: "Caveat", cursive; font-size: 1.25rem; }
+.hm-book__hint { margin: 0.4rem 0 0; font-size: 0.7rem; color: var(--hm-text-2); text-align: center; }
+@media (prefers-reduced-motion: reduce) { .hm-book__stage, .hm-leaf { transition: none; } }
