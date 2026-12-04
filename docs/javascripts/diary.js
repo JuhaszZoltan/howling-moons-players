@@ -24,8 +24,8 @@
         return p.textContent.replace(/\s+/g, " ").trim();
       }).filter(Boolean),
       figs: Array.prototype.map.call(sec.querySelectorAll("img"), function (img) {
-        return { src: img.getAttribute("src"), alt: img.getAttribute("alt") || "", b: img.style.getPropertyValue("--hm-b"),
-                 w: img.getAttribute("width"), h: img.getAttribute("height") };
+        return { src: img.getAttribute("src"), alt: img.getAttribute("alt") || "", style: img.getAttribute("style") || "",
+                 small: img.getAttribute("data-small") || "", w: img.getAttribute("width"), h: img.getAttribute("height") };
       })
     };
   });
@@ -58,6 +58,17 @@
   var mode = "", spreads = [], idx = 0, busy = false, size = "";
 
   /* ---- oldalak ---- */
+  function fig(f) {
+    var w = el("span", "hm-fig");
+    w.setAttribute("style", f.style);
+    var img = el("img");
+    img.src = f.src;
+    img.alt = f.alt;
+    if (f.w) img.width = f.w;
+    if (f.h) img.height = f.h;
+    w.appendChild(img);
+    return w;
+  }
   function page(spec) {
     var p = el("div", "hm-page hm-page--" + spec.type);
     if (spec.type === "cover") {
@@ -65,18 +76,16 @@
     } else if (spec.type === "flyleaf") {
       p.innerHTML = '<div class="hm-page__title">' + esc(title) + '</div><svg class="hm-page__flourish" viewBox="0 0 200 24" aria-hidden="true"><path d="M4 14 C 40 4, 70 22, 100 12 S 160 6, 196 14"/></svg>';
     } else if (spec.type === "text") {
-      p.innerHTML = '<div class="hm-page__text">' + spec.html + "</div>";
+      var t = el("div", "hm-page__text" + (spec.fig ? " has-fig fig-" + spec.fig.small : ""), '<div class="hm-page__words">' + spec.html + "</div>");
+      if (spec.fig) {
+        var fw = el("div", "hm-page__fig");
+        fw.appendChild(fig(spec.fig));
+        t.appendChild(fw);
+      }
+      p.appendChild(t);
     } else if (spec.type === "img") {
-      var box = el("div", "hm-page__imgs hm-page__imgs--" + spec.figs.length);
-      spec.figs.forEach(function (f) {
-        var img = el("img");
-        img.src = f.src;
-        img.alt = f.alt;
-        if (f.w) img.width = f.w;
-        if (f.h) img.height = f.h;
-        if (f.b) img.style.setProperty("--hm-b", f.b);
-        box.appendChild(img);
-      });
+      var box = el("div", "hm-page__imgs");
+      box.appendChild(fig(spec.fig));
       p.appendChild(box);
     }
     if (spec.num) p.appendChild(el("span", "hm-page__num", String(spec.num)));
@@ -91,12 +100,20 @@
   }
 
   /* ---- tördelés: a szöveg annyi lapra, amennyire kell ---- */
-  function paginate(paras) {
-    var meas = el("div", "hm-book__slot hm-board hm-board--r hm-book__measure");
+  var meas = null, box = null;
+  function measureStart() {
+    meas = el("div", "hm-book__slot hm-board hm-board--r hm-book__measure");
     meas.appendChild(page({ type: "text", html: "" }));
     stage.appendChild(meas);
-    var box = meas.querySelector(".hm-page__text");
-    function fits() { return box.scrollHeight <= box.clientHeight + 1; }
+    box = meas.querySelector(".hm-page__words");
+  }
+  function usedRatio(html) {
+    box.innerHTML = html;
+    var last = box.lastElementChild;
+    return last ? (last.offsetTop + last.offsetHeight) / box.parentNode.clientHeight : 0;
+  }
+  function paginate(paras) {
+    function fits() { return box.parentNode.scrollHeight <= box.parentNode.clientHeight + 1; }
     var pages = [], cur = "";
     paras.forEach(function (para) {
       var words = para.split(" "), start = 0, cont = false;
@@ -126,39 +143,42 @@
       }
     });
     if (cur) pages.push(cur);
-    stage.removeChild(meas);
     return pages;
   }
 
   /* ---- a könyv felépítése: bejegyzésenként egy (vagy több) kétoldalas nyitás ---- */
   function build() {
     var spr = [];
+    measureStart();
     units.forEach(function (u) {
       var texts = paginate(u.paras).map(function (h) { return { type: "text", html: h }; });
-      var groups = [], g = Math.min(u.figs.length, Math.max(texts.length, 1));
-      for (var i = 0; i < g; i++) groups.push([]);
-      u.figs.forEach(function (f, i) { groups[Math.floor(i * g / u.figs.length)].push(f); });
-      var j = 0;
-      groups.forEach(function (figs, k) {
-        var t = texts[j++] || { type: "blank" }, im = { type: "img", figs: figs };
-        var left = (k % 2 === 0) === (u.side === "left");
-        spr.push(left ? { l: im, r: t } : { l: t, r: im });
+      // egy lapon legfeljebb egy kép; a kisebben is jó rajz a legfeljebb fél lapnyi szöveg alá vagy fölé kerül
+      var big = u.figs.filter(function (f) { return !f.small; });
+      u.figs.filter(function (f) { return f.small; }).forEach(function (f) {
+        var last = texts[texts.length - 1];
+        if (last && !last.fig && usedRatio(last.html) <= 0.58) last.fig = f;
+        else big.push(f);
       });
-      while (j < texts.length) {
-        spr.push({ l: texts[j], r: texts[j + 1] || { type: "blank" } });
-        j += 2;
+      var imgs = big.map(function (f) { return { type: "img", fig: f }; });
+      if (mode !== "double") {  // egyoldalas nézetben a szöveg egyben, a kép előtte vagy utána
+        (u.side === "left" ? imgs.concat(texts) : texts.concat(imgs)).forEach(function (p) { spr.push({ l: null, r: p }); });
+        return;
       }
+      var n = Math.min(texts.length, imgs.length);
+      for (var j = 0; j < n; j++) {
+        var left = (j % 2 === 0) === (u.side === "left");
+        spr.push(left ? { l: imgs[j], r: texts[j] } : { l: texts[j], r: imgs[j] });
+      }
+      var rest = texts.slice(n).concat(imgs.slice(n));
+      for (var i = 0; i < rest.length; i += 2) spr.push({ l: rest[i], r: rest[i + 1] || { type: "blank" } });
     });
+    stage.removeChild(meas);
     var n = 0;
-    spr.forEach(function (s) { [s.l, s.r].forEach(function (p) { if (p.type !== "blank") p.num = ++n; }); });
+    spr.forEach(function (s) { [s.l, s.r].forEach(function (p) { if (p && p.type !== "blank") p.num = ++n; }); });
     var all = [{ l: null, r: { type: "cover" } }, { l: { type: "endpaper" }, r: { type: "flyleaf" } }]
       .concat(spr, [{ l: { type: "back" }, r: null }]);
     if (mode === "double") return all;
-    var seq = [];
-    all.forEach(function (s) {
-      [s.l, s.r].forEach(function (p) { if (p && p.type !== "blank" && p.type !== "endpaper") seq.push({ l: null, r: p }); });
-    });
-    return seq;
+    return [{ l: null, r: { type: "cover" } }, { l: null, r: { type: "flyleaf" } }].concat(spr, [{ l: null, r: { type: "back" } }]);
   }
 
   function firstNum(s) {
