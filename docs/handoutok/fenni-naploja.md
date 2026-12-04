@@ -19,6 +19,7 @@ hide:
 </section>
 <section class="hm-diary__entry" data-img="right">
 <div class="hm-diary__text"><p>Megjelent Kara is. Amikor a legkevésbé számítasz rá... Ez a törpe nem változott semmit, Eligorral ellentétben. Azt is elmondhatom, hogy még mindig nem jönnek ki egymással. Kara még mindig hajtogatja, hogy Gond mennyire nagyszerű. Írt egy könyvet is, amiben a tanait írta le, és abból olvasott fel. Nem tudtam, hogy Kara ennyire kreatív. Mostantól szórakoztató lesz az út.</p></div>
+<img src="../../assets/images/handouts/fenni-naploja/eligor.webp" alt="Eligor" width="1050" height="1400" style="--hm-ar:0.7500" loading="lazy">
 </section>
 <section class="hm-diary__entry" data-img="right">
 <div class="hm-diary__text"><p>Niemeth megbetegedett. Egy fogadóban szálltunk meg, hogy jobban legyen. Nem tudom, meddig fogunk itt rostokolni. A faluban tavaszváró ünnep van, legalább unatkozni nem fogunk.</p></div>
@@ -27,8 +28,7 @@ hide:
 </section>
 <section class="hm-diary__entry" data-img="left">
 <div class="hm-diary__text"><p>Harold, remélem, tudja, mit csinál. Összeszedett egy mágust és egy harcost valahonnan. A mágus, egy ember, Nerónak hívják, kifejezetten morbid humorú, és unszimpatikus. A harcos, egy tiefling, Kaya a neve, Eligor első viccén megsértődött. Viszont erősnek tűnik. De nem örülök, hogy többen lettünk erre a küldetésre. Nemcsak hogy több éhes szájat kell etetnünk, de még azt is nehéz lesz titokban tartani, mi járatban vagyunk. Legalább az ellenfeleinknek nem lesz kedve belénk kötni.</p></div>
-<img src="../../assets/images/handouts/fenni-naploja/bundas-3.webp" alt="Bundás" width="1293" height="1400" style="--hm-ar:0.9236" data-small="below" loading="lazy">
-<img src="../../assets/images/handouts/fenni-naploja/eligor.webp" alt="Eligor" width="1050" height="1400" style="--hm-ar:0.7500" loading="lazy">
+<img src="../../assets/images/handouts/fenni-naploja/bundas-3.webp" alt="Bundás" width="1293" height="1400" style="--hm-ar:0.9236" loading="lazy">
 </section>
 <section class="hm-diary__entry" data-img="right">
 <div class="hm-diary__text"><p>Elértük Anaurochot. Lovainkat eladtuk, hüllőket vettünk a pénzből. Ők jobban fogják bírni a sivatagot. De azért nehéz szívvel váltam meg Buzogánytól. Veszélyes út vár ránk... Szerencsére Harold mindenre gondolt. És velünk van Niemeth is. Nem lesz baj.</p></div>
@@ -45,6 +45,6 @@ hide:
 </section>
 <section class="hm-diary__entry" data-img="right">
 <div class="hm-diary__text"><p>Amikor megvizsgáltuk a barlangot, találtunk egy rúnát, ami megegyezik az egyik rúnával, ami a kazettán van. Éjjel, amikor ez a két rúna találkozott, véget ért a fényjáték. Nem tudjuk, mit jelenthet. Közben Niemethnek nyoma veszett, de kis keresgélés után megtaláltam, hogy merre tűnhetett. A nyomok egy illúzió-szikla alatt lévő csapóajtóhoz vezettek. Az alapján, amit találtam, vonszolták őt. Gondolkodás nélkül utánamentünk, és egy barlangrendszerbe kerültünk. Valami ősi város, világító gömbökkel, amelyeket a többiek megvizsgáltak. Ha belenéznek, hallják egy entitásnak a gondolatait. Egy nekromantával is találkoztunk, aki a feleségét akarta feléleszteni. Amikor Nero közelebb lépett a pentagrammához, amelyen a nő feküdt, az megmozdult. A nekromanta szerint Nero vére hatott a körre, és el akarta venni. Megöltük. Aztán Nero bevallotta, hogy isteni eredetű a vére, de hogy melyik istené arról hallgatott. Eligor nagyon mérges volt. Én tartok Nerótól, de ugyanakkor el kell ismernem, én sem árultam el mindent a küldetésről. Vajon, ha kiderül, Eligor rám is mérges lesz? Csak Niemethet sikerüljön megmenteni. Nem erre szerződött egyikünk sem. Kezdem úgy érezni, itt sokkal nagyobb a tét.</p></div>
-<img src="../../assets/images/handouts/fenni-naploja/latogomb.webp" alt="A látógömb" width="1400" height="1344" style="--hm-ar:1.0417" loading="lazy">
+<img src="../../assets/images/handouts/fenni-naploja/latogomb.webp" alt="A látógömb" width="1400" height="1344" style="--hm-ar:1.0417" data-small="below" loading="lazy">
 </section>
 </div>

@@ -156,7 +156,7 @@
       var big = u.figs.filter(function (f) { return !f.small; });
       u.figs.filter(function (f) { return f.small; }).forEach(function (f) {
         var last = texts[texts.length - 1];
-        if (last && !last.fig && usedRatio(last.html) <= 0.58) last.fig = f;
+        if (last && !last.fig && usedRatio(last.html) <= 0.65) last.fig = f;
         else big.push(f);
       });
       var imgs = big.map(function (f) { return { type: "img", fig: f }; });
