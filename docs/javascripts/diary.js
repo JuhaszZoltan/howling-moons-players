@@ -180,6 +180,9 @@
     stage.removeChild(meas);
     var n = 0;
     spr.forEach(function (s) { [s.l, s.r].forEach(function (p) { if (p && p.type !== "blank") p.num = ++n; }); });
+    // ha a könyv végén üres lap maradna, az a hátsó előzék lesz, mint elöl a címlap előtt
+    var last = spr[spr.length - 1];
+    if (last && last.r && last.r.type === "blank") last.r = { type: "endpaper" };
     var all = [{ l: null, r: { type: "cover" } }, { l: { type: "endpaper" }, r: { type: "flyleaf" } }]
       .concat(spr, [{ l: { type: "back" }, r: null }]);
     if (mode === "double") return all;
