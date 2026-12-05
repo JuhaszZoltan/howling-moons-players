@@ -148,7 +148,7 @@
 
   /* ---- a könyv felépítése: bejegyzésenként egy (vagy több) kétoldalas nyitás ---- */
   function build() {
-    var spr = [];
+    var spr = [], pending = null;
     measureStart();
     units.forEach(function (u) {
       var texts = paginate(u.paras).map(function (h) { return { type: "text", html: h }; });
@@ -164,6 +164,10 @@
         (u.side === "left" ? imgs.concat(texts) : texts.concat(imgs)).forEach(function (p) { spr.push({ l: null, r: p }); });
         return;
       }
+      // két egymás utáni, egylapos bejegyzés egy nyitásra kerül, hogy ne maradjon üres lap
+      if (pending && texts.length + imgs.length === 1) { spr.push({ l: pending, r: texts[0] || imgs[0] }); pending = null; return; }
+      if (pending) { spr.push({ l: pending, r: { type: "blank" } }); pending = null; }
+      if (texts.length + imgs.length === 1) { pending = texts[0] || imgs[0]; return; }
       var n = Math.min(texts.length, imgs.length);
       for (var j = 0; j < n; j++) {
         var left = (j % 2 === 0) === (u.side === "left");
@@ -172,6 +176,7 @@
       var rest = texts.slice(n).concat(imgs.slice(n));
       for (var i = 0; i < rest.length; i += 2) spr.push({ l: rest[i], r: rest[i + 1] || { type: "blank" } });
     });
+    if (pending) spr.push({ l: pending, r: { type: "blank" } });
     stage.removeChild(meas);
     var n = 0;
     spr.forEach(function (s) { [s.l, s.r].forEach(function (p) { if (p && p.type !== "blank") p.num = ++n; }); });

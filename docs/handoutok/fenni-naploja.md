@@ -23,11 +23,11 @@ hide:
 </section>
 <section class="hm-diary__entry" data-img="right">
 <div class="hm-diary__text"><p>Niemeth megbetegedett. Egy fogadóban szálltunk meg, hogy jobban legyen. Nem tudom, meddig fogunk itt rostokolni. A faluban tavaszváró ünnep van, legalább unatkozni nem fogunk.</p></div>
-<img src="../../assets/images/handouts/fenni-naploja/bundas-2.webp" alt="Bundás" width="1400" height="1192" style="--hm-ar:1.1745" loading="lazy">
+<img src="../../assets/images/handouts/fenni-naploja/bundas-2.webp" alt="Bundás" width="1400" height="1192" style="--hm-ar:1.1745" data-small="below" loading="lazy">
 </section>
 <section class="hm-diary__entry" data-img="left">
 <div class="hm-diary__text"><p>Harold, remélem, tudja, mit csinál. Összeszedett egy mágust és egy harcost valahonnan. A mágus, egy ember, Nerónak hívják, kifejezetten morbid humorú, és unszimpatikus. A harcos, egy tiefling, Kaya a neve, Eligor első viccén megsértődött. Viszont erősnek tűnik. De nem örülök, hogy többen lettünk erre a küldetésre. Nemcsak hogy több éhes szájat kell etetnünk, de még azt is nehéz lesz titokban tartani, mi járatban vagyunk. Legalább az ellenfeleinknek nem lesz kedve belénk kötni.</p></div>
-<img src="../../assets/images/handouts/fenni-naploja/bundas-3.webp" alt="Bundás" width="1293" height="1400" style="--hm-ar:0.9236" loading="lazy">
+<img src="../../assets/images/handouts/fenni-naploja/bundas-3.webp" alt="Bundás" width="1293" height="1400" style="--hm-ar:0.9236" data-small="below" loading="lazy">
 </section>
 <section class="hm-diary__entry" data-img="right">
 <div class="hm-diary__text"><p>Elértük Anaurochot. Lovainkat eladtuk, hüllőket vettünk a pénzből. Ők jobban fogják bírni a sivatagot. De azért nehéz szívvel váltam meg Buzogánytól. Veszélyes út vár ránk... Szerencsére Harold mindenre gondolt. És velünk van Niemeth is. Nem lesz baj.</p></div>
