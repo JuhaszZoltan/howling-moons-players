@@ -15,6 +15,8 @@ hide:
 
 ## Karaván
 
+<div class="hm-npc" markdown>
+
 ### Mirt
 
 <p class="hm-npc-status hm-npc-status--el">él</p>
@@ -28,7 +30,11 @@ hide:
 - A kazetta nyolc éve porosodott az Academy raktárában. Senki sem tudja, mi van benne, és kulcsot sem sikerült hozzá csinálni.
 - A címzettet nem árulta el: „ha odaértek, keresni fognak benneteket”.
 
+</div>
+
 ---
+
+<div class="hm-npc" markdown>
 
 ### Harold
 
@@ -43,7 +49,11 @@ hide:
 - Az 1. sessionben a csapattal együtt harcolt a [phaerimm](bestiarium.md#phaerimm) ellen.
 - Most fent vár a táborban a kazettával és a karaván felszerelésével, és vele vannak a romokból kimentett foglyok is.
 
+</div>
+
 ---
+
+<div class="hm-npc" markdown>
 
 ### Niemeth
 
@@ -58,7 +68,11 @@ hide:
 - A [mágiaszívó piócák](bestiarium.md#spell-leech) láttán látványosan kiborult, de nem beszélt róla, és hogy miért, azt nem tudjátok.
 - Mirtul 12-én reggel egyedül ment félre, és elrabolták. [Tarik](npc-jegyzet.md#tarik) szerint a műhelyben van. Még ellenáll, de minden pihenővel fogy az ideje.
 
+</div>
+
 ---
+
+<div class="hm-npc" markdown>
 
 ### Barat
 
@@ -71,9 +85,13 @@ hide:
 
 - Az 1. session előtt pár nappal „elment vadászni vagy felderíteni”, és azóta sem került elő.
 
+</div>
+
 ---
 
 ## Úton
+
+<div class="hm-npc" markdown>
 
 ### A hídvámos fiú
 
@@ -84,9 +102,13 @@ hide:
 
 **Az agávéfarmon.** Suhanc fiú, látszólag shade és bedin keverék. Vámot szedett a „karavántól” a szakadékhídért, amelyet az apja épített. Kifizettétek a nevetségesen alacsony összeget, és a farmon feltöltöttétek a vízkészleteteket.
 
+</div>
+
 ---
 
 ## Vuerthyl
+
+<div class="hm-npc" markdown>
 
 ### Urgran
 
@@ -97,7 +119,11 @@ hide:
 
 **Vuerthyl.** Ork csapos, veterán katona. Készségesen beszélget, és itatja az utazókat.
 
+</div>
+
 ---
+
+<div class="hm-npc" markdown>
 
 ### Annabel
 
@@ -108,7 +134,11 @@ hide:
 
 **Vuerthyl.** Zhent felderítő. Hallottátok, ahogy [phaerimm](bestiarium.md#phaerimm)-támadásokról és komoly emberveszteségekről számol be az ott állomásozó katonáknak. Beszéltetek is vele: csapatot gyűjt egy tárgy visszaszerzésére.
 
+</div>
+
 ---
+
+<div class="hm-npc" markdown>
 
 ### Larry
 
@@ -119,7 +149,11 @@ hide:
 
 **Vuerthyl.** Lebegő, kristályszemű koponya. Állandóan fecseg, roppant idegesítő, és semmi haszna. A netheri romok alatt találták, azóta a helyőrségen van; a zhentek már átnéznek rajta. A 3. session napján egész nap nem láttátok, de nem is hiányzott különösebben.
 
+</div>
+
 ---
+
+<div class="hm-npc" markdown>
 
 ### Eucolon
 
@@ -130,7 +164,11 @@ hide:
 
 **Vuerthyl helyőrségének parancsnoka.** Transmuter varázsló: kopasz, alacsony, randa arcú, diplomatikus, de ellentmondást nem tűrő. Egy társával követelte, hogy átvizsgálhassa a szállítmányt; a társa divination varázslatot próbált a kazettán, de a mágia visszapattant, és eszméletét vesztette. Eucolon faggatózott, de nem kapott érdemi választ. Megtiltotta, hogy a kazettát a katonák közelében tartsátok, ezért éjszakára le kellett vinnetek a tömlöcbe.
 
+</div>
+
 ---
+
+<div class="hm-npc" markdown>
 
 ### „A Fogoly”
 
@@ -146,7 +184,11 @@ hide:
 
 *Out of character: a beszélgetést mindannyian hallottátok, de a karakterek közül csak Nero tudja, mi hangzott el.*
 
+</div>
+
 ---
+
+<div class="hm-npc" markdown>
 
 ### Purmezoth
 
@@ -157,7 +199,11 @@ hide:
 
 **Vuerthyl, a varázslók háza.** Ősöreg férfi ember, súlyos bronzmedált visel a nyakában. [Nero](../karakterek/nero.md) és [Kaya](../karakterek/kaya.md) az enklávé varázslóinak szállása előcsarnokában találkozott vele. Nem engedte őket kutakodni, de az épület bizonyos jellegzetességei miatt Nero azt kezdte sejteni, hogy mostanában valami nincs rendjén a Zhentarimmal.
 
+</div>
+
 ---
+
+<div class="hm-npc" markdown>
 
 ### A ketrecbe zárt bedin
 
@@ -168,9 +214,13 @@ hide:
 
 **Vuerthyl, a keleti kapu.** Egy ketrecbe zárt bedin; állítólag kémkedett, ezért zárták be. Megitattátok, de nem ártottátok bele magatokat az ügybe.
 
+</div>
+
 ---
 
 ## A romok alatt
+
+<div class="hm-npc" markdown>
 
 ### Tarik
 
@@ -184,7 +234,11 @@ hide:
 - [Nero](../karakterek/nero.md) vérétől Samira egy pillanatra felemelte a fejét, kimondta Tarik nevét, aztán porrá omlott. Tarik több vért akart, és harc lett belőle.
 - **Tarik meghalt.** A naplója a csapatnál van (lásd: [Tarik naplója](../handoutok/tarik-naploja.md)). [Eligor](../karakterek/eligor.md) úgy érzi, amit a halott feleség a naplóban mond, az túl ideális: pont az, amit egy gyászoló hallani akarna.
 
+</div>
+
 ---
+
+<div class="hm-npc" markdown>
 
 ### Samira
 
@@ -195,7 +249,11 @@ hide:
 
 **[Tarik](npc-jegyzet.md#tarik) halott felesége.** A teste Tarik pentagrammájában feküdt. Egyetlen pillanatra megmozdult, kimondta Tarik nevét a saját hangján, aztán porrá omlott.
 
+</div>
+
 ---
+
+<div class="hm-npc" markdown>
 
 ### A kimentett foglyok
 
@@ -206,7 +264,11 @@ hide:
 
 **A fenevad barlangja.** Megkötözött bedinek a barlangban. Az [umber hulk](bestiarium.md#umber-hulk) egyiküket megölte; öten élték túl, köztük egy idős férfi. A létrához kísértétek őket, és azt mondtátok nekik, hogy [Harolddal](npc-jegyzet.md#harold) várjanak a táborban. Hálásak. Hogy miért voltak ott, azt nem kérdeztétek meg.
 
+</div>
+
 ---
+
+<div class="hm-npc" markdown>
 
 ### A „csápos” és a „féreg”
 
@@ -217,9 +279,13 @@ hide:
 
 **A romok urai, akiket még nem láttatok.** [Tarik](npc-jegyzet.md#tarik) így nevezte őket. A gömbök hálózatán át hallott beszélgetésekből és az elszólásokból úgy sejtitek, hogy a „csápos” egy illithid, a „féreg” (vagy „az Éhség”) pedig egy [phaerimm](bestiarium.md#phaerimm), és nem ugyanazt akarják. A gömbök a szemeik. Valaki közülük tud rólatok: „Á! Lát minket…” Amikor [Eligor](../karakterek/eligor.md) a műhely felé indult, egy hamis hang Garaele hangján próbálta eltéríteni.
 
+</div>
+
 ---
 
 ## Hírből és levélből
+
+<div class="hm-npc" markdown>
 
 ### Ailanthis
 
@@ -230,7 +296,11 @@ hide:
 
 **Csak hírből.** A börtönőr és [Larry](npc-jegyzet.md#larry) pletykái szerint nekromanta, az enklávé varázslója. Kísérleteket végez az illithiden, ezért nem engedi kivégezni. Nem találkoztatok vele.
 
+</div>
+
 ---
+
+<div class="hm-npc" markdown>
 
 ### Hassan al-Murr
 
@@ -244,7 +314,11 @@ hide:
 - Amikor kiderült, hogy Tarik a romok tiltott tekercseihez nyúlt, a törzs kitette a táborból.
 - Tarik a csáposnak elárulta, hol táborozik a törzs, és melyik éjjel. A napló szerint Hassan is azok között van, akiket elhurcoltak.
 
+</div>
+
 ---
+
+<div class="hm-npc" markdown>
 
 ### Yger von Rhand'reh és Hopan
 
@@ -254,3 +328,6 @@ hide:
 
 
 **Csak a levélből.** Az időugrás után a kazetta egy pillanatra kinyílt, és kiköpött magából egy levelet, amelyet egy bizonyos Yger von Rhand'reh írt Hopannak (lásd: [Yger levele Hopannak](../handoutok/yger-level.md)). Egyiküket sem ismeritek.
+
+</div>
+
