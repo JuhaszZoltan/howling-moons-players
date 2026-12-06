@@ -77,6 +77,8 @@
   background: color-mix(in srgb, var(--md-primary-fg-color) 92%, transparent);
   border-bottom: 1px solid var(--hm-border);
 }
+/* a menüpontok kiskapitálissal (Emp, 2026-12-06) */
+.md-tabs__link { font-variant-caps: small-caps; letter-spacing: 0.04em; font-size: 0.8rem; }
 .md-header__topic:first-child, .md-header__title {
   font-family: "Cinzel", serif;
   font-weight: 700;
@@ -84,6 +86,7 @@
 }
 
 /* Címsorok */
+.md-typeset h1 .hm-h1-sub { display: block; font-size: 0.55em; letter-spacing: 0.06em; color: var(--hm-text-2); }
 .md-typeset h1 {
   font-family: "Cinzel", serif;
   font-weight: 600;
@@ -161,10 +164,22 @@
   font-size: 3rem;
   font-weight: 700;
   letter-spacing: 0.06em;
+  line-height: 1.15;
   margin: 0;
   color: #ECE8DF;
-  text-shadow: 0 2px 12px rgba(11, 16, 32, 0.8);
+  /* sötét körvonal, hogy a világos képrészeken is olvasható legyen (Emp, 2026-12-06) */
+  -webkit-text-stroke: 0.14em rgba(11, 16, 32, 0.9);
+  paint-order: stroke fill;
+  text-shadow: 0 0 2px rgba(11, 16, 32, 0.9), 0 2px 14px rgba(11, 16, 32, 0.9), 0 0 32px rgba(11, 16, 32, 0.6);
 }
+.md-typeset .hm-hero h1 .hm-hero__pre { display: block; font-size: 0.5em; letter-spacing: 0.12em; color: #E0B463; }
+.md-typeset .hm-hero p { margin: 1.1rem 0 0; }
+.md-typeset a.hm-hero__link {
+  display: inline-block; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.05em; font-variant-caps: all-small-caps;
+  padding: 0.25rem 1rem; border-radius: 999px; border: 1px solid #E0B463; color: #ECE8DF; background: rgba(11, 16, 32, 0.7);
+  transition: background 0.15s, color 0.15s;
+}
+.md-typeset a.hm-hero__link:hover, .md-typeset a.hm-hero__link:focus-visible { background: #E0B463; color: #0B1020; }
 .md-typeset .hm-hero h1 .headerlink { display: none; }
 .md-typeset .hm-hero__sub {
   font-family: "Cormorant Garamond", serif;
@@ -435,7 +450,10 @@
   background: color-mix(in srgb, var(--pc-b) 12%, transparent);
 }
 .hm-pc-card__abil b { color: var(--hm-text-2); font-weight: 600; font-size: 0.9em; }
-.hm-pc-card__abil small { color: var(--hm-text-2); font-size: 0.85em; }
+.hm-pc-card__abil > span { white-space: pre; }
+/* a kaszt főtulajdonsága erősebb kerettel (Emp, 2026-12-06) */
+.hm-pc-card__abil > span.is-primary { border-color: var(--pc-a); box-shadow: inset 0 0 0 1px var(--pc-a); background: color-mix(in srgb, var(--pc-a) 20%, transparent); font-weight: 700; }
+.hm-pc-card__abil > span.is-primary b { color: var(--hm-text); }
 
 /* Bal oldali tartalomjegyzék (kampánynapló, bestiárium, NPC-jegyzet): a bal menü rejtve, a tartalomjegyzék balra kerül */
 @media screen and (min-width: 76.25em) {
@@ -568,7 +586,13 @@ body:has(.hm-beast-fig) .md-typeset h2 { clear: both; }
 /* Handoutok gyűjtőoldala: papírszínű kártyák */
 .md-typeset .hm-handout-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; margin-top: 1.5em; }
 .md-typeset .hm-handout-grid p { display: contents; }
-.md-typeset a.hm-handout-card {
+.md-typeset .hm-handout-card p { display: contents; }
+.md-typeset div.hm-handout-card { position: relative; }
+.md-typeset div.hm-handout-card:hover, .md-typeset div.hm-handout-card:focus-within { transform: translateY(-2px); box-shadow: 0 6px 18px var(--hm-glow); }
+.md-typeset a.hm-handout-card__link { color: inherit; }
+.md-typeset a.hm-handout-card__link::after { content: ""; position: absolute; inset: 0; }
+.md-typeset .hm-handout-card__text a { position: relative; z-index: 1; color: inherit; text-decoration: underline; text-underline-offset: 0.15em; }
+.md-typeset a.hm-handout-card, .md-typeset div.hm-handout-card {
   display: flex; flex-direction: column; gap: 0.4rem;
   padding: 1.2rem 1.3rem;
   font-family: "Spectral", serif;
@@ -600,8 +624,13 @@ body:has(.hm-beast-fig) .md-typeset h2 { clear: both; }
 }
 .md-typeset .hm-now > p { margin: 0 0 0.5em; }
 .md-typeset .hm-now__label { font-family: "Cinzel", serif; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.72rem; color: var(--hm-accent); }
+.md-typeset .hm-now__where { font-family: Inter, sans-serif; font-variant-caps: all-small-caps; letter-spacing: 0.05em; font-weight: 600; font-size: 0.85rem; color: var(--hm-text-2); }
+/* a kristályszféra és a bolygó a hely előtt, külön kiemelőszínnel (Emp, 2026-12-06) */
+.md-typeset .hm-now__sphere { display: inline-block; margin-right: 0.6em; padding: 0 0.6em; border-radius: 999px; border: 1px solid var(--hm-sphere); color: var(--hm-sphere); background: color-mix(in srgb, var(--hm-sphere) 14%, transparent); }
+:root { --hm-sphere: #8FD3E8; }
+[data-md-color-scheme="default"] { --hm-sphere: #1F6F86; }
 .md-typeset .hm-now__when { font-family: Inter, sans-serif; font-variant-caps: all-small-caps; font-variant-numeric: lining-nums; letter-spacing: 0.05em; font-weight: 600; font-size: 0.85rem; color: var(--hm-text-2); }
-.md-typeset .hm-now__xp { display: grid; grid-template-columns: auto 1fr; align-items: baseline; column-gap: 0.8rem; row-gap: 0.35rem; margin: 0.8rem 0 1rem; max-width: 34rem; font-size: 0.72rem; color: var(--hm-text-2); }
+.md-typeset .hm-now__xp { display: grid; grid-template-columns: auto 1fr; align-items: baseline; column-gap: 0.8rem; row-gap: 0.35rem; margin: 0.8rem 0 1rem; font-size: 0.72rem; color: var(--hm-text-2); }
 .md-typeset .hm-now__lvl { font-weight: 700; color: var(--hm-text); white-space: nowrap; }
 .md-typeset .hm-now__next { text-align: right; }
 .md-typeset .hm-now__xp .hm-xpbar { grid-column: 1 / -1; grid-row: 2; }

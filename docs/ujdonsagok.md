@@ -1,3 +1,8 @@
+---
+hide:
+  - navigation
+---
+
 # Újdonságok
 
 Mi változott a weboldalon és a Foundryban. A legújabb van felül.

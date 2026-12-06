@@ -1,6 +1,6 @@
 # Sewer Rats – a Howling Moons befejezetlen spinoffja
 
-A spinoffot a DM 2024. december 2-án lezárta, és a „mi lett volna, ha” részt megosztotta a játékosaival. Ami itt áll, az **játékostudás, nem karaktertudás**.
+A spinoffot 2024 decemberében elkaszáltam, befejezetlenül zártuk le. Itt a „mi lett volna, ha…” rész. Ami itt áll, az **játékostudás, nem karaktertudás**.
 
 ---
 
@@ -10,7 +10,7 @@ A spinoffot a DM 2024. december 2-án lezárta, és a „mi lett volna, ha” r�
 | --- | --- |
 | Cím | *Sewer Rats* |
 | Típus | a Howling Moons spinoffja; rövidnek szánt, nem konvencionális kaland |
-| Állapot | befejezetlen; kb. fél év szünet után a DM 2024. 12. 02-án lezárta, mert „kiestek a flow-ból”, és a futó kampányok fontosabbak |
+| Állapot | befejezetlen; kb. fél év szünet után 2024 decemberében elkaszáltam, mert kiestünk a flow-ból, és a futó kampányok fontosabbak |
 | Időrend | sok évvel a Howling Moons előtt játszódik |
 | Kapcsolat a Howling Moonsszal | a premade protagonisták felbukkanhatnak a Howling Moonsban, vagy hallhattok róluk; ez a kaland az „origin” történetük |
 
@@ -79,7 +79,7 @@ A spinoffot a DM 2024. december 2-án lezárta, és a „mi lett volna, ha” r�
 - **A karmok:** Mirella mágiája az arkhónnal vívott hetekig tartó küzdelem alatt jórészt blokkolva volt. A gyűrű-karmok „nyers” mágiával felruházott hidegvas fegyverek, amelyek az árnyéksíkról nyerik az erejüket, nem a Weave-ből, ezért a mágikus természetük megtörhetetlen. Azért szerezte be őket, hogy megölje az angyalt.
 - **Halála:** Mirella kijátszotta és elpusztította az arkhónt. Az utolsó erejével az arkhón kitépte a lelke egy részét és a magzatba helyezte, Mirellát pedig a komplexum fölé teleportálta, jó 400 méterrel a levegőbe. Slot nem maradt a mentésre, Mystra pedig az Ao-paktum miatt nem avatkozhatott be, így Mirella és a magzat a zuhanásban meghalt.
 - **Miért pont itt?** Az arkhón tudott a szérum amnéziás mellékhatásáról. Így volt esély, hogy Mirella úgy támad fel, hogy nem emlékszik rá: meg akart szabadulni a gyermektől.
-- **A varázskönyve** lapjai szanaszét hevertek a dungeonban; többségük a DM saját, sehol nem használt custom spellje. Alina vagy Mirella tudta volna használhatóvá tenni őket.
+- **A varázskönyve** lapjai szanaszét hevertek a dungeonban; többségük az én saját, sehol nem használt custom spellem. Alina vagy Mirella tudta volna használhatóvá tenni őket.
 
 ### 3.4 Graahan, „A Legyűrhetetlen” – #4, ork
 
@@ -123,11 +123,11 @@ A spinoffot a DM 2024. december 2-án lezárta, és a „mi lett volna, ha” r�
 
 ## 5. Amit a spinoff játékosai így tudnának
 
-A DM összegzése szerint, ha végigjátszották volna:
+Az én összegzésem szerint, ha végigjátszottuk volna:
 1. Van egy non-divine feltámasztó szérum Faerûnön.
 2. Hallották volna To'Amman nevét.
 3. Ismernék valamennyire a hat protagonistát, akik a Howling Moonsban is feltűnhetnek, vagy hallhatnak róluk, ha jó időben vannak jó helyen.
-4. A DM élesben kipróbált volna egy csomó homebrew-t.
+4. Élesben kipróbáltam volna egy csomó homebrew-t.
 5. Tudnák, hogy a Zhentarim egy „boomer” szektája készül valamire.
 6. Gond hallgat: annak ellenére, hogy jelentős dolgok történnek a nevében és ellenében, nem tesz semmit.
 7. Bhaal és Mystra valamiben egyetértenek, de hogy miben és miért, az nem derülne ki.

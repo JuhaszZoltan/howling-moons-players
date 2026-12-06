@@ -1,7 +1,7 @@
-# Howling Moons – lore-forrásjegyzék
+# Forgotten Realms <span class="hm-h1-sub">forrásjegyzék</span>
 
 > A kampányban, a karakterek előtörténetében és a Sewer Rats spinoffban eddig előkerült Forgotten Realms- és Spelljammer-elemek, hivatkozásokkal a [Forgotten Realms Wikire](https://forgottenrealms.fandom.com/wiki/Main_Page). Ez a lap **játékostudást** gyűjt össze, nem azt, amit a karakterek tudnak.
-> A wiki a Realms több korszakát írja le, múlt időben, és sokszor egymásnak ellentmondó változatokat is közöl. Háttérolvasmánynak jó, de **a kampányban az számít, amit az asztalnál tapasztaltok**. Ahol a mi vonalunk tudottan eltér a kánontól, lábjegyzet jelzi.
+> A wiki a Realms több korszakát írja le, múlt időben, és sokszor egymásnak ellentmondó változatokat is közöl. Háttérolvasmánynak jó, de **a kampányban az számít, amit az asztalnál tapasztaltok**. Ahol a mi vonalunk szándékosan eltér a kánontól, lábjegyzet jelzi.
 
 **Kampányidő:** a karaván útja **[1501 DR](https://forgottenrealms.fandom.com/wiki/1501_DR)** (*Year of the Shining Mythal*, a Ragyogó Mythal éve) tavaszán, **Mirtul hónap 10. napján** kezdődött (az 1. session). Naptár: [Harptos-naptár](https://forgottenrealms.fandom.com/wiki/Calendar_of_Harptos) ([Mirtul](https://forgottenrealms.fandom.com/wiki/Calendar_of_Harptos#Months_and_festivals)); évszámítás: [Dale Reckoning (DR)](https://forgottenrealms.fandom.com/wiki/Marking_the_years).
 

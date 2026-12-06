@@ -62,21 +62,11 @@ nav:
   - Kampánynapló: naplo/kampanynaplo.md
   - Játékos karakterek:
       - karakterek/index.md
-      - Eligor:
-          - Adatlap: karakterek/eligor.md
-          - Előtörténet: karakterek/eligor-elotortenet.md
-      - Fenni:
-          - Adatlap: karakterek/fenni.md
-          - Előtörténet: karakterek/fenni-elotortenet.md
-      - Kara:
-          - Adatlap: karakterek/kara.md
-          - Előtörténet: karakterek/kara-elotortenet.md
-      - Kaya:
-          - Adatlap: karakterek/kaya.md
-          - Előtörténet: karakterek/kaya-elotortenet.md
-      - Nero:
-          - Adatlap: karakterek/nero.md
-          - Előtörténet: karakterek/nero-elotortenet.md
+      - Eligor: karakterek/eligor.md
+      - Fenni: karakterek/fenni.md
+      - Kara: karakterek/kara.md
+      - Kaya: karakterek/kaya.md
+      - Nero: karakterek/nero.md
   - Kánon:
       - Forgotten Realms: kanon/forgotten-realms.md
       - Spelljammer: kanon/spelljammer.md

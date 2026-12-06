@@ -6,10 +6,9 @@ hide:
 
 <div class="hm-hero" markdown>
 
-# Howling Moons
+# <span class="hm-hero__pre">Spelljammer:</span> Howling Moons
 
-<p class="hm-hero__sub">A hajó naplója · 1501 DR, Mirtul</p>
-<p class="hm-hero__badge">Anauroch · Black Road</p>
+[Újdonságok](ujdonsagok.md){ .hm-hero__link }
 
 </div>
 
@@ -17,7 +16,9 @@ hide:
 
 <p class="hm-now__label">Hol tartunk most</p>
 
-<p class="hm-now__when">1501 DR, Mirtul 12. · az illúzió-szikla alatti netheri romok</p>
+<p class="hm-now__when">1501 DR, Mirtul 12.</p>
+
+<p class="hm-now__where"><span class="hm-now__sphere">Realmspace · Toril</span>Anauroch · Black Road · az illúzió-szikla alatti netheri romok</p>
 
 A műhelytől északra eső teremben álltok, két töltött gömbbel: a varázslataitok és a Hit Dice-otok elfogytak, Niemeth ideje is fogy, és egy hosszú pihenő után dél felé, a műhelybe indultok.
 
