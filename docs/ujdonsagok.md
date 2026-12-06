@@ -41,6 +41,18 @@ Mi változott a weboldalon és a Foundryban. A legújabb van felül.
 
     [![A Custom fül a Foundryban](assets/news/2026-12-06/custom-tab.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/custom-tab.webp)
 
+- **Kaya, Know Your Enemy:** jelöld ki targetnek a lényt, és használd a képességet: a chatre csak neked (és a DM-nek) kiíródik, mire sebezhető, mire ellenálló és mire immunis, sebzésre és állapotokra is.
+
+    [![Know Your Enemy a Foundryban](assets/news/2026-12-06/know-your-enemy.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/know-your-enemy.webp)
+
+- **Kaya, Disarming Attack:** ha a találat után a Disarming Attack csempére kattintasz, és a célpont elbukja a Strength mentőt, a fegyvere kirepül a kezéből egy szomszédos üres mezőre (házi szabály; ha nincs üres mező, a saját mezőjére esik), és onnan bárki felveheti.
+
+    [![Disarming Attack a Foundryban](assets/news/2026-12-06/disarming-attack.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/disarming-attack.webp)
+
+- **Kaya, Maneuvering Attack:** harcban a találat után a Maneuvering Attack csempére kattintasz, aztán a térképen egy társadra (Esc: mégse); ő a Reactionjéből a sebessége feléig elmozoghat úgy, hogy közben nem kap opportunity attacket. Harcon kívül csak a plusz sebzés jár.
+
+    [![Maneuvering Attack a Foundryban](assets/news/2026-12-06/maneuvering-attack.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/maneuvering-attack.webp)
+
 - **Tíz másodperc:** a csempés ablakok kb. 10 másodperc után maguktól bezárulnak, és ilyenkor a „Nothing” (vagy a „Keep the roll”) számít a válaszodnak.
 
 ## 2026. 12. 04.
