@@ -493,7 +493,7 @@
 .hm-xp-row { display: flex; align-items: center; gap: 0.75rem; padding: 0.45rem 0; border-bottom: 1px solid var(--hm-border); }
 .hm-xp-text { flex: 1; }
 .hm-xp-n { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
-.hm-xp-pill { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.08em; border-radius: 20px; padding: 0.1rem 0.55rem; border: 1px solid; min-width: 4.2rem; text-align: center; }
+.hm-xp-pill { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.08em; border-radius: 20px; padding: 0.1rem 0.55rem; border: 1px solid; min-width: 4.8rem; text-align: center; }
 .hm-xp-pill--harc { color: var(--hm-danger); }
 .hm-xp-pill--skill { color: var(--hm-primary); }
 .hm-xp-pill--quest { color: var(--hm-accent); }
