@@ -33,11 +33,11 @@ Mi változott a weboldalon és a Foundryban. A legújabb van felül.
 
     [![Beguiling Magic a Foundryban](assets/news/2026-12-06/beguiling-magic.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/beguiling-magic.webp)
 
-- **Spell Preparation (Kara, Fenni):** Long Rest után felugrik egy ablak a teljes spelllistáddal, ahol pipával cserélheted a felkészített spelleket (Kara bármennyit, Fenni egyet), aztán Save.
+- **Spell Preparation (Kara, Fenni):** Long Rest után felugrik egy ablak a teljes spelllistáddal, ahol pipával cserélheted a prepared spelleket (Kara bármennyit, Fenni egyet), aztán Save.
 
     [![Spell Preparation a Foundryban](assets/news/2026-12-06/spell-preparation.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/spell-preparation.webp)
 
-- **Spellek a Custom fülön:** a bar Custom fülén szintenként külön sorban csak a felkészített, slotos spelljeid vannak, és felkészítés után ez magától frissül; a többi fülről lekerültek, így ott több a hely.
+- **Spellek a Custom fülön:** a bar Custom fülén szintenként külön sorban csak a prepared, slotos spelljeid vannak, és ha a prepared spelljeid változnak, ez magától frissül; a többi fülről lekerültek, így ott több a hely.
 
     [![A Custom fül a Foundryban](assets/news/2026-12-06/custom-tab.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/custom-tab.webp)
 
