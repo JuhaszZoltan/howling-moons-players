@@ -3,7 +3,7 @@ hide:
   - toc
 ---
 
-# Utazási térkép
+# Térkép <span class="hm-h1-sub">az eddig megtett út</span>
 
 Az út eddigi állomásai Anauroch sivatagán át. Az arany vonal a megtett út, a szaggatott a következő cél felé vezet. Kattints egy pontra a részletekért; görgetéssel nagyíthatsz, húzással mozgathatod a térképet. Vuerthyl, Bhaerlith és az Oasis of Vipers a térkép három név nélküli oázisjelölőjén van; a kisebb állomások (tábor, farm, barlang, romok) helye vázlatos.
 

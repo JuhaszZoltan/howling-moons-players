@@ -1,4 +1,4 @@
-# Howling Moons – Spelljammer-szószedet
+# Spelljammer <span class="hm-h1-sub">szószedet</span>
 
 > A csillagok közti hajózás legfontosabb kifejezései röviden, magyarázattal és wikilinkkel. A linkek elsősorban a [Forgotten Realms Wikire](https://forgottenrealms.fandom.com/wiki/Main_Page) mutatnak; ahol ott nincs külön oldal, a [Spelljammer Wikire](https://spelljammer.fandom.com/wiki/Spelljammer_Wiki) (jelölése: SJ Wiki).
 > A kampány a 2024-es szabályokkal, de a **régi Spelljammer-lore** alapján játszódik: kristályszférák, köztük a flogiszton.[^astral] A wiki leírásai háttérolvasmánynak jók; hogy a játékban mi hogyan működik, azt az asztalnál tapasztaljátok meg.

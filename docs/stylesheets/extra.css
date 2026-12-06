@@ -673,6 +673,9 @@ body:has(.hm-beast-fig) .md-typeset h2 { clear: both; }
 .md-typeset .hm-npc-status--eltunt { color: var(--hm-accent); }
 .md-typeset .hm-npc-status--ismeretlen { color: var(--hm-text-2); }
 [data-md-color-scheme="default"] .md-typeset .hm-npc-status--el { color: #2E7A4C; }
+/* az állapotjelvény a név mellett, nem alatta (Emp, 2026-12-06) */
+.md-typeset h3:has(+ .hm-npc-status) { display: inline-block; margin-right: 0.15rem; }
+.md-typeset h3 + .hm-npc-status { margin: 0; vertical-align: 0.25em; }
 
 /* Handoutok saját stílusa: levél (kézírásos aláírás), napló (szakadt lapszél), netheri lapok (pergamen, pecsét) */
 .md-typeset .hm-signature { font-family: "Pinyon Script", "Cormorant Garamond", cursive; font-size: 1.9em; line-height: 1.2; text-align: right; margin: 0.6em 0.4em 0 0; color: var(--hm-handout-text); }

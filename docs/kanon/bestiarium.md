@@ -5,7 +5,7 @@ hide:
 
 <span class="hm-toc-left" hidden></span>
 
-# Bestiárium
+# Bestiárium <span class="hm-h1-sub">az eddig látott lények</span>
 
 > A lények, amelyekkel a csapat eddig találkozott, abban a sorrendben, ahogy az útjukba kerültek. A leírás az, amit egy tájékozott kalandozó tudhat róluk, és amit ti magatok láttatok. A képek illusztrációk: a ti lényetek ettől eltérhet.
 

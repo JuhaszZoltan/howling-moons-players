@@ -7,7 +7,7 @@ hide:
 
 <span class="hm-npc-page" hidden></span>
 
-# NPC-jegyzet
+# NPC-jegyzet <span class="hm-h1-sub">szereplők</span>
 
 > Akikkel a csapat eddig találkozott, vagy akikről hallott. Csak az szerepel itt, amit a karakterek tudnak róluk; ami ennél több, azt még ki kell derítenetek.
 
@@ -132,11 +132,11 @@ hide:
 
 ---
 
-### A vuerthyli illithid
+### „A Fogoly”
 
 <p class="hm-npc-status hm-npc-status--el">él</p>
 
-<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/vuerthyl-illithid.webp" alt="A vuerthyli illithid" loading="lazy"></figure>
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/vuerthyl-illithid.webp" alt="A Fogoly" loading="lazy"></figure>
 
 
 **A tömlöc rabja.** Láncra vert mind flayer. A börtönőr szerint a fején lévő szerkezet gátolja a pszionikus képességeit és az érzékelését; nem táplálkozik, de a szerkezet mágiája életben tartja. [Kara](../karakterek/kara.md) szerint a szerkezet hibás, és meg tudná javítani; [Kaya](../karakterek/kaya.md) nem értett vele egyet.

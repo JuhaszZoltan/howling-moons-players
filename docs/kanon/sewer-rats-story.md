@@ -1,4 +1,4 @@
-# Sewer Rats – a Howling Moons befejezetlen spinoffja
+# Sewer Rats <span class="hm-h1-sub">befejezetlen spinoff</span>
 
 A spinoffot 2024 decemberében elkaszáltam, befejezetlenül zártuk le. Itt a „mi lett volna, ha…” rész. Ami itt áll, az **játékostudás, nem karaktertudás**.
 
