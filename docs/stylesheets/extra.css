@@ -714,4 +714,6 @@ body:has(.hm-beast-fig) .md-typeset h2 { clear: both; }
 
 /* Újdonságok lap */
 .md-typeset .hm-news h2 { font-variant-numeric: lining-nums; }
+/* Újdonságok: a Foundry-újdonságok animált képe a sor alatt; kattintásra teljes méretben (2026-12-06) */
+.md-typeset img.hm-news-gif { display: block; width: 100%; max-width: 28rem; height: auto; border-radius: 8px; border: 1px solid var(--hm-border); background: var(--hm-surface); margin: 0.3rem 0 0.6rem; }
 .md-typeset .hm-stat__v small { font-family: Inter, sans-serif; font-size: 0.45em; font-weight: 600; margin-left: 0.25em; color: var(--hm-text-2); }

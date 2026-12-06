@@ -7,6 +7,48 @@ hide:
 
 Mi változott a weboldalon és a Foundryban. A legújabb van felül.
 
+## 2026. 12. 06.
+
+**A weboldalon**
+
+- **Kezdőlap:** a hero címe „Spelljammer: Howling Moons”, alatta gomb ide, az Újdonságokhoz. A „Hol tartunk most” sávban a hely előtt a kristályszféra és a bolygó is látszik: [Realmspace · Toril].
+- **Karakterek:** a kártyákon a tulajdonságok csak értékkel, a kaszt fő tulajdonsága kiemelve; a bal menüben karakterenként egy link, portréval.
+- **Kánon:** az oldalak címe két sorban (pl. Spelljammer | szószedet). Az NPC-jegyzetben a portrék már nincsenek levágva, az állapotjelvény a név mellett áll, és a vuerthyli tömlöc foglya „A Fogoly” néven szerepel.
+- **Kampánynapló:** az XP-címkék angolul: combat, skill, quest.
+
+**A Foundryban**
+
+- **Újra van automatikus fedezék:** a Foundry maga számolja, ha egy lény vagy fal fedezéket ad a célpontnak (Half Cover +2, Three-Quarters Cover +5 AC), a magasságot is figyelembe véve. Fenni és Bundás lovagláskor nem ad egymásnak fedezéket, de a többieknek igen.
+- **Kézi fedezék:** ha a DM kézzel tesz fel fedezéket egy tokenre, az felülírja az automatikus számítást.
+- **Koncentráció:** ha egy koncentrációs varázslat utolsó hatása is véget ér, a Foundry megkérdezi, befejezed-e a koncentrálást.
+- **Kara, Shield Bash:** ha közelharci fegyverrel eltalálsz valakit, és a pajzs a kezedben van, a Divine Strike és a sebzés után felugrik egy ablak, ahol a Push 5 ft vagy a Prone csempére kattintva a célpontnak Strength mentőt kell dobnia; harcban ezt a saját körödben egyszer kapod meg.
+
+    [![Shield Bash a Foundryban](assets/news/2026-12-06/shield-bash.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/shield-bash.webp)
+
+- **Kara, Guided Strike:** ha a te támadásod vagy egy 30 ft-on belüli társadé épp nem talál, felugrik egy ablak, és a Guided Strike csempére kattintva +10-et adsz a dobáshoz egy Channel Divinityért (egy társ dobásánál a Reactionöd is elmegy).
+
+    [![Guided Strike a Foundryban](assets/news/2026-12-06/guided-strike.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/guided-strike.webp)
+
+- **Eligor, Beguiling Magic:** slotos Enchantment vagy Illusion varázslat után felugrik a Beguiling Magic csempe; kattints rá, aztán a térképen egy 60 ft-on belüli lényre (Esc: mégse), végül a Charmed vagy a Frightened csempére (előbb a napi ingyenes használat fogy, utána egy Bardic Inspiration kocka).
+
+    [![Beguiling Magic a Foundryban](assets/news/2026-12-06/beguiling-magic.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/beguiling-magic.webp)
+
+- **Spell Preparation (Kara, Fenni):** Long Rest után felugrik egy ablak a teljes spelllistáddal, ahol pipával cserélheted a felkészített spelleket (Kara bármennyit, Fenni egyet), aztán Save.
+
+    [![Spell Preparation a Foundryban](assets/news/2026-12-06/spell-preparation.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/spell-preparation.webp)
+
+- **Spellek a Custom fülön:** a bar Custom fülén szintenként külön sorban csak a felkészített, slotos spelljeid vannak, és felkészítés után ez magától frissül; a többi fülről lekerültek, így ott több a hely.
+
+    [![A Custom fül a Foundryban](assets/news/2026-12-06/custom-tab.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/custom-tab.webp)
+
+- **Tíz másodperc:** a csempés ablakok kb. 10 másodperc után maguktól bezárulnak, és ilyenkor a „Nothing” (vagy a „Keep the roll”) számít a válaszodnak.
+
+## 2026. 12. 04.
+
+**A weboldalon**
+
+- **Fenni naplója:** új handout, lapozható könyvként, Fenni saját rajzaival; Fenni karakterlapjáról is elérhető.
+
 ## 2026. 11. 30.
 
 **A weboldalon**
