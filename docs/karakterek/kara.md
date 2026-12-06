@@ -27,7 +27,7 @@
 <div class="hm-stat-tiles">
 <div class="hm-stat"><span class="hm-stat__k">AC</span><span class="hm-stat__v">21</span></div>
 <div class="hm-stat"><span class="hm-stat__k">HP</span><span class="hm-stat__v">75</span><span class="hm-stat__s">Hit Dice 8d8</span></div>
-<div class="hm-stat"><span class="hm-stat__k">Speed</span><span class="hm-stat__v">30<small>ft.</small></span><span class="hm-stat__s">Mithral Plate; STR 15-tel sima Plate-ben is 30 ft.</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Speed</span><span class="hm-stat__v">30<small>ft.</small></span></div>
 <div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+0</span></div>
 <div class="hm-stat"><span class="hm-stat__k">PB</span><span class="hm-stat__v">+3</span></div>
 <div class="hm-stat"><span class="hm-stat__k">Spell DC</span><span class="hm-stat__v">13</span><span class="hm-stat__s">WIS</span></div>
