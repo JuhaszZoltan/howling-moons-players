@@ -658,7 +658,10 @@ body:has(.hm-beast-fig) .md-typeset h2 { clear: both; }
 .md-typeset details.hm-session[open] .hm-session-teaser { display: none; }
 
 /* NPC-jegyzet: vágott portrék, csoport-alcímek, állapotjelvény */
-.md-content:has(.hm-npc-page) .hm-beast-fig--own img, .md-content:has(.hm-npc-page) .hm-beast-fig img { max-height: 260px; width: 100%; object-fit: cover; object-position: center 20%; }
+/* NPC-jegyzet: a portré a helykitöltő keretébe (11rem × 3:4) arányosan belefér, vágás nélkül (Emp, 2026-12-06) */
+.md-content:has(.hm-npc-page) .md-typeset .hm-beast-fig { width: 11rem; }
+.md-content:has(.hm-npc-page) .md-typeset .hm-beast-fig img { display: block; width: auto; height: auto; max-width: 100%; max-height: calc(11rem * 4 / 3); margin: 0 auto; }
+@media screen and (max-width: 35em) { .md-content:has(.hm-npc-page) .md-typeset .hm-beast-fig { width: 100%; } }
 .md-content:has(.hm-npc-page) .md-typeset h3 { clear: both; font-size: 1.45em; }
 .md-content:has(.hm-npc-page) .md-typeset h2 { font-family: "Cinzel", serif; font-size: 1.15em; letter-spacing: 0.06em; text-transform: uppercase; color: var(--hm-accent); border-bottom: 1px solid var(--hm-border); padding-bottom: 0.25em; margin-top: 2.2em; }
 .md-typeset .hm-npc-status {
