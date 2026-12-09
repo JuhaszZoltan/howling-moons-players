@@ -1,4 +1,4 @@
-/* A sync-player-site.py generálja; kézzel ne szerkeszd. */
+/* A sync_player_site.py generálja; kézzel ne szerkeszd. */
 /* A bal oldali menüben a karakterek neve elé kis portré kerül, a név a karakter színét kapja. */
 (function () {
   var pcs = ["Eligor", "Fenni", "Kara", "Kaya", "Nero"];

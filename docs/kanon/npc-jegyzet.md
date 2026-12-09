@@ -331,3 +331,25 @@ hide:
 
 </div>
 
+---
+
+## Régi ismerősök
+
+<div class="hm-npc" markdown>
+
+### Garaele
+
+<p class="hm-npc-status hm-npc-status--halott">halott</p>
+
+<figure class="hm-beast-fig hm-beast-fig--placeholder" aria-hidden="true"><span class="hm-npc-ph"><svg viewBox="0 0 120 160" fill="currentColor"><path d="M60 22c-17 0-29 14-29 32 0 13 6 23 14 28-17 5-31 18-35 36-2 9 4 18 13 18h74c9 0 15-9 13-18-4-18-18-31-35-36 8-5 14-15 14-28 0-18-12-32-29-32z"/><text x="60" y="68" text-anchor="middle" class="hm-npc-ph__q">?</text></svg></span><figcaption>Phandalinból ismeritek</figcaption></figure>
+
+
+**Tymora papnője Phandalinban, és hárfás.** Aki közületek ott volt a phandalini kalandban, személyesen ismerte: a város kis Tymora-szentélyét vezette, és a Hárfások helyi embere volt. Megkért benneteket, hogy a Conyberry melletti romoknál kérdezzétek meg a banshee-t, hol van Bowgentle varázskönyve. Ti mást kérdeztetek tőle, így a könyv helye akkor nem derült ki.
+
+- [Eligor](../karakterek/eligor.md) szerette. Garaele azóta halott.[^garaele-eligor]
+- A romok alatt, amikor Eligor a műhely felé indult, egy hamis hang az ő hangján próbálta eltéríteni.
+
+[^garaele-eligor]: A mi vonalunk itt eltér a hivatalos kánontól, amelyben Garaele él, és Phandalinban szolgál. Eligor előtörténete szerint Phandalin után csatlakozott Garaele Hárfásaihoz, hogy együtt megtalálják Bowgentle könyvét. Meg is találták, de a könyv gazdája, a lichként visszatért Bowgentle rájuk támadt, és Garaele az élete árán mentette meg Eligort. A részletek Eligor előtörténetében olvashatók a játékosoldalon.
+
+</div>
+
