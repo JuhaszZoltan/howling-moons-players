@@ -158,13 +158,13 @@ A prepared és a mindig prepared spellek; a többi lent, összecsukva.
 
 ★ = mindig prepared · *dőlt* = nem a kaszt adja (a forrás zárójelben)
 
-- **Cantrips:** [Guidance](https://5e.tools/spells.html#guidance_xphb), [Mending](https://5e.tools/spells.html#mending_xphb), [Sacred Flame](https://5e.tools/spells.html#sacred%20flame_xphb), [Spare the Dying](https://5e.tools/spells.html#spare%20the%20dying_xphb), *(még választásra vár)* (új cantrip a 10. szinten)
+- **Cantrips:** [Guidance](https://5e.tools/spells.html#guidance_xphb), [Mending](https://5e.tools/spells.html#mending_xphb), [Sacred Flame](https://5e.tools/spells.html#sacred%20flame_xphb), [Spare the Dying](https://5e.tools/spells.html#spare%20the%20dying_xphb), [Thaumaturgy](https://5e.tools/spells.html#thaumaturgy_xphb)
 - **1st level:** [Healing Word](https://5e.tools/spells.html#healing%20word_xphb), [Bless](https://5e.tools/spells.html#bless_xphb), [Cure Wounds](https://5e.tools/spells.html#cure%20wounds_xphb), ★ [Shield of Faith](https://5e.tools/spells.html#shield%20of%20faith_xphb), ★ [Guiding Bolt](https://5e.tools/spells.html#guiding%20bolt_xphb)
 - **2nd level:** [Find Traps](https://5e.tools/spells.html#find%20traps_xphb), [Augury](https://5e.tools/spells.html#augury_xphb) (ritual), ★ [Spiritual Weapon](https://5e.tools/spells.html#spiritual%20weapon_xphb), ★ [Magic Weapon](https://5e.tools/spells.html#magic%20weapon_xphb)
 - **3rd level:** [Mass Healing Word](https://5e.tools/spells.html#mass%20healing%20word_xphb), [Aura of Vitality](https://5e.tools/spells.html#aura%20of%20vitality_xphb), [Speak with Dead](https://5e.tools/spells.html#speak%20with%20dead_xphb), [Beacon of Hope](https://5e.tools/spells.html#beacon%20of%20hope_xphb), ★ [Spirit Guardians](https://5e.tools/spells.html#spirit%20guardians_xphb), ★ [Crusader's Mantle](https://5e.tools/spells.html#crusader%27s%20mantle_xphb)
 - **4th level:** [Locate Creature](https://5e.tools/spells.html#locate%20creature_xphb), [Stone Shape](https://5e.tools/spells.html#stone%20shape_xphb), [Aura of Life](https://5e.tools/spells.html#aura%20of%20life_xphb), ★ [Freedom of Movement](https://5e.tools/spells.html#freedom%20of%20movement_xphb), ★ [Fire Shield](https://5e.tools/spells.html#fire%20shield_xphb)
 - **5th level:** ★ [Hold Monster](https://5e.tools/spells.html#hold%20monster_xphb), ★ [Steel Wind Strike](https://5e.tools/spells.html#steel%20wind%20strike_xphb)
-- **Felkészített spellek:** 15 (a domain spelljein felül); a 3 új helyet Kara Long Restenként választja *(még választásra vár)*
+- **Felkészített spellek:** 15 (a domain spelljein felül); a 3 új helyet Kara Long Restenként választja
 
 <details markdown="1"><summary>A többi elérhető cleric spell</summary>
 

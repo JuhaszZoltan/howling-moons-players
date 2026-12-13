@@ -161,7 +161,7 @@
 - **Cantrips:** *[Shillelagh](https://5e.tools/spells.html#shillelagh_xphb)* (Fighting Style), *[Starry Wisp](https://5e.tools/spells.html#starry%20wisp_xphb)* (Fighting Style)
 - **1st level:** [Animal Friendship](https://5e.tools/spells.html#animal%20friendship_xphb), ★ *[Hunter's Mark](https://5e.tools/spells.html#hunter%27s%20mark_xphb)* (Favored Enemy)
 - **2nd level:** [Locate Animals or Plants](https://5e.tools/spells.html#locate%20animals%20or%20plants_xphb) (ritual), [Pass without Trace](https://5e.tools/spells.html#pass%20without%20trace_xphb), [Beast Sense](https://5e.tools/spells.html#beast%20sense_xphb) (ritual), [Locate Object](https://5e.tools/spells.html#locate%20object_xphb), [Aid](https://5e.tools/spells.html#aid_xphb), [Spike Growth](https://5e.tools/spells.html#spike%20growth_xphb)
-- **Még két felkészített spell (9. szint, 1–3. szintű):** *(még választásra vár)*
+- **3rd level:** [Revivify](https://5e.tools/spells.html#revivify_xphb), [Summon Fey](https://5e.tools/spells.html#summon%20fey_xphb)
 
 **Spell slotok:** 1. szint: 4, 2. szint: 3, 3. szint: 2
 

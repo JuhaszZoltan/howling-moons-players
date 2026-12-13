@@ -126,7 +126,7 @@
 - **Tactical Mind.** Elrontott ability checknél Second Wind helyett +1d10 a checkre.
 - **Tactical Shift.** Second Wind után 15 ft. mozgás Opportunity Attack nélkül.
 - **Action Surge.** *(1 / Short Rest)* Egy extra action (nem Magic).
-- **Weapon Mastery.** [Club](https://5e.tools/items.html#club_xphb) (Slow), [Morningstar](https://5e.tools/items.html#morningstar_xphb) (Sap), [Scimitar](https://5e.tools/items.html#scimitar_xphb) (Nick), [Battleaxe](https://5e.tools/items.html#battleaxe_xphb) (Topple), az 5. fegyver *(még választásra vár)*.
+- **Weapon Mastery.** [Club](https://5e.tools/items.html#club_xphb) (Slow), [Morningstar](https://5e.tools/items.html#morningstar_xphb) (Sap), [Scimitar](https://5e.tools/items.html#scimitar_xphb) (Nick), [Battleaxe](https://5e.tools/items.html#battleaxe_xphb) (Topple), [Halberd](https://5e.tools/items.html#halberd_xphb) (Cleave). Long Restenként egy cserélhető.
 - **Extra Attack.** Két támadás az Attack actionnel.
 - **Indomitable.** *(1 / Long Rest)* Elrontott mentő újradobása +10-zel (Fighter szint); az új dobás számít.
 - **Tactical Master.** Mastery-s fegyveres támadásnál a mastery helyett Push, Sap vagy Slow is választható.
@@ -134,7 +134,7 @@
 ### [Battle Master](https://5e.tools/classes.html#fighter_xphb,state:sub_battle%20master_xphb=b1)
 
 - **Combat Superiority.** *(5d10 Superiority Dice / Short Rest)* Manőverek mentő DC-je 16 (8 + STR + PB).
-- **Maneuvers.** [Bait and Switch](https://5e.tools/optionalfeatures.html#bait%20and%20switch_xphb), [Disarming Attack](https://5e.tools/optionalfeatures.html#disarming%20attack_xphb), [Maneuvering Attack](https://5e.tools/optionalfeatures.html#maneuvering%20attack_xphb), [Tactical Assessment](https://5e.tools/optionalfeatures.html#tactical%20assessment_xphb), [Trip Attack](https://5e.tools/optionalfeatures.html#trip%20attack_xphb); a 10. szinten két új (és egy régi cserélhető) *(még választásra vár)*.
+- **Maneuvers.** [Bait and Switch](https://5e.tools/optionalfeatures.html#bait%20and%20switch_xphb), [Disarming Attack](https://5e.tools/optionalfeatures.html#disarming%20attack_xphb), [Maneuvering Attack](https://5e.tools/optionalfeatures.html#maneuvering%20attack_xphb), [Tactical Assessment](https://5e.tools/optionalfeatures.html#tactical%20assessment_xphb), [Trip Attack](https://5e.tools/optionalfeatures.html#trip%20attack_xphb), [Precision Attack](https://5e.tools/optionalfeatures.html#precision%20attack_xphb), [Pushing Attack](https://5e.tools/optionalfeatures.html#pushing%20attack_xphb).
 - **Student of War.** [Leatherworker's Tools](https://5e.tools/items.html#leatherworker%27s%20tools_xphb) és egy fighter skill.
 - **Know Your Enemy.** *(1 / Long Rest (vagy 1 Superiority Die) · Bonus Action)* Egy 30 ft-en belüli lény immunitásai, resistance-ei és vulnerability-jei.
 - **Improved Combat Superiority.** A Superiority Die d10.
