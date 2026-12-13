@@ -59,7 +59,10 @@ extra_javascript:
   - javascripts/pcs.js
 
 nav:
-  - Kampánynapló: naplo/kampanynaplo.md
+  - Kampánynapló:
+      - Az eddigi kalandok: naplo/kampanynaplo.md
+      - A megbízás: naplo/megbizas.md
+      - Nyitott kérdések: naplo/nyitott-kerdesek.md
   - Játékos karakterek:
       - karakterek/index.md
       - Eligor: karakterek/eligor.md

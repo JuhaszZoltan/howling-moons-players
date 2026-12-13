@@ -12,6 +12,8 @@ hide:
 > **Kérés:** olvassátok el, és ha szerintetek valami kimaradt, rosszul emlékszem rá, vagy a karakteretek mást tud róla, írjátok meg!
 
 
+[A megbízás →](megbizas.md){ .md-button .hm-log-link } [Nyitott kérdések →](nyitott-kerdesek.md){ .md-button .hm-log-link }
+
 ## A csapat állása {#a-csapat-allasa}
 
 <div class="hm-xp-status">
@@ -26,7 +28,7 @@ hide:
 
 ## Előzmény
 
-Egy karaván egy fekete adamantiumkazettát szállít Zhentil Keepbe, Anauroch sivatagán keresztül, a Black Road kereskedőút mentén. [Fenni](../karakterek/fenni.md), [Niemeth](../kanon/npc-jegyzet.md#niemeth) és [Harold](../kanon/npc-jegyzet.md#harold) már hónapok óta úton van; a többiek Phandalin környékén, a Kardparton csatlakoztak hozzájuk, kb. egy hónapja. A történet **1501 DR tavaszán, Mirtul hónap 10. napján** kezdődik.
+Egy karaván egy fekete adamantiumkazettát szállít Zhentil Keepbe, Anauroch sivatagán keresztül, a Black Road kereskedőút mentén. [Fenni](../karakterek/fenni.md), [Niemeth](../kanon/npc-jegyzet.md#niemeth), [Harold](../kanon/npc-jegyzet.md#harold) és [Barat](../kanon/npc-jegyzet.md#barat) majdnem egy éve úton van, Nimbralról indultak; a többiek Phandalin környékén, a Kardparton csatlakoztak hozzájuk, kb. másfél hónapja. A történet **1501 DR tavaszán, Mirtul hónap 10. napján** kezdődik.
 
 ---
 

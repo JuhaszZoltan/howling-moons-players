@@ -135,7 +135,7 @@
 ### [Battle Master](https://5e.tools/classes.html#fighter_xphb,state:sub_battle%20master_xphb=b1)
 
 - **Combat Superiority.** *(5d10 Superiority Dice / Short Rest)* Manőverek mentő DC-je 16 (8 + STR + PB).
-- **Maneuvers.** [Bait and Switch](https://5e.tools/optionalfeatures.html#bait%20and%20switch_xphb), [Disarming Attack](https://5e.tools/optionalfeatures.html#disarming%20attack_xphb), [Maneuvering Attack](https://5e.tools/optionalfeatures.html#maneuvering%20attack_xphb), [Tactical Assessment](https://5e.tools/optionalfeatures.html#tactical%20assessment_xphb), [Trip Attack](https://5e.tools/optionalfeatures.html#trip%20attack_xphb), [Goading Attack](https://5e.tools/optionalfeatures.html#goading%20attack_xphb), [Pushing Attack](https://5e.tools/optionalfeatures.html#pushing%20attack_xphb).
+- **Maneuvers.** [Bait and Switch](https://5e.tools/optionalfeatures.html#bait%20and%20switch_xphb), [Disarming Attack](https://5e.tools/optionalfeatures.html#disarming%20attack_xphb), [Maneuvering Attack](https://5e.tools/optionalfeatures.html#maneuvering%20attack_xphb), [Tactical Assessment](https://5e.tools/optionalfeatures.html#tactical%20assessment_xphb), [Trip Attack](https://5e.tools/optionalfeatures.html#trip%20attack_xphb), [Goading Attack](https://5e.tools/optionalfeatures.html#goading%20attack_xphb), [Parry](https://5e.tools/optionalfeatures.html#parry_xphb).
 - **Student of War.** [Leatherworker's Tools](https://5e.tools/items.html#leatherworker%27s%20tools_xphb) és egy fighter skill.
 - **Know Your Enemy.** *(1 / Long Rest (vagy 1 Superiority Die) · Bonus Action)* Egy 30 ft-en belüli lény immunitásai, resistance-ei és vulnerability-jei.
 - **Improved Combat Superiority.** A Superiority Die d10.
