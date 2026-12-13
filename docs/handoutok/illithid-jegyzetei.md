@@ -1,3 +1,8 @@
+---
+search:
+  exclude: true
+---
+
 # Az illithid jegyzetei
 
 <div class="hm-handout hm-handout--crystal" markdown>
