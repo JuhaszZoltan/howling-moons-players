@@ -16,7 +16,7 @@
 | **Hit** | Ex-Bhaal cultist (Bhaal egykori kultistája) |
 | **Alkat** | Férfi, 34 éves, Medium, 183 cm, 68 kg |
 | **Külső** | Bőr: természetellenesen sápadt fehér · Szem: zöld · Haj: hosszú, fekete |
-| **XP** | 64 415 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
+| **XP** | 64 415 |
 
 
 [Nero előtörténete →](nero-elotortenet.md){ .md-button .hm-backstory-btn }
