@@ -268,7 +268,7 @@ hide:
 
 <p class="hm-npc-status hm-npc-status--el">él</p>
 
-<figure class="hm-beast-fig hm-beast-fig--placeholder" aria-hidden="true"><span class="hm-npc-ph"><svg viewBox="0 0 120 160" fill="currentColor"><path d="M60 22c-17 0-29 14-29 32 0 13 6 23 14 28-17 5-31 18-35 36-2 9 4 18 13 18h74c9 0 15-9 13-18-4-18-18-31-35-36 8-5 14-15 14-28 0-18-12-32-29-32z"/><text x="60" y="68" text-anchor="middle" class="hm-npc-ph__q">?</text></svg></span><figcaption>Portré hamarosan</figcaption></figure>
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/csapos.webp" alt="A csápos" loading="lazy"></figure>
 
 
 **A romok [illithidje](bestiarium.md#mind-flayer).** [Tarik](npc-jegyzet.md#tarik) „csáposnak” nevezte. A gömbök voltak a szemei: a hálózatán át figyelt titeket, és a [bábokat](bestiarium.md#bedin-thrallok-a-babok) is ő rángatta. Amikor [Eligor](../karakterek/eligor.md) a műhely felé indult, egy hamis hang Garaele hangján próbálta eltéríteni.
@@ -287,7 +287,7 @@ hide:
 
 <p class="hm-npc-status hm-npc-status--halott">halott</p>
 
-<figure class="hm-beast-fig hm-beast-fig--placeholder" aria-hidden="true"><span class="hm-npc-ph"><svg viewBox="0 0 120 160" fill="currentColor"><path d="M60 22c-17 0-29 14-29 32 0 13 6 23 14 28-17 5-31 18-35 36-2 9 4 18 13 18h74c9 0 15-9 13-18-4-18-18-31-35-36 8-5 14-15 14-28 0-18-12-32-29-32z"/><text x="60" y="68" text-anchor="middle" class="hm-npc-ph__q">?</text></svg></span><figcaption>Portré hamarosan</figcaption></figure>
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/hunger.webp" alt="Az Éhség" loading="lazy"></figure>
 
 
 **A romok [phaerimmje](bestiarium.md#phaerimm).** [Tarik](npc-jegyzet.md#tarik) „féregnek” nevezte, a hálózat beszélgetéseiben „az Éhség” volt. A csigalépcső alatti kutatóteremben élt, és a kiszívott mágiájú tekercsekből és tárgyakból táplálkozott.
