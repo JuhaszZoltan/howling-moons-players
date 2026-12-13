@@ -723,3 +723,20 @@ body:has(.hm-beast-fig) .md-typeset h2 { clear: both; }
 .md-typeset .hm-slots__lvl > b { font-family: "Cinzel", serif; font-weight: 700; font-size: 0.85rem; min-width: 1.6em; text-align: right; color: color-mix(in srgb, var(--pc-a, var(--hm-accent)) 40%, var(--hm-text)); }
 .md-typeset .hm-slots__pips { display: inline-flex; gap: 0.22rem; }
 .md-typeset .hm-slots__pips > i { display: block; width: 0.8rem; height: 0.8rem; border-radius: 3px; background: var(--pc-a, var(--hm-accent)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--pc-a, var(--hm-accent)) 60%, #000), inset 0 1px 0 color-mix(in srgb, #fff 35%, transparent); }
+
+/* Handout: kristálylemez (hideg, üveges fény), és benne a Deep Speech elf írással (olvashatatlan, nem kijelölhető) */
+.md-typeset .hm-handout--crystal {
+  background:
+    linear-gradient(115deg, transparent 30%, rgba(190, 225, 255, 0.10) 45%, transparent 60%),
+    radial-gradient(ellipse at 20% 0%, rgba(150, 200, 255, 0.14), transparent 60%),
+    radial-gradient(ellipse at 90% 100%, rgba(110, 160, 220, 0.12), transparent 55%),
+    var(--hm-handout-bg);
+  border-color: color-mix(in srgb, var(--hm-handout-border) 55%, #7FA8C9);
+  outline-color: color-mix(in srgb, var(--hm-handout-border) 55%, #7FA8C9);
+}
+.md-typeset .hm-deep-speech {
+  font-family: "Espruar", "Spectral", serif; font-size: 1.3em; line-height: 1.85; letter-spacing: 0.03em; word-spacing: 0.15em;
+  color: color-mix(in srgb, var(--hm-handout-text) 82%, #5B7FA6);
+  -webkit-user-select: none; user-select: none;
+  margin: 0.4em 0 1em;
+}

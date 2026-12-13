@@ -1,0 +1,55 @@
+# A Kutatóterem kristálylemeze
+
+<div class="hm-handout hm-handout--crystal" markdown>
+
+*Tenyérnyi, vékony kristálylemez a Kutatóterem íróasztaláról. A felülete alig érezhetően meleg. A jelek nem a felszínén vannak, hanem mélyen benne, és csak akkor látszanak, ha az ember ferdén tartja a fény felé. Ó-netheri írás, apró, takarékos kéztől. A csapatból egyedül Larry tudja elolvasni. Ez az, ahogy felolvasta, a megjegyzéseivel együtt.*
+
+---
+
+„Na, lássuk. Hm. Szép kéz. Takarékos. Az ilyen ember a gyertyát is kétszer gyújtja meg, mielőtt egyszer égetné. Ismertem egy ilyet… vagy valakit, aki ismert egy ilyet. Mindegy. Olvasom.”
+
+---
+
+**A visszhang meghallgatásáról**
+
+*Ez nem a visszahívás tudománya. Aki visszahívást keres, tegye le ezt a lemezt, és menjen tovább.* <span class="hm-note">[olvashatatlan rész]</span>
+
+„Látjátok? Rögtön az első sor. Ezt bárki elolvashatta volna, aki ezt a nyelvet érti. Senki sem érti. Na jó, én.”
+
+*A lélek elmegy. Ami utána marad a testben és a holmijában, az nem a lélek, hanem a nyoma: a hangja, a szavai, az, ahogy nevetett, ahogy haragudott. Ezt hívjuk visszhangnak. A visszhang nem lát, nem tanul, és nem tud új dolgot mondani. Csak azt mondhatja el, amit egyszer már kimondott, és azt is úgy, ahogy annak idején.*
+
+---
+
+**Mi kell hozzá**
+
+*A test, vagy annak egy része, ép állapotban. Minél kevésbé járta át az idő, annál tisztább a visszhang.*
+
+*Egy élő, aki a halottat szerette, és akinek a hangjára a visszhang felel.* <span class="hm-note">[olvashatatlan rész]</span> *A visszhang nem a szertartásra felel, hanem a hívó hangjára.*
+
+*A kör a lemez hátoldalán. Erőt a körbe. Kevés erőtől a visszhang suttog, sok erőtől megszólal.* <span class="hm-note">[olvashatatlan rész]</span>
+
+„Itt van egy rajz a hátoldalon, öt csúcsú kör. Nem, nem tudom, kié volt. Szerintem rosszul is van rajzolva. Mindegy.”
+
+---
+
+**Figyelmeztetések**
+
+*1. A visszhang néhány percig tart. Utána elhallgat, és nem lehet újra felébreszteni.*
+
+*2. Ha túl sok erőt adnak a körbe, a visszhang hangosabb lesz, de a test nem bírja. Ami a testből megmaradt, porrá omlik, és vele a visszhang is.*
+
+*3. Aki a visszhangot hallja, ne higgye, hogy a halott tért vissza. A visszhang azt mondja, amit a hívó hallani akar, mert a hívó azt kérdezi, amire a választ már ismeri.* <span class="hm-note">[Ez a sor kétszer alá van húzva.]</span>
+
+*4. Senkinek ne ígérj többet, mint ami ezen a lemezen áll.*
+
+---
+
+<span class="hm-note">[A lemez alján, más kézzel, sietősebb jelekkel:]</span>
+
+*Kipróbáltam. Az anyám a régi dalát énekelte, a harmadik versszaknál elakadt, ahogy mindig. Aztán semmi. Nem csinálom meg még egyszer.*
+
+---
+
+„Hát ennyi. Ez nem feltámasztás, gyerekek. Ez egy nagyon szomorú zenélődoboz. Aki ezt feltámasztásnak adta el valakinek, az vagy nem tudott olvasni, vagy nagyon is jól tudott.”
+
+</div>
