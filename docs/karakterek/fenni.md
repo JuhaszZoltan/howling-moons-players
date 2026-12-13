@@ -129,7 +129,7 @@
 - **Deft Explorer.** Expertise: Animal Handling; két extra nyelv.
 - **Expertise.** Perception és Survival (9. szint).
 - **Fighting Style: [Druidic Warrior](https://5e.tools/feats.html#druidic%20warrior_xphb).** Két druid cantrip WIS-szel: [Shillelagh](https://5e.tools/spells.html#shillelagh_xphb), [Starry Wisp](https://5e.tools/spells.html#starry%20wisp_xphb).
-- **Weapon Mastery.** [Longbow](https://5e.tools/items.html#longbow_xphb) (Slow), [Quarterstaff](https://5e.tools/items.html#quarterstaff_xphb) (Topple).
+- **Weapon Mastery.** [Longbow](https://5e.tools/items.html#longbow_xphb) (Slow), [Club](https://5e.tools/items.html#club_xphb) (Slow). Long Restenként egy cserélhető.
 - **Extra Attack.** Két támadás az Attack actionnel.
 - **Roving.** +10 ft speed (nehéz páncél nélkül), Climb és Swim speed a speedjével egyenlő.
 - **Tireless.** *(4 / Long Rest · Magic action)* 1d8+4 Temp HP; Short Rest után az Exhaustion 1-gyel csökken.
