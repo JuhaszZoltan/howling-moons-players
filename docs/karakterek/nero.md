@@ -27,7 +27,7 @@
 <div class="hm-stat"><span class="hm-stat__k">AC</span><span class="hm-stat__v">10</span><span class="hm-stat__s">13 <a href="https://5e.tools/spells.html#mage%20armor_xphb">Mage Armor</a> alatt</span></div>
 <div class="hm-stat"><span class="hm-stat__k">HP</span><span class="hm-stat__v">102</span><span class="hm-stat__s">Hit Dice 10d6</span></div>
 <div class="hm-stat"><span class="hm-stat__k">Speed</span><span class="hm-stat__v">30<small>ft.</small></span></div>
-<div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+0</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+0</span><span class="hm-stat__s">Advantage, Club of Warning; a 30 ft-en belüli társaknak is</span></div>
 <div class="hm-stat"><span class="hm-stat__k">PB</span><span class="hm-stat__v">+4</span></div>
 <div class="hm-stat"><span class="hm-stat__k">Spell DC</span><span class="hm-stat__v">16</span><span class="hm-stat__s">CHA</span></div>
 </div>
@@ -109,7 +109,7 @@
 
 | Név | Találat | Sebzés | Megjegyzés |
 | --- | --- | --- | --- |
-| [Sorcerous Burst](https://5e.tools/spells.html#sorcerous%20burst_xphb) | +8 | 2d8 Acid | V, S |
+| [Sorcerous Burst](https://5e.tools/spells.html#sorcerous%20burst_xphb) | +8 (+9 a pálcával) | 2d8 Acid | V, S |
 | Unarmed Strike | +3 | 0 Bludgeoning |  |
 
 </div>
@@ -120,7 +120,7 @@
 
 ### [Sorcerer](https://5e.tools/classes.html#sorcerer_xphb)
 
-- **Spellcasting.** *(CHA · DC 16 · +8)* (a [Wand of the War Mage, +1](https://5e.tools/items.html#%2B1%20wand%20of%20the%20war%20mage_xdmg) a spell attackhez még hozzáadódik)
+- **Spellcasting.** *(CHA · DC 16 · +8; a [Wand of the War Mage, +1](https://5e.tools/items.html#%2B1%20wand%20of%20the%20war%20mage_xdmg) kézben tartva +9)*
 - **Innate Sorcery.** *(2 / Long Rest · Bonus Action)* 1 percig +1 spell save DC és Advantage a sorcerer spell attackekre.
 - **Font of Magic.** *(10 Sorcery Points / Long Rest)* Slot ↔ Sorcery Point átváltás; slot készítése Bonus Actionnel (L1: 2, L2: 3, L3: 5, L4: 6, L5: 7 SP).
 - **Metamagic.** [Extended Spell](https://5e.tools/optionalfeatures.html#extended%20spell_xphb), [Subtle Spell](https://5e.tools/optionalfeatures.html#subtle%20spell_xphb), [Careful Spell](https://5e.tools/optionalfeatures.html#careful%20spell_xphb), [Transmuted Spell](https://5e.tools/optionalfeatures.html#transmuted%20spell_xphb).
@@ -164,14 +164,16 @@
 
 ## Felszerelés
 
-**Mágikus tárgyak:** [Wand of the War Mage, +1](https://5e.tools/items.html#%2B1%20wand%20of%20the%20war%20mage_xdmg) · [Club of Warning](https://5e.tools/items.html#club%20of%20warning_xdmg)
+**Mágikus tárgyak:** [Wand of the War Mage, +1](https://5e.tools/items.html#%2B1%20wand%20of%20the%20war%20mage_xdmg) *(attuned)* · [Club of Warning](https://5e.tools/items.html#club%20of%20warning_xdmg) *(attuned)* · [Ring of Mind Shielding](https://5e.tools/items.html#ring%20of%20mind%20shielding_xdmg) (nincs hangolva)
 
-**Bájitalok és fogyóeszközök:** [Potion of Comprehension](https://5e.tools/items.html#potion%20of%20comprehension_xdmg) ×1 (az 5. ülésen egyet megivott az ó-netheri lapokhoz) · [Potion of Healing](https://5e.tools/items.html#potion%20of%20healing_xdmg) ×3
+**Bájitalok és fogyóeszközök:** [Potion of Comprehension](https://5e.tools/items.html#potion%20of%20comprehension_xdmg) ×1 (az 5. ülésen egyet megivott az ó-netheri lapokhoz) · [Potion of Healing](https://5e.tools/items.html#potion%20of%20healing_xdmg) ×2
 
 **Egyéb felszerelés:** [Backpack](https://5e.tools/items.html#backpack_xphb) · [Robe](https://5e.tools/items.html#robe_xphb) · [Crystal](https://5e.tools/items.html#crystal_xphb) · [Dagger](https://5e.tools/items.html#dagger_xphb) · [Oil](https://5e.tools/items.html#oil_xphb) ×2 · [Parchment](https://5e.tools/items.html#parchment_xphb) ×10 · [Calligrapher's Supplies](https://5e.tools/items.html#calligrapher%27s%20supplies_xphb) · [Rations](https://5e.tools/items.html#rations_xphb) ×10 · [Rope](https://5e.tools/items.html#rope_xphb) · [Tinderbox](https://5e.tools/items.html#tinderbox_xphb) · [Torch](https://5e.tools/items.html#torch_xphb) ×10 · [Book](https://5e.tools/items.html#book_xphb) · [Waterskin](https://5e.tools/items.html#waterskin_xphb) · [Caltrops](https://5e.tools/items.html#caltrops_xphb) ×20 · Holy Symbol · [Crowbar](https://5e.tools/items.html#crowbar_xphb)
 
 A Spear és a második Dagger a közös felszerelésben van.
 
-**Pénz:** 58 gp
+**Kincsek:** [Rhodochrosite](https://5e.tools/items.html#rhodochrosite_xdmg)
+
+**Pénz:** 74 gp (a Foundry szerint, 2026-12-13)
 
 ---

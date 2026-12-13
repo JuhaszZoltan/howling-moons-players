@@ -24,10 +24,10 @@
 <br clear="right">
 
 <div class="hm-stat-tiles">
-<div class="hm-stat"><span class="hm-stat__k">AC</span><span class="hm-stat__v">21</span></div>
+<div class="hm-stat"><span class="hm-stat__k">AC</span><span class="hm-stat__v">21</span><span class="hm-stat__s">pajzzsal (19 pajzs nélkül, pl. Halberddal)</span></div>
 <div class="hm-stat"><span class="hm-stat__k">HP</span><span class="hm-stat__v">84</span><span class="hm-stat__s">Hit Dice 10d10</span></div>
 <div class="hm-stat"><span class="hm-stat__k">Speed</span><span class="hm-stat__v">30<small>ft.</small></span></div>
-<div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+5</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+5</span><span class="hm-stat__s">Advantage, Morningstar of Warning; a 30 ft-en belüli társaknak is</span></div>
 <div class="hm-stat"><span class="hm-stat__k">PB</span><span class="hm-stat__v">+4</span></div>
 </div>
 
@@ -67,7 +67,7 @@
 | Deception (CHA) |  | +0 | Persuasion (CHA) |  | +0 |
 | History (INT) |  | +3 | Religion (INT) |  | +3 |
 | **Insight** (WIS) | ● | +4 | Sleight of Hand (DEX) |  | +1 |
-| Intimidation (CHA) |  | +0 | Stealth (DEX) |  | +1 |
+| Intimidation (CHA) |  | +0 | Stealth (DEX) |  | +1 (Disadvantage, nehéz páncél) |
 | **Investigation** (INT) | ●● | +11 | **Survival** (WIS) | ● | +4 |
 
 </div>
@@ -92,7 +92,7 @@
 | Persuasion (CHA) |  | +0 |
 | Religion (INT) |  | +3 |
 | Sleight of Hand (DEX) |  | +1 |
-| Stealth (DEX) |  | +1 |
+| Stealth (DEX) |  | +1 (Disadvantage, nehéz páncél) |
 | **Survival** (WIS) | ● | +4 |
 
 </div>
@@ -111,6 +111,7 @@
 | --- | --- | --- | --- |
 | [Morningstar of Warning](https://5e.tools/items.html#morningstar%20of%20warning_xdmg) | +8 | 1d8+4 Piercing | Martial, Sap |
 | [Poison Spray](https://5e.tools/spells.html#poison%20spray_xphb) | +7 | 2d12 Poison | V, S |
+| [Hellfire Halberd, +2](https://5e.tools/items.html#hellfire%20halberd_bgdia) | +10 | 1d10+6 Slashing | Martial, Heavy, Reach, Two-Handed, Cleave |
 | Unarmed Strike | +8 | 5 Bludgeoning |  |
 
 </div>
@@ -166,12 +167,14 @@
 
 ## Felszerelés
 
-**Mágikus tárgyak:** [Plate, +1](https://5e.tools/items.html#%2B1%20plate%20armor_xdmg) · [Scimitar, +1](https://5e.tools/items.html#%2B1%20scimitar_xdmg) · [Morningstar of Warning](https://5e.tools/items.html#morningstar%20of%20warning_xdmg) *(attuned)*
+**Mágikus tárgyak:** [Hellfire Halberd, +2](https://5e.tools/items.html#hellfire%20halberd_bgdia) · [Plate Armor of Etherealness](https://5e.tools/items.html#plate%20armor%20of%20etherealness_xdmg) *(attuned)* · [Ioun Stone of Protection](https://5e.tools/items.html#ioun%20stone%2C%20protection_xdmg) *(attuned)* · [Scimitar, +1](https://5e.tools/items.html#%2B1%20scimitar_xdmg) · [Morningstar of Warning](https://5e.tools/items.html#morningstar%20of%20warning_xdmg) *(attuned)*
 
-**Bájitalok és fogyóeszközök:** [Potion of Healing (Greater)](https://5e.tools/items.html#potion%20of%20greater%20healing_xdmg) ×4 · [Potion of Healing](https://5e.tools/items.html#potion%20of%20healing_xdmg) ×4
+**Bájitalok és fogyóeszközök:** [Potion of Healing (Greater)](https://5e.tools/items.html#potion%20of%20greater%20healing_xdmg) ×4 · [Potion of Healing](https://5e.tools/items.html#potion%20of%20healing_xdmg) ×2
 
 **Egyéb felszerelés:** [Silvered Club](https://5e.tools/items.html#silvered%20club_xdmg) · [Shield](https://5e.tools/items.html#shield_xphb) · [Crossbow, Light](https://5e.tools/items.html#light%20crossbow_xphb) · [Backpack](https://5e.tools/items.html#backpack_xphb) · [Quiver](https://5e.tools/items.html#quiver_xphb) · [Dice Set](https://5e.tools/items.html#dice%20set_xphb) · [Manacles](https://5e.tools/items.html#manacles_xphb) · [Hooded Lantern](https://5e.tools/items.html#hooded%20lantern_xphb) · [Bolts](https://5e.tools/items.html#bolts%20%2820%29_xphb) ×20 · [Traveler's Clothes](https://5e.tools/items.html#traveler%27s%20clothes_xphb) · [Oil](https://5e.tools/items.html#oil_xphb) ×2 · [Rations](https://5e.tools/items.html#rations_xphb) ×10 · [Rope](https://5e.tools/items.html#rope_xphb) · [Tinderbox](https://5e.tools/items.html#tinderbox_xphb) · [Torch](https://5e.tools/items.html#torch_xphb) ×10 · [Waterskin](https://5e.tools/items.html#waterskin_xphb) · [Caltrops](https://5e.tools/items.html#caltrops_xphb) ×20 · [Crowbar](https://5e.tools/items.html#crowbar_xphb)
 
-**Pénz:** 16 gp
+**[Hellfire Halberd, +2](https://5e.tools/items.html#hellfire%20halberd_bgdia)**: infernális vasból kovácsolt, pokoltűz-erezetű halberd, 5 ft-en halvány fényt ad; az általa megölt humanoid lelke a Styxbe kerül, és lemure-ként születik újjá. **[Plate Armor of Etherealness](https://5e.tools/items.html#plate%20armor%20of%20etherealness_xdmg)**: Magic actionnel Etherealness, hajnalonként egyszer.
+
+**Pénz:** 16 gp (a Foundry szerint, 2026-12-13)
 
 ---

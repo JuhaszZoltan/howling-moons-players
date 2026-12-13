@@ -28,9 +28,9 @@
 <div class="hm-stat"><span class="hm-stat__k">AC</span><span class="hm-stat__v">21</span></div>
 <div class="hm-stat"><span class="hm-stat__k">HP</span><span class="hm-stat__v">93</span><span class="hm-stat__s">Hit Dice 10d8</span></div>
 <div class="hm-stat"><span class="hm-stat__k">Speed</span><span class="hm-stat__v">30<small>ft.</small></span></div>
-<div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+0</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+0</span><span class="hm-stat__s">Advantage, ha Kaya vagy Nero 30 ft-en belül van (Weapon of Warning)</span></div>
 <div class="hm-stat"><span class="hm-stat__k">PB</span><span class="hm-stat__v">+4</span></div>
-<div class="hm-stat"><span class="hm-stat__k">Spell DC</span><span class="hm-stat__v">14</span><span class="hm-stat__s">WIS</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Spell DC</span><span class="hm-stat__v">15</span><span class="hm-stat__s">WIS</span></div>
 </div>
 
 
@@ -122,7 +122,7 @@
 
 ### [Cleric](https://5e.tools/classes.html#cleric_xphb)
 
-- **Spellcasting.** *(WIS · DC 14 · +6)*
+- **Spellcasting.** *(WIS · DC 15 · +7, az [All-Purpose Tool, +1](https://5e.tools/items.html#%2B1%20all-purpose%20tool_tce) bónuszával)*
 - **Divine Order: Protector.** Martial weapon és Heavy armor jártasság.
 - **Channel Divinity.** *(3 / Long Rest (Short Resten +1))* Divine Spark, Turn Undead, Guided Strike, War God's Blessing.
 - **Sear Undead.** Turn Undeadnél a mentőt elrontó élőholtak 2d8 Radiant sebzést kapnak.
@@ -182,7 +182,7 @@ A prepared és a mindig prepared spellek; a többi lent, összecsukva.
 
 ## Felszerelés
 
-**Mágikus tárgyak:** [Shield, +1](https://5e.tools/items.html#%2B1%20shield_xdmg) · [Lightbringer](https://5e.tools/items.html#lightbringer_pabtso) · [Mithral Plate Armor](https://5e.tools/items.html#mithral%20plate%20armor_xdmg)
+**Mágikus tárgyak:** [Shield, +1](https://5e.tools/items.html#%2B1%20shield_xdmg) · [Lightbringer](https://5e.tools/items.html#lightbringer_pabtso) · [Mithral Plate Armor](https://5e.tools/items.html#mithral%20plate%20armor_xdmg) · [All-Purpose Tool, +1](https://5e.tools/items.html#%2B1%20all-purpose%20tool_tce) *(attuned)*
 
 **Bájitalok és fogyóeszközök:** [Holy Water](https://5e.tools/items.html#holy%20water_xphb)
 
@@ -190,6 +190,6 @@ A prepared és a mindig prepared spellek; a többi lent, összecsukva.
 
 **[Lightbringer](https://5e.tools/items.html#lightbringer_pabtso)** (Kara fegyvere, eredetileg a Lost Mine of Phandelverből): +1 mace, sunburst alakú, tömör sárgaréz fejjel; Lathander papjának készült. Viselője parancsára fáklyányi fényt ad, és amíg világít, Undead ellen +1d6 Radiant sebzést okoz.
 
-**Pénz:** 39 gp
+**Pénz:** 48 gp (a Foundry szerint, 2026-12-13)
 
 ---

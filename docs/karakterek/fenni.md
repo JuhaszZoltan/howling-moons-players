@@ -28,7 +28,7 @@
 <div class="hm-stat"><span class="hm-stat__k">AC</span><span class="hm-stat__v">19</span><span class="hm-stat__s">a <a href="https://5e.tools/items.html#sentinel%20shield_xdmg">Sentinel Shield</a> a kézben</span></div>
 <div class="hm-stat"><span class="hm-stat__k">HP</span><span class="hm-stat__v">94</span><span class="hm-stat__s">Hit Dice 10d10</span></div>
 <div class="hm-stat"><span class="hm-stat__k">Speed</span><span class="hm-stat__v">40<small>ft.</small></span><span class="hm-stat__s">40 ft. Climb, 40 ft. Swim</span></div>
-<div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+2</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+2</span><span class="hm-stat__s">Advantage, Sentinel Shield</span></div>
 <div class="hm-stat"><span class="hm-stat__k">PB</span><span class="hm-stat__v">+4</span></div>
 <div class="hm-stat"><span class="hm-stat__k">Spell DC</span><span class="hm-stat__v">16</span><span class="hm-stat__s">WIS</span></div>
 </div>
@@ -69,7 +69,7 @@
 | Deception (CHA) |  | +0 | **Persuasion** (CHA) | ● | +4 |
 | History (INT) |  | +0 | Religion (INT) |  | +0 |
 | Insight (WIS) |  | +4 | Sleight of Hand (DEX) |  | +2 |
-| Intimidation (CHA) |  | +0 | **Stealth** (DEX) | ● | +6 |
+| Intimidation (CHA) |  | +0 | **Stealth** (DEX) | ● | +6 (Advantage, Cloak of Elvenkind) |
 | Investigation (INT) |  | +0 | **Survival** (WIS) | ●● | +12 |
 
 </div>
@@ -94,7 +94,7 @@
 | **Persuasion** (CHA) | ● | +4 |
 | Religion (INT) |  | +0 |
 | Sleight of Hand (DEX) |  | +2 |
-| **Stealth** (DEX) | ● | +6 |
+| **Stealth** (DEX) | ● | +6 (Advantage, Cloak of Elvenkind) |
 | **Survival** (WIS) | ●● | +12 |
 
 </div>
@@ -181,9 +181,9 @@
 
 **Bájitalok és fogyóeszközök:** [Potion of Healing](https://5e.tools/items.html#potion%20of%20healing_xdmg) ×2 · [Potion of Climbing](https://5e.tools/items.html#potion%20of%20climbing_xdmg) · [Potion of Fire Resistance](https://5e.tools/items.html#potion%20of%20fire%20resistance_xdmg) · [Potion of Cold Resistance](https://5e.tools/items.html#potion%20of%20cold%20resistance_xdmg) · [Potion of Growth](https://5e.tools/items.html#potion%20of%20growth_xdmg)
 
-**Egyéb felszerelés:** [Backpack](https://5e.tools/items.html#backpack_xphb) · [Pouch](https://5e.tools/items.html#pouch_xphb) ×2 · [Quiver](https://5e.tools/items.html#quiver_xphb) · [Sprig of Mistletoe](https://5e.tools/items.html#sprig%20of%20mistletoe_xphb) · [Traveler's Clothes](https://5e.tools/items.html#traveler%27s%20clothes_xphb) · [Quarterstaff](https://5e.tools/items.html#quarterstaff_xphb) · [Longbow](https://5e.tools/items.html#longbow_xphb) · [Oil](https://5e.tools/items.html#oil_xphb) ×2 · [Rations](https://5e.tools/items.html#rations_xphb) ×10 · [Cartographer's Tools](https://5e.tools/items.html#cartographer%27s%20tools_xphb) · [Rope](https://5e.tools/items.html#rope_xphb) · [Bedroll](https://5e.tools/items.html#bedroll_xphb) · [Tinderbox](https://5e.tools/items.html#tinderbox_xphb) · [Torch](https://5e.tools/items.html#torch_xphb) ×10 · [Book](https://5e.tools/items.html#book_xphb) · [Waterskin](https://5e.tools/items.html#waterskin_xphb) · [Navigator's Tools](https://5e.tools/items.html#navigator%27s%20tools_xphb) · [Arrows](https://5e.tools/items.html#arrows%20%2820%29_xphb) ×20
+**Egyéb felszerelés:** [Backpack](https://5e.tools/items.html#backpack_xphb) · [Pouch](https://5e.tools/items.html#pouch_xphb) ×2 · [Quiver](https://5e.tools/items.html#quiver_xphb) · [Sprig of Mistletoe](https://5e.tools/items.html#sprig%20of%20mistletoe_xphb) · [Traveler's Clothes](https://5e.tools/items.html#traveler%27s%20clothes_xphb) · [Quarterstaff](https://5e.tools/items.html#quarterstaff_xphb) (a Bag of Holdingban) · [Longbow](https://5e.tools/items.html#longbow_xphb) · [Oil](https://5e.tools/items.html#oil_xphb) ×2 · [Rations](https://5e.tools/items.html#rations_xphb) ×10 · [Cartographer's Tools](https://5e.tools/items.html#cartographer%27s%20tools_xphb) · [Rope](https://5e.tools/items.html#rope_xphb) · [Bedroll](https://5e.tools/items.html#bedroll_xphb) · [Tinderbox](https://5e.tools/items.html#tinderbox_xphb) · [Torch](https://5e.tools/items.html#torch_xphb) ×10 · [Book](https://5e.tools/items.html#book_xphb) · [Waterskin](https://5e.tools/items.html#waterskin_xphb) · [Navigator's Tools](https://5e.tools/items.html#navigator%27s%20tools_xphb) · [Arrows](https://5e.tools/items.html#arrows%20%2820%29_xphb) ×18
 
-**Pénz:** 201 gp
+**Pénz:** 201 gp (a Foundry szerint, 2026-12-13)
 
 ---
 
