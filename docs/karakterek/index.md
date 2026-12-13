@@ -13,7 +13,7 @@ A csapat tagjai. Kattints egy kártyára a részletes adatlapért.
   <span class="hm-pc-card__img"><img src="../assets/pcs/eligor.webp" alt="Eligor portréja" loading="lazy"></span>
   <span class="hm-pc-card__body">
     <span class="hm-pc-card__name">Eligor</span>
-    <span class="hm-pc-card__class">Bard 8 (College of Glamour)</span>
+    <span class="hm-pc-card__class">Bard 10 (College of Glamour)</span>
     <span class="hm-pc-card__meta">Half-Elf · Noble</span>
     <span class="hm-pc-card__tag">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</span>
     <span class="hm-pc-card__abil"><span><b>STR</b> 8</span><span><b>DEX</b>14</span><span><b>CON</b>12</span><span><b>INT</b>12</span><span><b>WIS</b>12</span><span class="is-primary"><b>CHA</b>20</span></span>
@@ -23,7 +23,7 @@ A csapat tagjai. Kattints egy kártyára a részletes adatlapért.
   <span class="hm-pc-card__img"><img src="../assets/pcs/fenni.webp" alt="Fenni portréja" loading="lazy"></span>
   <span class="hm-pc-card__body">
     <span class="hm-pc-card__name">Fenni</span>
-    <span class="hm-pc-card__class">Ranger 8 (Beast Master)</span>
+    <span class="hm-pc-card__class">Ranger 10 (Beast Master)</span>
     <span class="hm-pc-card__meta">Halfling · Merchant</span>
     <span class="hm-pc-card__tag">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</span>
     <span class="hm-pc-card__abil"><span><b>STR</b> 9</span><span class="is-primary"><b>DEX</b>14</span><span><b>CON</b>16</span><span><b>INT</b>10</span><span class="is-primary"><b>WIS</b>18</span><span><b>CHA</b>10</span></span>
@@ -33,7 +33,7 @@ A csapat tagjai. Kattints egy kártyára a részletes adatlapért.
   <span class="hm-pc-card__img"><img src="../assets/pcs/kara.webp" alt="Kara portréja" loading="lazy"></span>
   <span class="hm-pc-card__body">
     <span class="hm-pc-card__name">Kara</span>
-    <span class="hm-pc-card__class">Cleric 8 (War Domain)</span>
+    <span class="hm-pc-card__class">Cleric 10 (War Domain)</span>
     <span class="hm-pc-card__meta">Dwarf · Artisan</span>
     <span class="hm-pc-card__tag">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</span>
     <span class="hm-pc-card__abil"><span><b>STR</b>15</span><span><b>DEX</b>10</span><span><b>CON</b>16</span><span><b>INT</b>10</span><span class="is-primary"><b>WIS</b>15</span><span><b>CHA</b>10</span></span>
@@ -43,7 +43,7 @@ A csapat tagjai. Kattints egy kártyára a részletes adatlapért.
   <span class="hm-pc-card__img"><img src="../assets/pcs/kaya.webp" alt="Kaya portréja" loading="lazy"></span>
   <span class="hm-pc-card__body">
     <span class="hm-pc-card__name">Kaya</span>
-    <span class="hm-pc-card__class">Fighter 8 (Battle Master)</span>
+    <span class="hm-pc-card__class">Fighter 10 (Battle Master)</span>
     <span class="hm-pc-card__meta">Tiefling (Abyssal legacy) · Guard</span>
     <span class="hm-pc-card__tag">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</span>
     <span class="hm-pc-card__abil"><span class="is-primary"><b>STR</b>18</span><span><b>DEX</b>12</span><span><b>CON</b>14</span><span><b>INT</b>16</span><span><b>WIS</b>10</span><span><b>CHA</b>10</span></span>
@@ -53,7 +53,7 @@ A csapat tagjai. Kattints egy kártyára a részletes adatlapért.
   <span class="hm-pc-card__img"><img src="../assets/pcs/nero.webp" alt="Nero portréja" loading="lazy"></span>
   <span class="hm-pc-card__body">
     <span class="hm-pc-card__name">Nero</span>
-    <span class="hm-pc-card__class">Sorcerer 8 (Shadow Sorcery)</span>
+    <span class="hm-pc-card__class">Sorcerer 10 (Shadow Sorcery)</span>
     <span class="hm-pc-card__meta">Human · Acolyte</span>
     <span class="hm-pc-card__tag">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</span>
     <span class="hm-pc-card__abil"><span><b>STR</b> 8</span><span><b>DEX</b>10</span><span><b>CON</b>18</span><span><b>INT</b>14</span><span><b>WIS</b>10</span><span class="is-primary"><b>CHA</b>18</span></span>

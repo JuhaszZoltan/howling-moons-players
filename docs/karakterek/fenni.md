@@ -10,7 +10,7 @@
 | | |
 | --- | --- |
 | **Teljes név** | Fenni Hillbrook (az előtörténet szerint) |
-| **Kaszt** | [Ranger](https://5e.tools/classes.html#ranger_xphb) 8 ([Beast Master](https://5e.tools/classes.html#ranger_xphb,state:sub_beast%20master_xphb=b1)) |
+| **Kaszt** | [Ranger](https://5e.tools/classes.html#ranger_xphb) 10 ([Beast Master](https://5e.tools/classes.html#ranger_xphb,state:sub_beast%20master_xphb=b1)) |
 | **Faj** | [Halfling](https://5e.tools/races.html#halfling_xphb) |
 | **Háttér** | [Merchant](https://5e.tools/backgrounds.html#merchant_xphb) |
 | **Alignment** | Chaotic Good |
@@ -26,11 +26,11 @@
 
 <div class="hm-stat-tiles">
 <div class="hm-stat"><span class="hm-stat__k">AC</span><span class="hm-stat__v">19</span><span class="hm-stat__s">a <a href="https://5e.tools/items.html#sentinel%20shield_xdmg">Sentinel Shield</a> a kézben</span></div>
-<div class="hm-stat"><span class="hm-stat__k">HP</span><span class="hm-stat__v">76</span><span class="hm-stat__s">Hit Dice 8d10</span></div>
+<div class="hm-stat"><span class="hm-stat__k">HP</span><span class="hm-stat__v">94</span><span class="hm-stat__s">Hit Dice 10d10</span></div>
 <div class="hm-stat"><span class="hm-stat__k">Speed</span><span class="hm-stat__v">40<small>ft.</small></span><span class="hm-stat__s">40 ft. Climb, 40 ft. Swim</span></div>
 <div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+2</span></div>
-<div class="hm-stat"><span class="hm-stat__k">PB</span><span class="hm-stat__v">+3</span></div>
-<div class="hm-stat"><span class="hm-stat__k">Spell DC</span><span class="hm-stat__v">15</span><span class="hm-stat__s">WIS</span></div>
+<div class="hm-stat"><span class="hm-stat__k">PB</span><span class="hm-stat__v">+4</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Spell DC</span><span class="hm-stat__v">16</span><span class="hm-stat__s">WIS</span></div>
 </div>
 
 
@@ -41,14 +41,14 @@
 
 | | |
 | --- | --- |
-| **Senses** | Darkvision 60 ft.; Passive Perception 22 (Sentinel Shielddel: Advantage a Perceptionre, ezért 10 + 7 + 5) |
+| **Senses** | Darkvision 60 ft.; Passive Perception 27 (Sentinel Shielddel: Advantage a Perceptionre, ezért 10 + 12 + 5) |
 | **Passive Insight / Investigation** | 14 / 10 |
 | **Védelmek** | +1 minden mentőre; Advantage: Frightened elleni mentők |
 
 | | Score | Mod | Save |
 | --- | --- | --- | --- |
-| STR | 9 | -1 | +3 ● |
-| DEX | 14 | +2 | +6 ● |
+| STR | 9 | -1 | +4 ● |
+| DEX | 14 | +2 | +7 ● |
 | CON | 16 | +3 | +4 |
 | INT | 10 | +0 | +1 |
 | WIS | 18 | +4 | +5 |
@@ -63,14 +63,14 @@
 | Skill | | Bónusz | Skill | | Bónusz |
 | --- | --- | --- | --- | --- | --- |
 | Acrobatics (DEX) |  | +2 | Medicine (WIS) |  | +4 |
-| **Animal Handling** (WIS) | ●● | +10 | Nature (INT) |  | +0 |
-| Arcana (INT) |  | +0 | **Perception** (WIS) | ● | +7 |
+| **Animal Handling** (WIS) | ●● | +12 | Nature (INT) |  | +0 |
+| Arcana (INT) |  | +0 | **Perception** (WIS) | ●● | +12 |
 | Athletics (STR) |  | -1 | Performance (CHA) |  | +0 |
-| Deception (CHA) |  | +0 | **Persuasion** (CHA) | ● | +3 |
+| Deception (CHA) |  | +0 | **Persuasion** (CHA) | ● | +4 |
 | History (INT) |  | +0 | Religion (INT) |  | +0 |
 | Insight (WIS) |  | +4 | Sleight of Hand (DEX) |  | +2 |
-| Intimidation (CHA) |  | +0 | **Stealth** (DEX) | ● | +5 |
-| Investigation (INT) |  | +0 | **Survival** (WIS) | ● | +7 |
+| Intimidation (CHA) |  | +0 | **Stealth** (DEX) | ● | +6 |
+| Investigation (INT) |  | +0 | **Survival** (WIS) | ●● | +12 |
 
 </div>
 
@@ -79,7 +79,7 @@
 | Skill | | Bónusz |
 | --- | --- | --- |
 | Acrobatics (DEX) |  | +2 |
-| **Animal Handling** (WIS) | ●● | +10 |
+| **Animal Handling** (WIS) | ●● | +12 |
 | Arcana (INT) |  | +0 |
 | Athletics (STR) |  | -1 |
 | Deception (CHA) |  | +0 |
@@ -89,13 +89,13 @@
 | Investigation (INT) |  | +0 |
 | Medicine (WIS) |  | +4 |
 | Nature (INT) |  | +0 |
-| **Perception** (WIS) | ● | +7 |
+| **Perception** (WIS) | ●● | +12 |
 | Performance (CHA) |  | +0 |
-| **Persuasion** (CHA) | ● | +3 |
+| **Persuasion** (CHA) | ● | +4 |
 | Religion (INT) |  | +0 |
 | Sleight of Hand (DEX) |  | +2 |
-| **Stealth** (DEX) | ● | +5 |
-| **Survival** (WIS) | ● | +7 |
+| **Stealth** (DEX) | ● | +6 |
+| **Survival** (WIS) | ●● | +12 |
 
 </div>
 **Jártasságok**
@@ -111,10 +111,10 @@
 
 | Név | Találat | Sebzés | Megjegyzés |
 | --- | --- | --- | --- |
-| [Club, +1](https://5e.tools/items.html#%2B1%20club_xdmg) | +3 | 1d4 Bludgeoning | Simple, Light, Slow |
-| [Shillelagh](https://5e.tools/spells.html#shillelagh_xphb) | +7 | 1d10+4 Bludgeoning | V, S, M, 1 perc |
-| [Starry Wisp](https://5e.tools/spells.html#starry%20wisp_xphb) | +7 | 2d8 Radiant | V, S |
-| Unarmed Strike | +2 | 0 Bludgeoning |  |
+| [Club, +1](https://5e.tools/items.html#%2B1%20club_xdmg) | +4 | 1d4 Bludgeoning | Simple, Light, Slow |
+| [Shillelagh](https://5e.tools/spells.html#shillelagh_xphb) | +8 | 1d10+4 Bludgeoning | V, S, M, 1 perc |
+| [Starry Wisp](https://5e.tools/spells.html#starry%20wisp_xphb) | +8 | 2d8 Radiant | V, S |
+| Unarmed Strike | +3 | 0 Bludgeoning |  |
 
 </div>
 
@@ -124,17 +124,19 @@
 
 ### [Ranger](https://5e.tools/classes.html#ranger_xphb)
 
-- **Spellcasting.** *(WIS · DC 15 · +7)*
-- **Favored Enemy.** *(3 / Long Rest)* [Hunter's Mark](https://5e.tools/spells.html#hunter%27s%20mark_xphb) mindig prepared, slot nélkül is varázsolható.
+- **Spellcasting.** *(WIS · DC 16 · +8)*
+- **Favored Enemy.** *(4 / Long Rest)* [Hunter's Mark](https://5e.tools/spells.html#hunter%27s%20mark_xphb) mindig prepared, slot nélkül is varázsolható.
 - **Deft Explorer.** Expertise: Animal Handling; két extra nyelv.
+- **Expertise.** Perception és Survival (9. szint).
 - **Fighting Style: [Druidic Warrior](https://5e.tools/feats.html#druidic%20warrior_xphb).** Két druid cantrip WIS-szel: [Shillelagh](https://5e.tools/spells.html#shillelagh_xphb), [Starry Wisp](https://5e.tools/spells.html#starry%20wisp_xphb).
 - **Weapon Mastery.** [Longbow](https://5e.tools/items.html#longbow_xphb) (Slow), [Quarterstaff](https://5e.tools/items.html#quarterstaff_xphb) (Topple).
 - **Extra Attack.** Két támadás az Attack actionnel.
 - **Roving.** +10 ft speed (nehéz páncél nélkül), Climb és Swim speed a speedjével egyenlő.
+- **Tireless.** *(4 / Long Rest · Magic action)* 1d8+4 Temp HP; Short Rest után az Exhaustion 1-gyel csökken.
 
 ### [Beast Master](https://5e.tools/classes.html#ranger_xphb,state:sub_beast%20master_xphb=b1)
 
-- **Primal Companion: Beast of the Land.** *(Long Rest után új)* AC 17, HP 45, Speed 40 ft. + Climb 40 ft.; Beast's Strike +7, 1d8+6 (rohamnál +1d6 és Prone). Fenni körében cselekszik; Bonus Actionnel vagy egy támadása feláldozásával parancsol neki.
+- **Primal Companion: Beast of the Land.** *(Long Rest után új)* AC 17, HP 55, Speed 40 ft. + Climb 40 ft.; Beast's Strike +8, 1d8+6 (rohamnál +1d6 és Prone). Fenni körében cselekszik; Bonus Actionnel vagy egy támadása feláldozásával parancsol neki.
 - **Exceptional Training.** Parancsnál a társ Bonus Actionnel Dash/Disengage/Dodge/Help-et is tehet; a találatai Force sebzést is okozhatnak.
 
 ### Species: [Halfling](https://5e.tools/races.html#halfling_xphb)
@@ -146,7 +148,7 @@
 
 ### Feats
 
-- **[Lucky](https://5e.tools/feats.html#lucky_xphb).** *(3 Luck Point / Long Rest)* Advantage a saját D20 Testre, vagy Disadvantage egy ellene irányuló támadásra.
+- **[Lucky](https://5e.tools/feats.html#lucky_xphb).** *(4 Luck Point / Long Rest)* Advantage a saját D20 Testre, vagy Disadvantage egy ellene irányuló támadásra.
 - **[Mounted Combatant](https://5e.tools/feats.html#mounted%20combatant_xphb).** Lóháton (vagy a társán) Advantage a kisebb, gyalogos célpontokra; védi a hátasát.
 - **[Ability Score Improvement](https://5e.tools/feats.html#ability%20score%20improvement_xphb).** (Merchant háttér: +2/+1)
 
@@ -159,8 +161,9 @@
 - **Cantrips:** *[Shillelagh](https://5e.tools/spells.html#shillelagh_xphb)* (Fighting Style), *[Starry Wisp](https://5e.tools/spells.html#starry%20wisp_xphb)* (Fighting Style)
 - **1st level:** [Animal Friendship](https://5e.tools/spells.html#animal%20friendship_xphb), ★ *[Hunter's Mark](https://5e.tools/spells.html#hunter%27s%20mark_xphb)* (Favored Enemy)
 - **2nd level:** [Locate Animals or Plants](https://5e.tools/spells.html#locate%20animals%20or%20plants_xphb) (ritual), [Pass without Trace](https://5e.tools/spells.html#pass%20without%20trace_xphb), [Beast Sense](https://5e.tools/spells.html#beast%20sense_xphb) (ritual), [Locate Object](https://5e.tools/spells.html#locate%20object_xphb), [Aid](https://5e.tools/spells.html#aid_xphb), [Spike Growth](https://5e.tools/spells.html#spike%20growth_xphb)
+- **Még két felkészített spell (9. szint, 1–3. szintű):** *(még választásra vár)*
 
-**Spell slotok:** 1. szint: 4, 2. szint: 3
+**Spell slotok:** 1. szint: 4, 2. szint: 3, 3. szint: 2
 
 ---
 

@@ -9,7 +9,7 @@
 
 | | |
 | --- | --- |
-| **Kaszt** | [Bard](https://5e.tools/classes.html#bard_xphb) 8 ([College of Glamour](https://5e.tools/classes.html#bard_xphb,state:sub_glamour_xphb=b1)) |
+| **Kaszt** | [Bard](https://5e.tools/classes.html#bard_xphb) 10 ([College of Glamour](https://5e.tools/classes.html#bard_xphb,state:sub_glamour_xphb=b1)) |
 | **Faj** | Half-Elf (játéktechnikailag [Elf](https://5e.tools/races.html#elf_xphb), High Elf lineage) |
 | **Háttér** | [Noble](https://5e.tools/backgrounds.html#noble_xphb) |
 | **Alignment** | Chaotic Good |
@@ -25,11 +25,11 @@
 
 <div class="hm-stat-tiles">
 <div class="hm-stat"><span class="hm-stat__k">AC</span><span class="hm-stat__v">16</span></div>
-<div class="hm-stat"><span class="hm-stat__k">HP</span><span class="hm-stat__v">51</span><span class="hm-stat__s">Hit Dice 8d8</span></div>
+<div class="hm-stat"><span class="hm-stat__k">HP</span><span class="hm-stat__v">63</span><span class="hm-stat__s">Hit Dice 10d8</span></div>
 <div class="hm-stat"><span class="hm-stat__k">Speed</span><span class="hm-stat__v">30<small>ft.</small></span></div>
 <div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+2</span></div>
-<div class="hm-stat"><span class="hm-stat__k">PB</span><span class="hm-stat__v">+3</span></div>
-<div class="hm-stat"><span class="hm-stat__k">Spell DC</span><span class="hm-stat__v">16</span><span class="hm-stat__s">CHA</span></div>
+<div class="hm-stat"><span class="hm-stat__k">PB</span><span class="hm-stat__v">+4</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Spell DC</span><span class="hm-stat__v">17</span><span class="hm-stat__s">CHA</span></div>
 </div>
 
 
@@ -40,18 +40,18 @@
 
 | | |
 | --- | --- |
-| **Senses** | Darkvision 60 ft.; Passive Perception 14 |
-| **Passive Insight / Investigation** | 14 / 12 |
+| **Senses** | Darkvision 60 ft.; Passive Perception 15 |
+| **Passive Insight / Investigation** | 15 / 13 |
 | **Védelmek** | Immunity: mágikus alvás; +1 minden mentőre; Advantage: Charmed elleni mentők |
 
 | | Score | Mod | Save |
 | --- | --- | --- | --- |
 | STR | 8 | -1 | +0 |
-| DEX | 14 | +2 | +6 ● |
+| DEX | 14 | +2 | +7 ● |
 | CON | 12 | +1 | +2 |
 | INT | 12 | +1 | +2 |
 | WIS | 12 | +1 | +2 |
-| CHA | 20 | +5 | +9 ● |
+| CHA | 20 | +5 | +10 ● |
 
 ● = jártas (proficient), ●● = expertise, ½ = Jack of All Trades
 
@@ -61,15 +61,15 @@
 
 | Skill | | Bónusz | Skill | | Bónusz |
 | --- | --- | --- | --- | --- | --- |
-| Acrobatics (DEX) | ½ | +3 | Medicine (WIS) | ½ | +2 |
-| Animal Handling (WIS) | ½ | +2 | Nature (INT) | ½ | +2 |
-| **Arcana** (INT) | ● | +4 | **Perception** (WIS) | ● | +4 |
-| Athletics (STR) | ½ | +0 | **Performance** (CHA) | ●● | +11 |
-| **Deception** (CHA) | ● | +8 | **Persuasion** (CHA) | ●● | +11 |
-| **History** (INT) | ● | +4 | Religion (INT) | ½ | +2 |
-| **Insight** (WIS) | ● | +4 | Sleight of Hand (DEX) | ½ | +3 |
-| **Intimidation** (CHA) | ● | +8 | **Stealth** (DEX) | ● | +5 |
-| Investigation (INT) | ½ | +2 | Survival (WIS) | ½ | +2 |
+| Acrobatics (DEX) | ½ | +4 | Medicine (WIS) | ½ | +3 |
+| Animal Handling (WIS) | ½ | +3 | Nature (INT) | ½ | +3 |
+| **Arcana** (INT) | ●● | +9 | **Perception** (WIS) | ● | +5 |
+| Athletics (STR) | ½ | +1 | **Performance** (CHA) | ●● | +13 |
+| **Deception** (CHA) | ● | +9 | **Persuasion** (CHA) | ●● | +13 |
+| **History** (INT) | ●● | +9 | Religion (INT) | ½ | +3 |
+| **Insight** (WIS) | ● | +5 | Sleight of Hand (DEX) | ½ | +4 |
+| **Intimidation** (CHA) | ● | +9 | **Stealth** (DEX) | ● | +6 |
+| Investigation (INT) | ½ | +3 | Survival (WIS) | ½ | +3 |
 
 </div>
 
@@ -77,24 +77,24 @@
 
 | Skill | | Bónusz |
 | --- | --- | --- |
-| Acrobatics (DEX) | ½ | +3 |
-| Animal Handling (WIS) | ½ | +2 |
-| **Arcana** (INT) | ● | +4 |
-| Athletics (STR) | ½ | +0 |
-| **Deception** (CHA) | ● | +8 |
-| **History** (INT) | ● | +4 |
-| **Insight** (WIS) | ● | +4 |
-| **Intimidation** (CHA) | ● | +8 |
-| Investigation (INT) | ½ | +2 |
-| Medicine (WIS) | ½ | +2 |
-| Nature (INT) | ½ | +2 |
-| **Perception** (WIS) | ● | +4 |
-| **Performance** (CHA) | ●● | +11 |
-| **Persuasion** (CHA) | ●● | +11 |
-| Religion (INT) | ½ | +2 |
-| Sleight of Hand (DEX) | ½ | +3 |
-| **Stealth** (DEX) | ● | +5 |
-| Survival (WIS) | ½ | +2 |
+| Acrobatics (DEX) | ½ | +4 |
+| Animal Handling (WIS) | ½ | +3 |
+| **Arcana** (INT) | ●● | +9 |
+| Athletics (STR) | ½ | +1 |
+| **Deception** (CHA) | ● | +9 |
+| **History** (INT) | ●● | +9 |
+| **Insight** (WIS) | ● | +5 |
+| **Intimidation** (CHA) | ● | +9 |
+| Investigation (INT) | ½ | +3 |
+| Medicine (WIS) | ½ | +3 |
+| Nature (INT) | ½ | +3 |
+| **Perception** (WIS) | ● | +5 |
+| **Performance** (CHA) | ●● | +13 |
+| **Persuasion** (CHA) | ●● | +13 |
+| Religion (INT) | ½ | +3 |
+| Sleight of Hand (DEX) | ½ | +4 |
+| **Stealth** (DEX) | ● | +6 |
+| Survival (WIS) | ½ | +3 |
 
 </div>
 **Jártasságok**
@@ -110,8 +110,8 @@
 
 | Név | Találat | Sebzés | Megjegyzés |
 | --- | --- | --- | --- |
-| [Crossbow, Light](https://5e.tools/items.html#light%20crossbow_xphb) | +5 | 1d8+2 Piercing | Simple, Ammunition, Loading, Range, Two-Handed, Slow, Range (80/320) |
-| [Fire Bolt](https://5e.tools/spells.html#fire%20bolt_xphb) | +8 | 2d10 Fire | V, S |
+| [Crossbow, Light](https://5e.tools/items.html#light%20crossbow_xphb) | +6 | 1d8+2 Piercing | Simple, Ammunition, Loading, Range, Two-Handed, Slow, Range (80/320) |
+| [Fire Bolt](https://5e.tools/spells.html#fire%20bolt_xphb) | +9 | 2d10 Fire | V, S |
 | Unarmed Strike | +2 | 0 Bludgeoning |  |
 
 </div>
@@ -122,16 +122,17 @@
 
 ### [Bard](https://5e.tools/classes.html#bard_xphb)
 
-- **Bardic Inspiration.** *(5 / Short Rest · Bonus Action)* Egy 60 ft-en belüli társ 1d8-as inspirációs kockát kap; egy órán belül egy elrontott D20 Testhez hozzáadhatja.
-- **Spellcasting.** *(CHA · DC 16 · +8)* Hangszer a spellcasting focus.
-- **Expertise.** Performance és Persuasion.
-- **Jack of All Trades.** A nem jártas skill checkekhez a PB felét (+1) adja.
+- **Bardic Inspiration.** *(5 / Short Rest · Bonus Action)* Egy 60 ft-en belüli társ 1d10-es inspirációs kockát kap; egy órán belül egy elrontott D20 Testhez hozzáadhatja.
+- **Spellcasting.** *(CHA · DC 17 · +9)* Hangszer a spellcasting focus.
+- **Expertise.** Performance, Persuasion (3. szint), Arcana, History (9. szint).
+- **Jack of All Trades.** A nem jártas skill checkekhez a PB felét (+2) adja.
 - **Font of Inspiration.** Short Resten is visszajön minden Bardic Inspiration; spell slotért egy használat visszanyerhető.
 - **Countercharm.** *(Reaction)* Ha ő vagy egy 30 ft-en belüli társ elront egy Charmed/Frightened mentőt, újradobhatja Advantage-dzsel.
+- **Magical Secrets.** Új vagy cserélt felkészített spellt a Bard mellett a Cleric, Druid és Wizard listájáról is választhat; ezek bárd spellnek számítanak.
 
 ### [College of Glamour](https://5e.tools/classes.html#bard_xphb,state:sub_glamour_xphb=b1)
 
-- **Beguiling Magic.** *(1 / Long Rest (vagy 1 Bardic Inspiration))* [Charm Person](https://5e.tools/spells.html#charm%20person_xphb) és [Mirror Image](https://5e.tools/spells.html#mirror%20image_xphb) mindig prepared. Enchantment vagy Illusion spell után egy lény DC 16 WIS mentőt dob, különben Charmed vagy Frightened 1 percig.
+- **Beguiling Magic.** *(1 / Long Rest (vagy 1 Bardic Inspiration))* [Charm Person](https://5e.tools/spells.html#charm%20person_xphb) és [Mirror Image](https://5e.tools/spells.html#mirror%20image_xphb) mindig prepared. Enchantment vagy Illusion spell után egy lény DC 17 WIS mentőt dob, különben Charmed vagy Frightened 1 percig.
 - **Mantle of Inspiration.** *(Bonus Action, 1 Bardic Inspiration)* Legfeljebb 5 társ kétszer a dobott értéknyi Temp HP-t kap, és Reactionnel Opportunity Attack nélkül mozoghat.
 - **Mantle of Majesty.** *(1 / Long Rest (vagy 3rd+ slot))* [Command](https://5e.tools/spells.html#command_xphb) mindig prepared; Bonus Actionként slot nélkül varázsolja, földöntúli külsővel, 1 percig.
 
@@ -155,13 +156,14 @@
 
 ★ = mindig prepared · *dőlt* = nem a kaszt adja (a forrás zárójelben)
 
-- **Cantrips:** [Vicious Mockery](https://5e.tools/spells.html#vicious%20mockery_xphb), [Blade Ward](https://5e.tools/spells.html#blade%20ward_xphb), [Minor Illusion](https://5e.tools/spells.html#minor%20illusion_xphb), *[Fire Bolt](https://5e.tools/spells.html#fire%20bolt_xphb)* (Elven Lineage Spells)
-- **1st level:** [Healing Word](https://5e.tools/spells.html#healing%20word_xphb), [Thunderwave](https://5e.tools/spells.html#thunderwave_xphb), [Sleep](https://5e.tools/spells.html#sleep_xphb), [Disguise Self](https://5e.tools/spells.html#disguise%20self_xphb), *[Animal Friendship](https://5e.tools/spells.html#animal%20friendship_xphb)* (Doss Lute, 1 charge), *[Protection from Evil and Good](https://5e.tools/spells.html#protection%20from%20evil%20and%20good_xphb)* (Doss Lute, 1 charge), *[Detect Magic](https://5e.tools/spells.html#detect%20magic_xphb) (ritual)* (Elven Lineage Spells, 1/LR), ★ *[Charm Person](https://5e.tools/spells.html#charm%20person_xphb)* (Beguiling Magic), ★ *[Command](https://5e.tools/spells.html#command_xphb)* (Mantle of Majesty)
-- **2nd level:** [Heat Metal](https://5e.tools/spells.html#heat%20metal_xphb), [Enhance Ability](https://5e.tools/spells.html#enhance%20ability_xphb), [Suggestion](https://5e.tools/spells.html#suggestion_xphb), *[Protection from Poison](https://5e.tools/spells.html#protection%20from%20poison_xphb)* (Doss Lute, 1 charge), *[Levitate](https://5e.tools/spells.html#levitate_xphb)* (Doss Lute, 1 charge), *[Invisibility](https://5e.tools/spells.html#invisibility_xphb)* (Doss Lute, 1 charge), *[Misty Step](https://5e.tools/spells.html#misty%20step_xphb)* (Elven Lineage Spells, 1/LR), ★ *[Mirror Image](https://5e.tools/spells.html#mirror%20image_xphb)* (Beguiling Magic)
-- **3rd level:** [Hypnotic Pattern](https://5e.tools/spells.html#hypnotic%20pattern_xphb), [Dispel Magic](https://5e.tools/spells.html#dispel%20magic_xphb), [Leomund's Tiny Hut](https://5e.tools/spells.html#leomund%27s%20tiny%20hut_xphb) (ritual), *[Protection from Energy](https://5e.tools/spells.html#protection%20from%20energy_xphb)* (Doss Lute, 1 charge), *[Fly](https://5e.tools/spells.html#fly_xphb)* (Doss Lute, 1 charge)
+- **Cantrips:** [Vicious Mockery](https://5e.tools/spells.html#vicious%20mockery_xphb), [Blade Ward](https://5e.tools/spells.html#blade%20ward_xphb), [Minor Illusion](https://5e.tools/spells.html#minor%20illusion_xphb), [Message](https://5e.tools/spells.html#message_xphb), *[Fire Bolt](https://5e.tools/spells.html#fire%20bolt_xphb)* (Elven Lineage Spells)
+- **1st level:** [Healing Word](https://5e.tools/spells.html#healing%20word_xphb), [Thunderwave](https://5e.tools/spells.html#thunderwave_xphb), [Sleep](https://5e.tools/spells.html#sleep_xphb), [Disguise Self](https://5e.tools/spells.html#disguise%20self_xphb), [Comprehend Languages](https://5e.tools/spells.html#comprehend%20languages_xphb) (ritual), *[Animal Friendship](https://5e.tools/spells.html#animal%20friendship_xphb)* (Doss Lute, 1 charge), *[Protection from Evil and Good](https://5e.tools/spells.html#protection%20from%20evil%20and%20good_xphb)* (Doss Lute, 1 charge), *[Detect Magic](https://5e.tools/spells.html#detect%20magic_xphb) (ritual)* (Elven Lineage Spells, 1/LR), ★ *[Charm Person](https://5e.tools/spells.html#charm%20person_xphb)* (Beguiling Magic), ★ *[Command](https://5e.tools/spells.html#command_xphb)* (Mantle of Majesty)
+- **2nd level:** [Enhance Ability](https://5e.tools/spells.html#enhance%20ability_xphb), [Suggestion](https://5e.tools/spells.html#suggestion_xphb), *[Protection from Poison](https://5e.tools/spells.html#protection%20from%20poison_xphb)* (Doss Lute, 1 charge), *[Levitate](https://5e.tools/spells.html#levitate_xphb)* (Doss Lute, 1 charge), *[Invisibility](https://5e.tools/spells.html#invisibility_xphb)* (Doss Lute, 1 charge), *[Misty Step](https://5e.tools/spells.html#misty%20step_xphb)* (Elven Lineage Spells, 1/LR), ★ *[Mirror Image](https://5e.tools/spells.html#mirror%20image_xphb)* (Beguiling Magic)
+- **3rd level:** [Hypnotic Pattern](https://5e.tools/spells.html#hypnotic%20pattern_xphb), [Dispel Magic](https://5e.tools/spells.html#dispel%20magic_xphb), [Leomund's Tiny Hut](https://5e.tools/spells.html#leomund%27s%20tiny%20hut_xphb) (ritual), [Counterspell](https://5e.tools/spells.html#counterspell_xphb) (Magical Secrets), *[Protection from Energy](https://5e.tools/spells.html#protection%20from%20energy_xphb)* (Doss Lute, 1 charge), *[Fly](https://5e.tools/spells.html#fly_xphb)* (Doss Lute, 1 charge)
 - **4th level:** [Phantasmal Killer](https://5e.tools/spells.html#phantasmal%20killer_xphb), [Dimension Door](https://5e.tools/spells.html#dimension%20door_xphb)
+- **5th level:** [Yolande's Regal Presence](https://5e.tools/spells.html#yolande%27s%20regal%20presence_xphb), [Mass Cure Wounds](https://5e.tools/spells.html#mass%20cure%20wounds_xphb)
 
-**Spell slotok:** 1. szint: 4, 2. szint: 3, 3. szint: 3, 4. szint: 2
+**Spell slotok:** 1. szint: 4, 2. szint: 3, 3. szint: 3, 4. szint: 3, 5. szint: 2
 
 ---
 

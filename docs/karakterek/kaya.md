@@ -9,7 +9,7 @@
 
 | | |
 | --- | --- |
-| **Kaszt** | [Fighter](https://5e.tools/classes.html#fighter_xphb) 8 ([Battle Master](https://5e.tools/classes.html#fighter_xphb,state:sub_battle%20master_xphb=b1)) |
+| **Kaszt** | [Fighter](https://5e.tools/classes.html#fighter_xphb) 10 ([Battle Master](https://5e.tools/classes.html#fighter_xphb,state:sub_battle%20master_xphb=b1)) |
 | **Faj** | [Tiefling](https://5e.tools/races.html#tiefling_xphb) (Abyssal legacy) |
 | **Háttér** | [Guard](https://5e.tools/backgrounds.html#guard_xphb) |
 | **Alignment** | Lawful Neutral |
@@ -25,10 +25,10 @@
 
 <div class="hm-stat-tiles">
 <div class="hm-stat"><span class="hm-stat__k">AC</span><span class="hm-stat__v">21</span></div>
-<div class="hm-stat"><span class="hm-stat__k">HP</span><span class="hm-stat__v">68</span><span class="hm-stat__s">Hit Dice 8d10</span></div>
+<div class="hm-stat"><span class="hm-stat__k">HP</span><span class="hm-stat__v">84</span><span class="hm-stat__s">Hit Dice 10d10</span></div>
 <div class="hm-stat"><span class="hm-stat__k">Speed</span><span class="hm-stat__v">30<small>ft.</small></span></div>
-<div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+4</span></div>
-<div class="hm-stat"><span class="hm-stat__k">PB</span><span class="hm-stat__v">+3</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+5</span></div>
+<div class="hm-stat"><span class="hm-stat__k">PB</span><span class="hm-stat__v">+4</span></div>
 </div>
 
 
@@ -39,15 +39,15 @@
 
 | | |
 | --- | --- |
-| **Senses** | Darkvision 60 ft.; Passive Perception 13 |
-| **Passive Insight / Investigation** | 13 / 19 |
+| **Senses** | Darkvision 60 ft.; Passive Perception 14 |
+| **Passive Insight / Investigation** | 14 / 21 |
 | **Védelmek** | Resistance: Poison |
 
 | | Score | Mod | Save |
 | --- | --- | --- | --- |
-| STR | 18 | +4 | +7 ● |
+| STR | 18 | +4 | +8 ● |
 | DEX | 12 | +1 | +1 |
-| CON | 14 | +2 | +5 ● |
+| CON | 14 | +2 | +6 ● |
 | INT | 16 | +3 | +3 |
 | WIS | 10 | +0 | +0 |
 | CHA | 10 | +0 | +0 |
@@ -62,13 +62,13 @@
 | --- | --- | --- | --- | --- | --- |
 | Acrobatics (DEX) |  | +1 | Medicine (WIS) |  | +0 |
 | Animal Handling (WIS) |  | +0 | Nature (INT) |  | +3 |
-| Arcana (INT) |  | +3 | **Perception** (WIS) | ● | +3 |
-| **Athletics** (STR) | ● | +7 | Performance (CHA) |  | +0 |
+| Arcana (INT) |  | +3 | **Perception** (WIS) | ● | +4 |
+| **Athletics** (STR) | ● | +8 | Performance (CHA) |  | +0 |
 | Deception (CHA) |  | +0 | Persuasion (CHA) |  | +0 |
 | History (INT) |  | +3 | Religion (INT) |  | +3 |
-| **Insight** (WIS) | ● | +3 | Sleight of Hand (DEX) |  | +1 |
+| **Insight** (WIS) | ● | +4 | Sleight of Hand (DEX) |  | +1 |
 | Intimidation (CHA) |  | +0 | Stealth (DEX) |  | +1 |
-| **Investigation** (INT) | ●● | +9 | **Survival** (WIS) | ● | +3 |
+| **Investigation** (INT) | ●● | +11 | **Survival** (WIS) | ● | +4 |
 
 </div>
 
@@ -79,21 +79,21 @@
 | Acrobatics (DEX) |  | +1 |
 | Animal Handling (WIS) |  | +0 |
 | Arcana (INT) |  | +3 |
-| **Athletics** (STR) | ● | +7 |
+| **Athletics** (STR) | ● | +8 |
 | Deception (CHA) |  | +0 |
 | History (INT) |  | +3 |
-| **Insight** (WIS) | ● | +3 |
+| **Insight** (WIS) | ● | +4 |
 | Intimidation (CHA) |  | +0 |
-| **Investigation** (INT) | ●● | +9 |
+| **Investigation** (INT) | ●● | +11 |
 | Medicine (WIS) |  | +0 |
 | Nature (INT) |  | +3 |
-| **Perception** (WIS) | ● | +3 |
+| **Perception** (WIS) | ● | +4 |
 | Performance (CHA) |  | +0 |
 | Persuasion (CHA) |  | +0 |
 | Religion (INT) |  | +3 |
 | Sleight of Hand (DEX) |  | +1 |
 | Stealth (DEX) |  | +1 |
-| **Survival** (WIS) | ● | +3 |
+| **Survival** (WIS) | ● | +4 |
 
 </div>
 **Jártasságok**
@@ -109,9 +109,9 @@
 
 | Név | Találat | Sebzés | Megjegyzés |
 | --- | --- | --- | --- |
-| [Morningstar of Warning](https://5e.tools/items.html#morningstar%20of%20warning_xdmg) | +7 | 1d8+4 Piercing | Martial, Sap |
-| [Poison Spray](https://5e.tools/spells.html#poison%20spray_xphb) | +6 | 2d12 Poison | V, S |
-| Unarmed Strike | +7 | 5 Bludgeoning |  |
+| [Morningstar of Warning](https://5e.tools/items.html#morningstar%20of%20warning_xdmg) | +8 | 1d8+4 Piercing | Martial, Sap |
+| [Poison Spray](https://5e.tools/spells.html#poison%20spray_xphb) | +7 | 2d12 Poison | V, S |
+| Unarmed Strike | +8 | 5 Bludgeoning |  |
 
 </div>
 
@@ -121,20 +121,23 @@
 
 ### [Fighter](https://5e.tools/classes.html#fighter_xphb)
 
-- **Fighting Style: [Interception](https://5e.tools/feats.html#interception_xphb).** *(Reaction)* Egy 5 ft-en belüli társat ért találat sebzését 1d10+3-mal csökkenti (pajzs vagy fegyver kell).
-- **Second Wind.** *(3 / Long Rest (Short Resten +1) · Bonus Action)* 1d10+8 HP.
+- **Fighting Style: [Interception](https://5e.tools/feats.html#interception_xphb).** *(Reaction)* Egy 5 ft-en belüli társat ért találat sebzését 1d10+4-gyel csökkenti (pajzs vagy fegyver kell).
+- **Second Wind.** *(4 / Long Rest (Short Resten +1) · Bonus Action)* 1d10+10 HP.
 - **Tactical Mind.** Elrontott ability checknél Second Wind helyett +1d10 a checkre.
 - **Tactical Shift.** Second Wind után 15 ft. mozgás Opportunity Attack nélkül.
 - **Action Surge.** *(1 / Short Rest)* Egy extra action (nem Magic).
-- **Weapon Mastery.** [Club](https://5e.tools/items.html#club_xphb) (Slow), [Morningstar](https://5e.tools/items.html#morningstar_xphb) (Sap), [Scimitar](https://5e.tools/items.html#scimitar_xphb) (Nick), [Battleaxe](https://5e.tools/items.html#battleaxe_xphb) (Topple).
+- **Weapon Mastery.** [Club](https://5e.tools/items.html#club_xphb) (Slow), [Morningstar](https://5e.tools/items.html#morningstar_xphb) (Sap), [Scimitar](https://5e.tools/items.html#scimitar_xphb) (Nick), [Battleaxe](https://5e.tools/items.html#battleaxe_xphb) (Topple), az 5. fegyver *(még választásra vár)*.
 - **Extra Attack.** Két támadás az Attack actionnel.
+- **Indomitable.** *(1 / Long Rest)* Elrontott mentő újradobása +10-zel (Fighter szint); az új dobás számít.
+- **Tactical Master.** Mastery-s fegyveres támadásnál a mastery helyett Push, Sap vagy Slow is választható.
 
 ### [Battle Master](https://5e.tools/classes.html#fighter_xphb,state:sub_battle%20master_xphb=b1)
 
-- **Combat Superiority.** *(5d8 Superiority Dice / Short Rest)* Manőverek mentő DC-je 15 (8 + STR + PB).
-- **Maneuvers.** [Bait and Switch](https://5e.tools/optionalfeatures.html#bait%20and%20switch_xphb), [Disarming Attack](https://5e.tools/optionalfeatures.html#disarming%20attack_xphb), [Maneuvering Attack](https://5e.tools/optionalfeatures.html#maneuvering%20attack_xphb), [Tactical Assessment](https://5e.tools/optionalfeatures.html#tactical%20assessment_xphb), [Trip Attack](https://5e.tools/optionalfeatures.html#trip%20attack_xphb).
+- **Combat Superiority.** *(5d10 Superiority Dice / Short Rest)* Manőverek mentő DC-je 16 (8 + STR + PB).
+- **Maneuvers.** [Bait and Switch](https://5e.tools/optionalfeatures.html#bait%20and%20switch_xphb), [Disarming Attack](https://5e.tools/optionalfeatures.html#disarming%20attack_xphb), [Maneuvering Attack](https://5e.tools/optionalfeatures.html#maneuvering%20attack_xphb), [Tactical Assessment](https://5e.tools/optionalfeatures.html#tactical%20assessment_xphb), [Trip Attack](https://5e.tools/optionalfeatures.html#trip%20attack_xphb); a 10. szinten két új (és egy régi cserélhető) *(még választásra vár)*.
 - **Student of War.** [Leatherworker's Tools](https://5e.tools/items.html#leatherworker%27s%20tools_xphb) és egy fighter skill.
 - **Know Your Enemy.** *(1 / Long Rest (vagy 1 Superiority Die) · Bonus Action)* Egy 30 ft-en belüli lény immunitásai, resistance-ei és vulnerability-jei.
+- **Improved Combat Superiority.** A Superiority Die d10.
 
 ### Species: [Tiefling](https://5e.tools/races.html#tiefling_xphb) (Abyssal)
 
@@ -144,7 +147,7 @@
 
 ### Feats
 
-- **[Alert](https://5e.tools/feats.html#alert_xphb).** +3 kezdeményezés (PB), kezdeményezés-csere egy társsal.
+- **[Alert](https://5e.tools/feats.html#alert_xphb).** +4 kezdeményezés (PB), kezdeményezés-csere egy társsal.
 - **[Sentinel](https://5e.tools/feats.html#sentinel_xphb).** *(Reaction)* Opportunity Attack a Disengage-elő vagy társat támadó szomszédra; találatnál a speedje 0.
 - **[Observant](https://5e.tools/feats.html#observant_xphb).** Expertise: Investigation; Search Bonus Actionnel (Quick Search).
 - **[Ability Score Improvement](https://5e.tools/feats.html#ability%20score%20improvement_xphb).** (Guard háttér: +2/+1)
