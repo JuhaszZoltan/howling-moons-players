@@ -12,6 +12,7 @@
   --hm-danger: #F08C75;
   --hm-border: #2C395E;
   --hm-handout-bg: #1E1B16;
+  --hm-larry: #4FD49A;
   --hm-handout-text: #EDE4D3;
   --hm-handout-border: #9E7B43;
   --hm-handout-note: #A8977C;
@@ -47,6 +48,7 @@
   --hm-danger: #A82C22;
   --hm-border: #CFC4AE;
   --hm-handout-bg: #EDE3CE;
+  --hm-larry: #0E7A4E;
   --hm-handout-text: #1A2238;
   --hm-handout-border: #B8A482;
   --hm-handout-note: #6E5F46;
@@ -740,3 +742,5 @@ body:has(.hm-beast-fig) .md-typeset h2 { clear: both; }
   -webkit-user-select: none; user-select: none;
   margin: 0.4em 0 1em;
 }
+/* Handout: Larry megjegyzései smaragdzölddel (Emp, 2026-12-13) */
+.md-typeset .hm-handout .hm-larry { color: var(--hm-larry); }

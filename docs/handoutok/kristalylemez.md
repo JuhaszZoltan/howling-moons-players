@@ -7,6 +7,7 @@
 ---
 
 „Na, lássuk. Hm. Szép kéz. Takarékos. Az ilyen ember a gyertyát is kétszer gyújtja meg, mielőtt egyszer égetné. Ismertem egy ilyet… vagy valakit, aki ismert egy ilyet. Mindegy. Olvasom.”
+{: .hm-larry }
 
 ---
 
@@ -15,6 +16,7 @@
 *Ez nem a visszahívás tudománya. Aki visszahívást keres, tegye le ezt a lemezt, és menjen tovább.* <span class="hm-note">[olvashatatlan rész]</span>
 
 „Látjátok? Rögtön az első sor. Ezt bárki elolvashatta volna, aki ezt a nyelvet érti. Senki sem érti. Na jó, én.”
+{: .hm-larry }
 
 *A lélek elmegy. Ami utána marad a testben és a holmijában, az nem a lélek, hanem a nyoma: a hangja, a szavai, az, ahogy nevetett, ahogy haragudott. Ezt hívjuk visszhangnak. A visszhang nem lát, nem tanul, és nem tud új dolgot mondani. Csak azt mondhatja el, amit egyszer már kimondott, és azt is úgy, ahogy annak idején.*
 
@@ -29,6 +31,7 @@
 *A kör a lemez hátoldalán. Erőt a körbe. Kevés erőtől a visszhang suttog, sok erőtől megszólal.* <span class="hm-note">[olvashatatlan rész]</span>
 
 „Itt van egy rajz a hátoldalon, öt csúcsú kör. Nem, nem tudom, kié volt. Szerintem rosszul is van rajzolva. Mindegy.”
+{: .hm-larry }
 
 ---
 
@@ -51,5 +54,6 @@
 ---
 
 „Hát ennyi. Ez nem feltámasztás, gyerekek. Ez egy nagyon szomorú zenélődoboz. Aki ezt feltámasztásnak adta el valakinek, az vagy nem tudott olvasni, vagy nagyon is jól tudott.”
+{: .hm-larry }
 
 </div>
