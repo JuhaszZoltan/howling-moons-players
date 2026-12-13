@@ -5,6 +5,6 @@ hide:
   - toc
 ---
 
-# Csillagtérkép
+# The Flow
 
 <p class="hm-soon">Wildspace és a bejárt szférák térképe. Hamarosan.</p>

@@ -16,15 +16,15 @@ hide:
 
 <p class="hm-now__label">Hol tartunk most</p>
 
-<p class="hm-now__when">1501 DR, Mirtul 12.</p>
+<p class="hm-now__when">1501 DR, Mirtul 13., hajnal.</p>
 
-<p class="hm-now__where"><span class="hm-now__sphere">Realmspace · Toril</span>Anauroch · Black Road · az illúzió-szikla alatti netheri romok</p>
+<p class="hm-now__where"><span class="hm-now__sphere">Realmspace · Toril</span>Anauroch · Black Road · a netheri romok fölött, a felszínen</p>
 
-A műhelytől északra eső teremben álltok, két töltött gömbbel: a varázslataitok és a Hit Dice-otok elfogytak, Niemeth ideje is fogy, és egy hosszú pihenő után dél felé, a műhelybe indultok.
+A romok mélyén az Éhség halott, az illithid elmenekült. A felszínen vagytok Whalide sejkkel, Hassannal és további hat kiszabadított bedinnel, Barattal, Harolddal és a félig önkívületben lévő Niemethtel, akinek legfeljebb tíz napja van. Larry veletek tart. Hassan meghívott benneteket a törzse táborába, ahol egy csillagokban jártas bölcs és gyógyítók várnak, és ti elindultok velük.
 
-<div class="hm-now__xp"><span class="hm-now__lvl">8. szint · 51 753 XP</span><span class="hm-now__next">a 9. szint megvan: a következő biztonságos helyen léptek</span><div class="hm-xpbar hm-xpbar--thin"><span class="hm-xp-harc" style="width:6.43%"></span><span class="hm-xp-quest" style="width:3.57%"></span><span class="hm-xp-quest" style="width:7.14%"></span><span class="hm-xp-skill" style="width:7.14%"></span><span class="hm-xp-skill" style="width:3.57%"></span><span class="hm-xp-skill" style="width:3.57%"></span><span class="hm-xp-quest" style="width:7.14%"></span><span class="hm-xp-harc" style="width:23.00%"></span><span class="hm-xp-quest" style="width:3.57%"></span><span class="hm-xp-skill" style="width:12.14%"></span><span class="hm-xp-skill" style="width:3.57%"></span><span class="hm-xp-harc" style="width:11.43%"></span><span class="hm-xp-quest" style="width:3.57%"></span><span class="hm-xp-harc" style="width:4.14%"></span></div></div>
+<div class="hm-now__xp"><span class="hm-now__lvl">8. szint · 64 415 XP</span><span class="hm-now__next">a 9. és a 10. szint is megvan: a következő biztonságos helyen egyszerre két szintet léptek</span><div class="hm-xpbar hm-xpbar--thin"><span class="hm-xp-harc" style="width:3.00%"></span><span class="hm-xp-quest" style="width:1.67%"></span><span class="hm-xp-quest" style="width:3.33%"></span><span class="hm-xp-skill" style="width:3.33%"></span><span class="hm-xp-skill" style="width:1.67%"></span><span class="hm-xp-skill" style="width:1.67%"></span><span class="hm-xp-quest" style="width:3.33%"></span><span class="hm-xp-harc" style="width:10.73%"></span><span class="hm-xp-quest" style="width:1.67%"></span><span class="hm-xp-skill" style="width:5.67%"></span><span class="hm-xp-skill" style="width:1.67%"></span><span class="hm-xp-harc" style="width:5.33%"></span><span class="hm-xp-quest" style="width:1.67%"></span><span class="hm-xp-harc" style="width:2.11%"></span><span class="hm-xp-quest" style="width:3.33%"></span><span class="hm-xp-skill" style="width:5.67%"></span><span class="hm-xp-quest" style="width:1.67%"></span><span class="hm-xp-skill" style="width:1.67%"></span><span class="hm-xp-harc" style="width:8.33%"></span><span class="hm-xp-quest" style="width:7.00%"></span><span class="hm-xp-quest" style="width:3.33%"></span><span class="hm-xp-skill" style="width:1.67%"></span><span class="hm-xp-quest" style="width:1.67%"></span><span class="hm-xp-harc" style="width:5.40%"></span><span class="hm-xp-harc" style="width:6.47%"></span><span class="hm-xp-skill" style="width:1.67%"></span><span class="hm-xp-quest" style="width:1.67%"></span><span class="hm-xp-quest hm-xp-adv" style="width:3.33%"></span><span class="hm-xp-quest hm-xp-adv" style="width:0.28%"></span></div></div>
 
-[Tovább a 5. sessionhöz →](naplo/kampanynaplo.md#5-session){ .md-button }
+[Tovább a 6. sessionhöz →](naplo/kampanynaplo.md#6-session){ .md-button }
 
 </div>
 

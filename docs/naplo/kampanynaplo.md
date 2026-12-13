@@ -15,9 +15,9 @@ hide:
 ## A csapat állása {#a-csapat-allasa}
 
 <div class="hm-xp-status">
-<div class="hm-xp-top"><span class="hm-xp-lvl">8. szint</span><span class="hm-xp-total">51 753<small>XP</small></span><span class="hm-xp-note">közös: mindenkinek ugyanannyi, akkor is, ha nem volt ott az ülésen</span></div>
-<div class="hm-xp-frame"><div class="hm-xpbar"><span class="hm-xp-harc" style="width:6.43%"></span><span class="hm-xp-quest" style="width:3.57%"></span><span class="hm-xp-quest" style="width:7.14%"></span><span class="hm-xp-skill" style="width:7.14%"></span><span class="hm-xp-skill" style="width:3.57%"></span><span class="hm-xp-skill" style="width:3.57%"></span><span class="hm-xp-quest" style="width:7.14%"></span><span class="hm-xp-harc" style="width:23.00%"></span><span class="hm-xp-quest" style="width:3.57%"></span><span class="hm-xp-skill" style="width:12.14%"></span><span class="hm-xp-skill" style="width:3.57%"></span><span class="hm-xp-harc" style="width:11.43%"></span><span class="hm-xp-quest" style="width:3.57%"></span><span class="hm-xp-harc" style="width:4.14%"></span></div><div class="hm-xp-lbl"><span><svg class="hm-lantern" width="12" height="16" viewBox="0 0 18 22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 3h6M9 1v2"/><path d="M4 6h10l-1 2v8l1 2H4l1-2V8z"/><path d="M9 10.5c1.2 1 1.2 2.6 0 3.6-1.2-1-1.2-2.6 0-3.6z" fill="currentColor"/></svg>A 9. szint megvan: a következő biztonságos helyen léptek</span><span>14 000 / 14 000</span></div></div><div class="hm-xp-over"><div class="hm-xpbar hm-xpbar--thin"><span class="hm-xp-harc" style="width:0.33%"></span><span class="hm-xp-quest" style="width:6.25%"></span><span class="hm-xp-skill" style="width:10.62%"></span><span class="hm-xp-quest" style="width:3.12%"></span><span class="hm-xp-skill" style="width:3.12%"></span></div><div class="hm-xp-lbl"><span>9 → 10. szint (már gyűlik)</span><span>3 753 / 16 000</span></div></div>
-<div class="hm-xp-legend"><span><i class="hm-xp-harc"></i>combat</span><span><i class="hm-xp-skill"></i>skill</span><span><i class="hm-xp-quest"></i>quest</span></div>
+<div class="hm-xp-top"><span class="hm-xp-lvl">8. szint</span><span class="hm-xp-total">64 415<small>XP</small></span><span class="hm-xp-note">közös: mindenkinek ugyanannyi, akkor is, ha nem volt ott az ülésen</span></div>
+<div class="hm-xp-frame"><div class="hm-xpbar"><span class="hm-xp-harc" style="width:3.00%"></span><span class="hm-xp-quest" style="width:1.67%"></span><span class="hm-xp-quest" style="width:3.33%"></span><span class="hm-xp-skill" style="width:3.33%"></span><span class="hm-xp-skill" style="width:1.67%"></span><span class="hm-xp-skill" style="width:1.67%"></span><span class="hm-xp-quest" style="width:3.33%"></span><span class="hm-xp-harc" style="width:10.73%"></span><span class="hm-xp-quest" style="width:1.67%"></span><span class="hm-xp-skill" style="width:5.67%"></span><span class="hm-xp-skill" style="width:1.67%"></span><span class="hm-xp-harc" style="width:5.33%"></span><span class="hm-xp-quest" style="width:1.67%"></span><span class="hm-xp-harc" style="width:2.11%"></span><span class="hm-xp-quest" style="width:3.33%"></span><span class="hm-xp-skill" style="width:5.67%"></span><span class="hm-xp-quest" style="width:1.67%"></span><span class="hm-xp-skill" style="width:1.67%"></span><span class="hm-xp-harc" style="width:8.33%"></span><span class="hm-xp-quest" style="width:7.00%"></span><span class="hm-xp-quest" style="width:3.33%"></span><span class="hm-xp-skill" style="width:1.67%"></span><span class="hm-xp-quest" style="width:1.67%"></span><span class="hm-xp-harc" style="width:5.40%"></span><span class="hm-xp-harc" style="width:6.47%"></span><span class="hm-xp-skill" style="width:1.67%"></span><span class="hm-xp-quest" style="width:1.67%"></span><span class="hm-xp-quest hm-xp-adv" style="width:3.33%"></span><span class="hm-xp-quest hm-xp-adv" style="width:0.28%"></span></div><div class="hm-xp-lbl"><span><svg class="hm-lantern" width="12" height="16" viewBox="0 0 18 22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 3h6M9 1v2"/><path d="M4 6h10l-1 2v8l1 2H4l1-2V8z"/><path d="M9 10.5c1.2 1 1.2 2.6 0 3.6-1.2-1-1.2-2.6 0-3.6z" fill="currentColor"/></svg>A 9. és a 10. szint is megvan: a következő biztonságos helyen egyszerre két szintet léptek</span><span>30 000 / 30 000</span></div></div><div class="hm-xp-over"><div class="hm-xpbar hm-xpbar--thin"><span class="hm-xp-quest hm-xp-adv" style="width:1.98%"></span></div><div class="hm-xp-lbl"><span>10 → 11. szint (már gyűlik)</span><span>415 / 21 000</span></div></div>
+<div class="hm-xp-legend"><span><i class="hm-xp-harc"></i>combat</span><span><i class="hm-xp-skill"></i>skill</span><span><i class="hm-xp-quest"></i>quest</span><span><i class="hm-xp-quest hm-xp-adv"></i>megelőlegezve</span></div>
 <p class="hm-xp-pol">Szintet lépni csak biztonságos helyen lehet; ami addig összegyűlik, nem vész el.</p>
 </div>
 
@@ -217,7 +217,7 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 </details>
 
-<details class="hm-session" open markdown>
+<details class="hm-session" markdown>
 <summary markdown="block">
 
 ## 5. session <span class="hm-session-date">(2026. 11. 28.)</span> {#5-session}
@@ -295,6 +295,86 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 - A tervetek: hosszú pihenő, aztán dél felé, a műhelybe. A két gömböt „gránátnak” tartogatjátok.
 
 <div class="hm-xp-block" id="5-session-tapasztalat"><p class="hm-xp-title">Tapasztalat <span class="hm-xp-sum">+8 633 XP</span></p><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Leszerelitek az előcsarnok gömbjeit, és leomlik az erőtér</span><span class="hm-xp-n">1 700</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Tárgyaltok Tarikkal, és megtudjátok, hol van Niemeth</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--harc">COMBAT</span><span class="hm-xp-text">Legyőzitek Tarikot és az őrszemeit</span><span class="hm-xp-n">1 600</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Megszerzitek Tarik naplóját</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--harc">COMBAT</span><span class="hm-xp-text">Legyőzitek az umber hulkot a fenevad barlangjában</span><span class="hm-xp-n">633</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Kimentitek a foglyokat</span><span class="hm-xp-n">1 000</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Leszerelitek a két belső gömböt</span><span class="hm-xp-n">1 700</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Lefordítjátok az ó-netheri lapokat</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Átláttok a hamis hangon, amely el akar téríteni benneteket</span><span class="hm-xp-n">500</span></div><div class="hm-xp-foot"><span>A csapat ezzel együtt</span><b>51 753 XP</b></div></div>
+
+
+</details>
+
+<details class="hm-session" open markdown>
+<summary markdown="block">
+
+## 6. session <span class="hm-session-date">(2026. 12. 12.)</span> {#6-session}
+
+<p class="hm-session-sub"><span class="hm-session-ig">Mirtul 12–13.</span><span class="hm-session-teaser">Egy illithid, aki várt rátok, egy gólem, amelyet rossz kiejtéssel kell megszólítani, és az Éhség, amely mágiából él.</span></p>
+
+<span class="hm-xp-plus">+12 662 XP</span>
+<div class="hm-xp-sbar"><div class="hm-xp-frame"><div class="hm-xpbar"><span class="hm-xp-prev" style="width:59.18%"></span><span class="hm-xp-harc" style="width:8.33%"></span><span class="hm-xp-quest" style="width:7.00%"></span><span class="hm-xp-quest" style="width:3.33%"></span><span class="hm-xp-skill" style="width:1.67%"></span><span class="hm-xp-quest" style="width:1.67%"></span><span class="hm-xp-harc" style="width:5.40%"></span><span class="hm-xp-harc" style="width:6.47%"></span><span class="hm-xp-skill" style="width:1.67%"></span><span class="hm-xp-quest" style="width:1.67%"></span><span class="hm-xp-quest hm-xp-adv" style="width:3.33%"></span><span class="hm-xp-quest hm-xp-adv" style="width:0.28%"></span></div><div class="hm-xp-lbl"><span><svg class="hm-lantern" width="12" height="16" viewBox="0 0 18 22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 3h6M9 1v2"/><path d="M4 6h10l-1 2v8l1 2H4l1-2V8z"/><path d="M9 10.5c1.2 1 1.2 2.6 0 3.6-1.2-1-1.2-2.6 0-3.6z" fill="currentColor"/></svg>A 9. és a 10. szint is megvan: a következő biztonságos helyen egyszerre két szintet léptek</span><span>30 000 / 30 000</span></div></div><div class="hm-xp-over"><div class="hm-xpbar hm-xpbar--thin"><span class="hm-xp-quest hm-xp-adv" style="width:1.98%"></span></div><div class="hm-xp-lbl"><span>10 → 11. szint (már gyűlik)</span><span>415 / 21 000</span></div></div></div>
+
+</summary>
+
+### A Műhely
+
+<div class="hm-meta" markdown>
+
+**Időpont:** Mirtul 12., késő este, a hosszú pihenő után; a felszínre 13. hajnalban értek  
+**Helyszín:** az illúzió-szikla alatti netheri romok  
+**Kontextus:** kipihenten, két töltött gömbbel indultok dél felé, a műhelybe, ahol [Niemethet](../kanon/npc-jegyzet.md#niemeth) sejtitek.
+
+</div>
+
+**A csapda.** Ahogy kinyitjátok a műhely északi ajtaját, villám csap belétek: az illithid várt rátok. Közelebb lebeg, és pszichikus lökést zúdít az ajtóban tolongó csapatra. Egy páncélos bedin harcos a lárvákkal teli medencébe rúgja a megkötözött Niemethet, aztán egy társával az ajtóhoz rohan, hogy elállja az utatokat. [Fennit](../karakterek/fenni.md) nem sikerül megbénítani, átjut a vonalukon, de egy harcos őt is közelharcba szorítja.
+
+**A medence.** [Nero](../karakterek/nero.md) egy Shatterrel szétrobbantja a lárvatárolót. Niemeth is megsebesül, de túléli, és megkötözve sem fullad bele, az illithid pedig többé nem tudja a medencébe teleportálni az áldozatait.
+
+**A gömb.** A harcosok a semmiből bukkannak fel Nero és [Eligor](../karakterek/eligor.md) mellett, és csúnyán megsebzik őket. Ekkor Eligor behajítja az egyik gömböt. A robbanás az illithidet is eléri, az asztalán álló gömböt pedig darabokra zúzza. A harcosok megtorpannak: [Kaya](../karakterek/kaya.md) észreveszi, hogy a tekintetük már nem izzik, csak zavart. Félrelöki a vezérüket, aki nem is próbálja megállítani, és az illithidre ront.
+
+**[Larry](../kanon/npc-jegyzet.md#larry).** Nero gyógyitalt iszik, és ekkor végre előkerül Larry is.
+
+**Az illithid távozik.** Amikor Fenni, Kaya és [Kara](../karakterek/kara.md) már körbeállja, az illithid a menekülést választja. Előtte még megszólal Nero fejében: **„Látom, a ketrecbe zárt áruló suttogott neked… Hogy lelke van. Igen, van. És barátai is! Nem kell már sokat várni rá!”** Aztán egy fájdalmas villanással eltűnik.
+
+*Out of character: az illithid búcsúját csak Nero hallotta, a fejében.*
+
+**Niemeth.** Amikor eloldozzátok, félig önkívületben ringatózik, és ezt ismételgeti: „Nem. Nem. Nem. Nem akarom!”
+
+**A bedinek.** A három harcos él, de nem beszél commonul. Eligor szavak nélkül is megérteti velük, hogy nem ellenségek, és hogy tudja: nem a saját akaratukból harcoltak. Niemethet a karjában viszi fel, a bedineket pedig felkíséri az öreghez, [Haroldhoz](../kanon/npc-jegyzet.md#harold) és a többi kiszabadított fogolyhoz. Odafent [Barat](../kanon/npc-jegyzet.md#barat) is ott van, a fehér tigris, de Eligor nem áll meg kérdezősködni: még dolga van lent.
+
+**Amit a műhelyben találtok:**
+
+- Larry elmondja, hogy tökéletesen olvas ó-netheriül. A lapok szerint a [gólem](../kanon/bestiarium.md#stone-golem) eredetileg a [phaerimmek](../kanon/bestiarium.md#phaerimm) ellen védte a helyet, és a leírás azt is elmondja, hogyan lehet visszaállítani. Csakhogy ehhez éppen az a gömb kellett volna, amelyet felrobbantottatok.
+- Egy felboncolt githyanki teste. Fenni gyanúja beigazolódik: az illithid egy githyanki dragonrider harci emlékeit égette a bedin harcosokba, hogy jobban harcoljanak, mint a számára primitív sivatagi nomádok.
+- Az illithid jegyzetei, Deep Speech nyelven. Egyelőre senki sem tudja elolvasni őket.
+
+**Fenni elmond mindent.** Fenni jelentést tesz [Mirtnek](../kanon/npc-jegyzet.md#mirt): Niemethet elkapták, és átalakulóban van, elmondja, merre tartotok, és hogy baj van. Mirt azonnal erősítést ígér, de napokig is eltarthat, mire ideér, és Anaurochban egy mágiával hajtott hajónak is veszélyes repülni. Eligor szerint ez már kicsit sok: egy karaván kíséréséről volt szó, nem illithidekről, időzavarokról és phaerimmekről, és arról, hogy mindenki rátok vadászik. Tudni akarja, mire vállaltatok. Fenni elmond mindent, a kezdetektől a mai napig. Azt is, hogy gyanús neki, hogy a kazetta éppen egy [Hopannak](../kanon/npc-jegyzet.md#yger-von-rhandreh-es-hopan) címzett levelet köpött ki: őt ugyanis kifejezetten arra kérték, hogy a régi kalandozótársait keresse meg, és tőlük kérjen segítséget, ahelyett hogy több embert adtak volna mellé.
+
+### Az Őrző és az Éhség
+
+<div class="hm-meta" markdown>
+
+**Helyszín:** a lépcsős csarnok és a csigalépcső alatti kutatóterem
+
+</div>
+
+**Az Őrző.** A terv: valaki elvonja a [gólem](../kanon/bestiarium.md#stone-golem) figyelmét, [Eligor](../karakterek/eligor.md) pedig Dimension Doorral átjuttatja Karát a gólem mögé. [Kara](../karakterek/kara.md) szerint gömb nélkül is menni fog: csak annyi a dolga, hogy a jelszót ne helyesen, hanem rosszul, úgy mondja ki, ahogy le van írva. [Kaya](../karakterek/kaya.md) magára vonja a gólemet és a két [lángoló koponyát](../kanon/bestiarium.md#flameskull). [Larry](../kanon/npc-jegyzet.md#larry) hiába bizonygatja, hogy ismeri őket: a koponyák nem ismerik fel, és tűzzel támadnak. A gólem az egész csapatot lelassítja, csak Eligor és Kara ússza meg, és épp ez kell. Az ugrás sikerül, Kara a gólem mögé kerül… és ott jön rá, hogy nem tud ó-netheriül. Tudja, mit kell tennie, csak azt nem, hogyan kell kiejteni. A kolostorban azért tanult valamennyit a régi nyelvről, és Eligor biztatásával emlékszik a jelszóra és a tipikus hibákra is. Kimondja, és **a gólem megáll.** Közben a koponyák is felismerik Larryt, és ó-netheriül beszélgetni kezdenek vele.
+
+**Az Éhség.** Mialatt a többiek összeszedik magukat, Kara egyedül lemegy a csigalépcsőn. Odalent a [phaerimm](../kanon/bestiarium.md#phaerimm), az Éhség már várja: hallotta a csatazajt. Kara visszamenekül, de az Éhség utána jön. Egy erőfallal bezárja a gólemet, titeket pedig a lépcső alá szorít. Csak egy keskeny rés marad, és az Éhség oda áll, hogy [Nero](../karakterek/nero.md) húsát tépje. Sok sebet kap, de az erőfalat végig fenntartja. Több körön át reménytelennek tűnik, aztán az Éhség levedli a héját, és még gyorsabb, még dühödtebb lesz: villámot és fagyot is szór rátok. Közben a gólem termének kis világító kristályai mellől három apró phaerimm kel ki, de hamar elpusztulnak. Végül Eligor talál egy szöget, ahonnan bedobhatja a második gömböt. A robbanás megtöri az Éhség koncentrációját, az erőfal eltűnik, és a kiszabadult gólem azonnal rátámad. Az Éhség már elmenekülni sem tud: **meghal.**
+
+**A kutatóterem.** A laborban szanaszét heverő tekercsekről és tárgyakról kiderül, hogy a mágiájukat kiszívták: az Éhség nem kincset gyűjtött, hanem ezekből táplálkozott. Ami még használható, azt magatokhoz veszitek. Előkerül egy „feltámasztásról” szóló jegyzet is, ó-netheri nyelven: nem a phaerimm írta. Larry elolvassa, és kiderül, hogy nem feltámasztást ír le, hanem egy rituálét, amely csak egy halott emlékeit szólaltatja meg néhány percre. [Tarikot](../kanon/npc-jegyzet.md#tarik) tehát végig félrevezették, ahogy az elejétől sejtettétek.
+
+### A felszínen
+
+**[Hassan](../kanon/npc-jegyzet.md#hassan-al-murr).** Visszatértek a barlanghoz, ahol az öreg, Hassan már tolmácsolni tud. Elmondja, hogy rendkívül hálásak: élve hoztátok ki Whalide-ot, a sejket, a törzsük vezetőjét. Meghív benneteket a táborukba. Van egy csillagokban jártas bölcsük és vannak gyógyítóik, talán a barátotokon is tudnak segíteni, hiszen tudja, hogy a Csápos a csillagok közül jött. Röviden beszélgettek a bedinek szokásairól, és szóba kerül a vuerthyli ketrecbe zárt fiú is. Elfogadjátok a meghívást.
+
+**[Niemeth](../kanon/npc-jegyzet.md#niemeth).** Megvizsgáljátok: legfeljebb tíz napja van, mielőtt az átalakulás végbemegy. Addig kell segítséget találni.
+
+**Ahol tartotok:**
+
+- A romok véget értek: az Éhség halott, az illithid elmenekült.
+- A felszínen vagytok Hassannal, Whalide-dal és további hat kiszabadított bedinnel, [Barattal](../kanon/npc-jegyzet.md#barat), [Harolddal](../kanon/npc-jegyzet.md#harold) és Niemethtel. Mindenki él.
+- [Larry](../kanon/npc-jegyzet.md#larry) veletek van, [Nero](../karakterek/nero.md) táskájában.
+- Niemethnek legfeljebb tíz napja van.
+- [Mirt](../kanon/npc-jegyzet.md#mirt) erősítést küld, de napok kellenek, mire ideér.
+- A tervetek: a bedinekkel a táborukba mentek.
+
+<div class="hm-xp-block" id="6-session-tapasztalat"><p class="hm-xp-title">Tapasztalat <span class="hm-xp-sum">+12 662 XP</span></p><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--harc">COMBAT</span><span class="hm-xp-text">Legyőzitek a műhely urát és a harcosait</span><span class="hm-xp-n">2 500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Élve kimentitek Niemethet</span><span class="hm-xp-n">2 100</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Kiszabadítjátok a bedin harcosokat az irányítás alól, mindhárman élnek</span><span class="hm-xp-n">1 000</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Szavak nélkül megértetitek magatokat a bedinekkel</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">A felboncolt githyanki: beigazolódik Fenni gyanúja</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--harc">COMBAT</span><span class="hm-xp-text">Visszaállítjátok az Őrzőt, és lecsillapítjátok a lángoló koponyákat</span><span class="hm-xp-n">1 620</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--harc">COMBAT</span><span class="hm-xp-text">Legyőzitek az Éhséget és a fiókáit</span><span class="hm-xp-n">1 942</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Felmérítek Niemeth állapotát</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">A bedinek meghívnak a táborukba</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text"><span class="hm-xp-tag">megelőlegezve</span> Eléritek a Qahtan törzs táborát</span><span class="hm-xp-n">1 000</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text"><span class="hm-xp-tag">megelőlegezve</span> Élve visszajuttatjátok a törzshöz a bölcsét és a vezetőjét</span><span class="hm-xp-n">500</span></div><div class="hm-xp-foot"><span>A csapat ezzel együtt</span><b>64 415 XP</b></div></div>
 
 
 </details>

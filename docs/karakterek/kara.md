@@ -17,7 +17,7 @@
 | **Hit** | Gond |
 | **Alkat** | Nő, Medium (kor, magasság, súly: nincs megadva) |
 | **Külső** | nincs megadva |
-| **XP** | 51 753 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
+| **XP** | 64 415 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
 
 
 [Kara előtörténete →](kara-elotortenet.md){ .md-button .hm-backstory-btn }

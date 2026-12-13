@@ -5,6 +5,6 @@ hide:
   - toc
 ---
 
-# A hajó
+# The Wonderbringer
 
 <p class="hm-soon">A csapat hajójának oldala: adatlap, legénység, a hajó mint közös otthon és bázis. Hamarosan.</p>

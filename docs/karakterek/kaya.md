@@ -16,7 +16,7 @@
 | **Hit** | – |
 | **Alkat** | Nő, 30 éves, Medium (alacsony, a Medium alsó határán; magasság, súly: nincs megadva) |
 | **Külső** | nincs megadva |
-| **XP** | 51 753 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
+| **XP** | 64 415 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
 
 
 [Kaya előtörténete →](kaya-elotortenet.md){ .md-button .hm-backstory-btn }

@@ -77,8 +77,8 @@
   background: color-mix(in srgb, var(--md-primary-fg-color) 92%, transparent);
   border-bottom: 1px solid var(--hm-border);
 }
-/* a menüpontok kiskapitálissal (Emp, 2026-12-06) */
-.md-tabs__link { font-variant-caps: small-caps; letter-spacing: 0.04em; font-size: 0.8rem; }
+/* a menüpontok kiskapitálissal (Emp, 2026-12-06), nagy kezdőbetű nélkül (Emp, 2026-12-13) */
+.md-tabs__link { font-variant-caps: all-small-caps; letter-spacing: 0.04em; font-size: 0.8rem; }
 .md-header__topic:first-child, .md-header__title {
   font-family: "Cinzel", serif;
   font-weight: 700;
@@ -250,7 +250,7 @@
 }
 @media screen and (max-width: 22em) { .md-typeset .hm-tiles { grid-template-columns: 1fr; } }
 
-/* Még nem elérhető menüpontok (A hajó, Csillagtérkép): látszanak, de nem kattinthatók */
+/* Még nem elérhető menüpontok (The Wonderbringer, The Flow): látszanak, de nem kattinthatók, mellettük 🔜 (Emp, 2026-12-13) */
 .md-tabs__link[href$="hajo/"], .md-tabs__link[href$="csillagterkep/"],
 .md-nav__link[href$="hajo/"], .md-nav__link[href$="csillagterkep/"] {
   pointer-events: none;
@@ -259,14 +259,9 @@
 }
 .md-tabs__link[href$="hajo/"]::after, .md-tabs__link[href$="csillagterkep/"]::after,
 .md-nav__link[href$="hajo/"]::after, .md-nav__link[href$="csillagterkep/"]::after {
-  content: "hamarosan";
-  margin-left: 0.4em;
-  padding: 0 0.4em;
-  font-size: 0.6rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  border: 1px solid currentColor;
-  border-radius: 999px;
+  content: "🔜";
+  margin-left: 0.35em;
+  font-variant-caps: normal;
 }
 .md-typeset .hm-soon { color: var(--hm-text-2); font-style: italic; }
 
@@ -469,6 +464,9 @@
 .hm-xp-harc { background: var(--hm-danger); }
 .hm-xp-skill { background: var(--hm-primary); }
 .hm-xp-quest { background: var(--hm-accent); }
+/* megelőlegezett XP (Emp, 2026-12-13): a sávban sraffozott, a listában szaggatott keretes címke */
+.hm-xp-adv { background-image: repeating-linear-gradient(135deg, transparent 0 3px, color-mix(in srgb, var(--hm-surface) 55%, transparent) 3px 5px); }
+.md-typeset .hm-xp-tag { display: inline-block; font-family: Inter, sans-serif; font-size: 0.62rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--hm-accent); border: 1px dashed var(--hm-accent); border-radius: 4px; padding: 0 0.35rem; margin-right: 0.4rem; vertical-align: 1px; white-space: nowrap; }
 .md-typeset .hm-xp-lbl { display: flex; justify-content: space-between; gap: 0.8rem; font-size: 0.72rem; line-height: 1.4; color: var(--hm-text-2); margin-top: 0.35rem; font-family: Inter, sans-serif; font-weight: 400; letter-spacing: 0; }
 .md-typeset .hm-xp-lbl b { color: var(--hm-text); font-weight: 600; }
 .hm-xp-frame { border: 1.5px solid var(--hm-accent); border-radius: 8px; padding: 0.4rem 0.5rem 0.45rem; box-shadow: 0 0 14px var(--hm-glow); }

@@ -17,7 +17,7 @@
 | **Hit** | Nature |
 | **Alkat** | Nő, 30 éves, Small, 81 cm, 16 kg |
 | **Külső** | Bőr: világos · Szem: barna · Haj: barna, rövid |
-| **XP** | 51 753 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
+| **XP** | 64 415 (közös, lásd a [kampánynaplót](../naplo/kampanynaplo.md#a-csapat-allasa)) |
 
 
 [Fenni előtörténete →](fenni-elotortenet.md){ .md-button .hm-backstory-btn } [Fenni naplója →](../handoutok/fenni-naploja.md){ .md-button .hm-backstory-btn }
