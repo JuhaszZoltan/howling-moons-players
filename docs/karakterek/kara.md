@@ -190,6 +190,6 @@ A prepared és a mindig prepared spellek; a többi lent, összecsukva.
 
 **[Lightbringer](https://5e.tools/items.html#lightbringer_pabtso)** (Kara fegyvere, eredetileg a Lost Mine of Phandelverből): +1 mace, sunburst alakú, tömör sárgaréz fejjel; Lathander papjának készült. Viselője parancsára fáklyányi fényt ad, és amíg világít, Undead ellen +1d6 Radiant sebzést okoz.
 
-**Pénz:** 48 gp (a Foundry szerint, 2026-12-13)
+**Pénz:** 48 gp
 
 ---

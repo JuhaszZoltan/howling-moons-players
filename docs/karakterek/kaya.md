@@ -175,6 +175,6 @@
 
 **[Hellfire Halberd, +2](https://5e.tools/items.html#hellfire%20halberd_bgdia)**: infernális vasból kovácsolt, pokoltűz-erezetű halberd, 5 ft-en halvány fényt ad; az általa megölt humanoid lelke a Styxbe kerül, és lemure-ként születik újjá. **[Plate Armor of Etherealness](https://5e.tools/items.html#plate%20armor%20of%20etherealness_xdmg)**: Magic actionnel Etherealness, hajnalonként egyszer.
 
-**Pénz:** 16 gp (a Foundry szerint, 2026-12-13)
+**Pénz:** 16 gp
 
 ---

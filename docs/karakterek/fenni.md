@@ -183,7 +183,7 @@
 
 **Egyéb felszerelés:** [Backpack](https://5e.tools/items.html#backpack_xphb) · [Pouch](https://5e.tools/items.html#pouch_xphb) ×2 · [Quiver](https://5e.tools/items.html#quiver_xphb) · [Sprig of Mistletoe](https://5e.tools/items.html#sprig%20of%20mistletoe_xphb) · [Traveler's Clothes](https://5e.tools/items.html#traveler%27s%20clothes_xphb) · [Quarterstaff](https://5e.tools/items.html#quarterstaff_xphb) (a Bag of Holdingban) · [Longbow](https://5e.tools/items.html#longbow_xphb) · [Oil](https://5e.tools/items.html#oil_xphb) ×2 · [Rations](https://5e.tools/items.html#rations_xphb) ×10 · [Cartographer's Tools](https://5e.tools/items.html#cartographer%27s%20tools_xphb) · [Rope](https://5e.tools/items.html#rope_xphb) · [Bedroll](https://5e.tools/items.html#bedroll_xphb) · [Tinderbox](https://5e.tools/items.html#tinderbox_xphb) · [Torch](https://5e.tools/items.html#torch_xphb) ×10 · [Book](https://5e.tools/items.html#book_xphb) · [Waterskin](https://5e.tools/items.html#waterskin_xphb) · [Navigator's Tools](https://5e.tools/items.html#navigator%27s%20tools_xphb) · [Arrows](https://5e.tools/items.html#arrows%20%2820%29_xphb) ×18
 
-**Pénz:** 201 gp (a Foundry szerint, 2026-12-13)
+**Pénz:** 201 gp
 
 ---
 

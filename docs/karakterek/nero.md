@@ -164,7 +164,7 @@
 
 ## Felszerelés
 
-**Mágikus tárgyak:** [Wand of the War Mage, +1](https://5e.tools/items.html#%2B1%20wand%20of%20the%20war%20mage_xdmg) *(attuned)* · [Club of Warning](https://5e.tools/items.html#club%20of%20warning_xdmg) *(attuned)* · [Ring of Mind Shielding](https://5e.tools/items.html#ring%20of%20mind%20shielding_xdmg) (nincs hangolva)
+**Mágikus tárgyak:** [Wand of the War Mage, +1](https://5e.tools/items.html#%2B1%20wand%20of%20the%20war%20mage_xdmg) *(attuned)* · [Club of Warning](https://5e.tools/items.html#club%20of%20warning_xdmg) *(attuned)* · [Ring of Mind Shielding](https://5e.tools/items.html#ring%20of%20mind%20shielding_xdmg) *(attuned)*: a gondolatai nem olvashatók ki mágiával, és nem állapítható meg mágiával, hogy hazudik-e vagy milyen lény; telepatikusan csak az ő engedélyével lehet vele beszélni
 
 **Bájitalok és fogyóeszközök:** [Potion of Comprehension](https://5e.tools/items.html#potion%20of%20comprehension_xdmg) ×1 (az 5. ülésen egyet megivott az ó-netheri lapokhoz) · [Potion of Healing](https://5e.tools/items.html#potion%20of%20healing_xdmg) ×2
 
@@ -174,6 +174,6 @@ A Spear és a második Dagger a közös felszerelésben van.
 
 **Kincsek:** [Rhodochrosite](https://5e.tools/items.html#rhodochrosite_xdmg)
 
-**Pénz:** 74 gp (a Foundry szerint, 2026-12-13)
+**Pénz:** 74 gp
 
 ---

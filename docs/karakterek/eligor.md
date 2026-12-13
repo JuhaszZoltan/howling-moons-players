@@ -177,6 +177,6 @@
 
 **Különleges tárgyak:** Astral Navigation Shard · Crystal Plates (az illithid jegyzetei)
 
-**Pénz:** 60 gp (a Foundry szerint, 2026-12-13)
+**Pénz:** 60 gp
 
 ---
