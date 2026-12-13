@@ -149,6 +149,8 @@
 
 ## Varázslatok
 
+<div class="hm-slots"><span class="hm-slots__k">Spell slotok</span><span class="hm-slots__lvl"><b>I.</b><span class="hm-slots__pips" role="img" aria-label="1. szint: 4 slot" title="1. szint: 4 slot"><i></i><i></i><i></i><i></i></span></span><span class="hm-slots__lvl"><b>II.</b><span class="hm-slots__pips" role="img" aria-label="2. szint: 3 slot" title="2. szint: 3 slot"><i></i><i></i><i></i></span></span><span class="hm-slots__lvl"><b>III.</b><span class="hm-slots__pips" role="img" aria-label="3. szint: 3 slot" title="3. szint: 3 slot"><i></i><i></i><i></i></span></span><span class="hm-slots__lvl"><b>IV.</b><span class="hm-slots__pips" role="img" aria-label="4. szint: 3 slot" title="4. szint: 3 slot"><i></i><i></i><i></i></span></span><span class="hm-slots__lvl"><b>V.</b><span class="hm-slots__pips" role="img" aria-label="5. szint: 2 slot" title="5. szint: 2 slot"><i></i><i></i></span></span></div>
+
 ★ = mindig prepared · *dőlt* = nem a kaszt adja (a forrás zárójelben)
 
 - **Cantrips:** [True Strike](https://5e.tools/spells.html#true%20strike_xphb), [Thunderclap](https://5e.tools/spells.html#thunderclap_xphb), [Sorcerous Burst](https://5e.tools/spells.html#sorcerous%20burst_xphb), [Mind Sliver](https://5e.tools/spells.html#mind%20sliver_xphb), [Mage Hand](https://5e.tools/spells.html#mage%20hand_xphb), [Minor Illusion](https://5e.tools/spells.html#minor%20illusion_xphb), *[Thaumaturgy](https://5e.tools/spells.html#thaumaturgy_xphb)* (Magic Initiate (Cleric)), *[Spare the Dying](https://5e.tools/spells.html#spare%20the%20dying_xphb)* (Magic Initiate (Cleric))
@@ -157,8 +159,6 @@
 - **3rd level:** [Vampiric Touch](https://5e.tools/spells.html#vampiric%20touch_xphb), [Fireball](https://5e.tools/spells.html#fireball_xphb), [Lightning Bolt](https://5e.tools/spells.html#lightning%20bolt_xphb), [Major Image](https://5e.tools/spells.html#major%20image_xphb), ★ *[Hunger of Hadar](https://5e.tools/spells.html#hunger%20of%20hadar_xphb)* (Shadow Spells), ★ *[Nondetection](https://5e.tools/spells.html#nondetection_xphb)* (Shadow Spells)
 - **4th level:** ★ *[Greater Invisibility](https://5e.tools/spells.html#greater%20invisibility_xphb)* (Shadow Spells), ★ *[Phantasmal Killer](https://5e.tools/spells.html#phantasmal%20killer_xphb)* (Shadow Spells)
 - **5th level:** [Synaptic Static](https://5e.tools/spells.html#synaptic%20static_xphb), ★ *[Contagion](https://5e.tools/spells.html#contagion_xphb)* (Shadow Spells), ★ *[Creation](https://5e.tools/spells.html#creation_xphb)* (Shadow Spells)
-
-**Spell slotok:** 1. szint: 4, 2. szint: 3, 3. szint: 3, 4. szint: 3, 5. szint: 2
 
 ---
 

@@ -156,6 +156,8 @@
 
 A prepared és a mindig prepared spellek; a többi lent, összecsukva.
 
+<div class="hm-slots"><span class="hm-slots__k">Spell slotok</span><span class="hm-slots__lvl"><b>I.</b><span class="hm-slots__pips" role="img" aria-label="1. szint: 4 slot" title="1. szint: 4 slot"><i></i><i></i><i></i><i></i></span></span><span class="hm-slots__lvl"><b>II.</b><span class="hm-slots__pips" role="img" aria-label="2. szint: 3 slot" title="2. szint: 3 slot"><i></i><i></i><i></i></span></span><span class="hm-slots__lvl"><b>III.</b><span class="hm-slots__pips" role="img" aria-label="3. szint: 3 slot" title="3. szint: 3 slot"><i></i><i></i><i></i></span></span><span class="hm-slots__lvl"><b>IV.</b><span class="hm-slots__pips" role="img" aria-label="4. szint: 3 slot" title="4. szint: 3 slot"><i></i><i></i><i></i></span></span><span class="hm-slots__lvl"><b>V.</b><span class="hm-slots__pips" role="img" aria-label="5. szint: 2 slot" title="5. szint: 2 slot"><i></i><i></i></span></span></div>
+
 ★ = mindig prepared · *dőlt* = nem a kaszt adja (a forrás zárójelben)
 
 - **Cantrips:** [Guidance](https://5e.tools/spells.html#guidance_xphb), [Mending](https://5e.tools/spells.html#mending_xphb), [Sacred Flame](https://5e.tools/spells.html#sacred%20flame_xphb), [Spare the Dying](https://5e.tools/spells.html#spare%20the%20dying_xphb), [Thaumaturgy](https://5e.tools/spells.html#thaumaturgy_xphb)
@@ -175,8 +177,6 @@ A prepared és a mindig prepared spellek; a többi lent, összecsukva.
 - **5th level:** [Circle of Power](https://5e.tools/spells.html#circle%20of%20power_xphb), [Commune](https://5e.tools/spells.html#commune_xphb) (ritual), [Contagion](https://5e.tools/spells.html#contagion_xphb), [Dispel Evil and Good](https://5e.tools/spells.html#dispel%20evil%20and%20good_xphb), [Flame Strike](https://5e.tools/spells.html#flame%20strike_xphb), [Geas](https://5e.tools/spells.html#geas_xphb), [Greater Restoration](https://5e.tools/spells.html#greater%20restoration_xphb), [Hallow](https://5e.tools/spells.html#hallow_xphb), [Insect Plague](https://5e.tools/spells.html#insect%20plague_xphb), [Legend Lore](https://5e.tools/spells.html#legend%20lore_xphb), [Mass Cure Wounds](https://5e.tools/spells.html#mass%20cure%20wounds_xphb), [Planar Binding](https://5e.tools/spells.html#planar%20binding_xphb), [Raise Dead](https://5e.tools/spells.html#raise%20dead_xphb), [Scrying](https://5e.tools/spells.html#scrying_xphb), [Summon Celestial](https://5e.tools/spells.html#summon%20celestial_xphb)
 
 </details>
-
-**Spell slotok:** 1. szint: 4, 2. szint: 3, 3. szint: 3, 4. szint: 3, 5. szint: 2
 
 ---
 

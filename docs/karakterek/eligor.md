@@ -154,6 +154,8 @@
 
 ## Varázslatok
 
+<div class="hm-slots"><span class="hm-slots__k">Spell slotok</span><span class="hm-slots__lvl"><b>I.</b><span class="hm-slots__pips" role="img" aria-label="1. szint: 4 slot" title="1. szint: 4 slot"><i></i><i></i><i></i><i></i></span></span><span class="hm-slots__lvl"><b>II.</b><span class="hm-slots__pips" role="img" aria-label="2. szint: 3 slot" title="2. szint: 3 slot"><i></i><i></i><i></i></span></span><span class="hm-slots__lvl"><b>III.</b><span class="hm-slots__pips" role="img" aria-label="3. szint: 3 slot" title="3. szint: 3 slot"><i></i><i></i><i></i></span></span><span class="hm-slots__lvl"><b>IV.</b><span class="hm-slots__pips" role="img" aria-label="4. szint: 3 slot" title="4. szint: 3 slot"><i></i><i></i><i></i></span></span><span class="hm-slots__lvl"><b>V.</b><span class="hm-slots__pips" role="img" aria-label="5. szint: 2 slot" title="5. szint: 2 slot"><i></i><i></i></span></span></div>
+
 ★ = mindig prepared · *dőlt* = nem a kaszt adja (a forrás zárójelben)
 
 - **Cantrips:** [Vicious Mockery](https://5e.tools/spells.html#vicious%20mockery_xphb), [Blade Ward](https://5e.tools/spells.html#blade%20ward_xphb), [Minor Illusion](https://5e.tools/spells.html#minor%20illusion_xphb), [Message](https://5e.tools/spells.html#message_xphb), *[Fire Bolt](https://5e.tools/spells.html#fire%20bolt_xphb)* (Elven Lineage Spells)
@@ -162,8 +164,6 @@
 - **3rd level:** [Hypnotic Pattern](https://5e.tools/spells.html#hypnotic%20pattern_xphb), [Dispel Magic](https://5e.tools/spells.html#dispel%20magic_xphb), [Leomund's Tiny Hut](https://5e.tools/spells.html#leomund%27s%20tiny%20hut_xphb) (ritual), [Counterspell](https://5e.tools/spells.html#counterspell_xphb) (Magical Secrets), *[Protection from Energy](https://5e.tools/spells.html#protection%20from%20energy_xphb)* (Doss Lute, 1 charge), *[Fly](https://5e.tools/spells.html#fly_xphb)* (Doss Lute, 1 charge)
 - **4th level:** [Phantasmal Killer](https://5e.tools/spells.html#phantasmal%20killer_xphb), [Dimension Door](https://5e.tools/spells.html#dimension%20door_xphb)
 - **5th level:** [Yolande's Regal Presence](https://5e.tools/spells.html#yolande%27s%20regal%20presence_xphb), [Mass Cure Wounds](https://5e.tools/spells.html#mass%20cure%20wounds_xphb)
-
-**Spell slotok:** 1. szint: 4, 2. szint: 3, 3. szint: 3, 4. szint: 3, 5. szint: 2
 
 ---
 

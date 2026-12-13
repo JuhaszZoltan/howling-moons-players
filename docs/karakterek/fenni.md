@@ -156,6 +156,8 @@
 
 ## Varázslatok
 
+<div class="hm-slots"><span class="hm-slots__k">Spell slotok</span><span class="hm-slots__lvl"><b>I.</b><span class="hm-slots__pips" role="img" aria-label="1. szint: 4 slot" title="1. szint: 4 slot"><i></i><i></i><i></i><i></i></span></span><span class="hm-slots__lvl"><b>II.</b><span class="hm-slots__pips" role="img" aria-label="2. szint: 3 slot" title="2. szint: 3 slot"><i></i><i></i><i></i></span></span><span class="hm-slots__lvl"><b>III.</b><span class="hm-slots__pips" role="img" aria-label="3. szint: 2 slot" title="3. szint: 2 slot"><i></i><i></i></span></span></div>
+
 ★ = mindig prepared · *dőlt* = nem a kaszt adja (a forrás zárójelben)
 
 - **Cantrips:** *[Shillelagh](https://5e.tools/spells.html#shillelagh_xphb)* (Fighting Style), *[Starry Wisp](https://5e.tools/spells.html#starry%20wisp_xphb)* (Fighting Style)
@@ -170,8 +172,6 @@
 - **3rd level:** [Conjure Animals](https://5e.tools/spells.html#conjure%20animals_xphb), [Conjure Barrage](https://5e.tools/spells.html#conjure%20barrage_xphb), [Daylight](https://5e.tools/spells.html#daylight_xphb), [Dispel Magic](https://5e.tools/spells.html#dispel%20magic_xphb), [Elemental Weapon](https://5e.tools/spells.html#elemental%20weapon_xphb), [Lightning Arrow](https://5e.tools/spells.html#lightning%20arrow_xphb), [Meld into Stone](https://5e.tools/spells.html#meld%20into%20stone_xphb) (ritual), [Nondetection](https://5e.tools/spells.html#nondetection_xphb), [Plant Growth](https://5e.tools/spells.html#plant%20growth_xphb), [Protection from Energy](https://5e.tools/spells.html#protection%20from%20energy_xphb), [Speak with Plants](https://5e.tools/spells.html#speak%20with%20plants_xphb), [Water Breathing](https://5e.tools/spells.html#water%20breathing_xphb) (ritual), [Water Walk](https://5e.tools/spells.html#water%20walk_xphb) (ritual), [Wind Wall](https://5e.tools/spells.html#wind%20wall_xphb)
 
 </details>
-
-**Spell slotok:** 1. szint: 4, 2. szint: 3, 3. szint: 2
 
 ---
 
