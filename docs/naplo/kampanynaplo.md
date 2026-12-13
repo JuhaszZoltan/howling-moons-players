@@ -107,7 +107,7 @@ Egy suhanc fiú (látszólag shade és bedin keverék) vámdíjat kér a „kara
 
 **A kazetta átvizsgálása.** [Eucolon](../kanon/npc-jegyzet.md#eucolon), a helyőrség parancsnoka (transmuter varázsló; kopasz, alacsony, randa arcú, diplomatikus, de ellentmondást nem tűrő) egy társával követeli, hogy átvizsgálhassák a szállítmányt. A társa divination varázslatot próbál a kazettán, de a mágia visszapattan, és eszméletét veszti. Eucolon faggatózni kezd, de nem kap érdemi választ; megtiltja viszont, hogy a dobozt a katonák közelében tartsátok: éjszakára le kell vinnetek a tömlöcbe.
 
-**A tömlöc és az illithid.** A tömlöcben egy láncra vert illithid van. A börtönőr szerint a fején lévő szerkezet gátolja a pszionikus képességeit és az érzékelését; nem táplálkozik, de a szerkezet mágiája életben tartja. A börtönőr és Larry pletykáiból hallottatok egy **[Ailanthis](../kanon/npc-jegyzet.md#ailanthis)** nevű nekromantáról is: az enklávé varázslója, aki kísérletezik az illithiden, ezért nem engedi kivégezni. Vele nem találkoztatok. [Kara](../karakterek/kara.md) úgy gondolja, a szerkezet hibás, és meg tudná javítani; [Kaya](../karakterek/kaya.md) nem ért vele egyet. Nem jutottatok dűlőre, és végül nem tettetek semmit, hiszen nem a ti dolgotok.
+**A tömlöc és az [illithid](../kanon/bestiarium.md#mind-flayer).** A tömlöcben egy láncra vert illithid van. A börtönőr szerint a fején lévő szerkezet gátolja a pszionikus képességeit és az érzékelését; nem táplálkozik, de a szerkezet mágiája életben tartja. A börtönőr és Larry pletykáiból hallottatok egy **[Ailanthis](../kanon/npc-jegyzet.md#ailanthis)** nevű nekromantáról is: az enklávé varázslója, aki kísérletezik az illithiden, ezért nem engedi kivégezni. Vele nem találkoztatok. [Kara](../karakterek/kara.md) úgy gondolja, a szerkezet hibás, és meg tudná javítani; [Kaya](../karakterek/kaya.md) nem ért vele egyet. Nem jutottatok dűlőre, és végül nem tettetek semmit, hiszen nem a ti dolgotok.
 
 **[Fenni](../karakterek/fenni.md) látomása.** Amikor Fenni megpróbál kilépni a cellából, látomása támad: egy sötét helyen van, fátyolszerű valami takarja el az égen a csillagokat, és úgy érzi, egy másik bolygón lehet, nem Torilon. Fél, fuldoklik, majd egy hatalmas reccsenést hall, ami „visszarántja” a valóságba. A csapat megijed, és az illithidet okolja; többen nem hajlandók a tömlöcben tölteni az éjszakát a kazettával.
 
@@ -204,7 +204,7 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 **A [bábok](../kanon/bestiarium.md#bedin-thrallok-a-babok).** A bedinek nem a maguk erejéből harcoltak. Olyan sebekkel is küzdöttek tovább, amelyekbe bele kellett volna halniuk, és varázsoltak, pedig a bedin harcosok nem varázsolnak. A handzsárjaik markolatát kékes idegszálak hálózzák be, amelyek a testükbe fúródtak: valaki a hálózaton keresztül marionettként rángatta őket. Mind ugyanabból a törzsből valók.
 
-**[Fenni](../karakterek/fenni.md) felismerése.** Fenninek bevillan, honnan ismerős ez a harcmodor: **a githyanki kalózok harcolnak így.** A githyankik a mind flayerek ősi nemezisei: a népük évezredekig a rabszolgájuk volt, és a mai napig zsigerből gyűlölik és vadásszák egymást.
+**[Fenni](../karakterek/fenni.md) felismerése.** Fenninek bevillan, honnan ismerős ez a harcmodor: **a githyanki kalózok harcolnak így.** A githyankik a [mind flayerek](../kanon/bestiarium.md#mind-flayer) ősi nemezisei: a népük évezredekig a rabszolgájuk volt, és a mai napig zsigerből gyűlölik és vadásszák egymást.
 
 **Amit levontatok:**
 
@@ -239,9 +239,9 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 </div>
 
-**Az előcsarnok gömbjei.** Leszerelitek a két gömböt. [Kaya](../karakterek/kaya.md) közben rájön, hogy egy figyelő- és kommunikációs hálózat részei, amely pszionikus energiát is képes közvetíteni. Az egyik próba nem sikerül, de aki a gömbhöz ér, belehallgat a hálózat beszélgetésébe. [Eligor](../karakterek/eligor.md) ezt hallja: **„Az Éhség felfalná a jelet. Nem engedhetjük.”** A gömbökből spell slotokat nyertek vissza, és amikor mindkettő kimerül, az erőtér leomlik.
+**Az előcsarnok gömbjei.** Leszerelitek a két gömböt. [Kaya](../karakterek/kaya.md) közben rájön, hogy egy figyelő- és kommunikációs hálózat részei, amely pszionikus energiát is képes közvetíteni. Az egyik próba nem sikerül, de aki a gömbhöz ér, belehallgat a hálózat beszélgetésébe. [Eligor](../karakterek/eligor.md) ezt hallja: **„Az [Éhség](../kanon/npc-jegyzet.md#az-ehseg) felfalná a jelet. Nem engedhetjük.”** A gömbökből spell slotokat nyertek vissza, és amikor mindkettő kimerül, az erőtér leomlik.
 
-**[Tarik](../kanon/npc-jegyzet.md#tarik).** Az erőtér túloldaláról egy bedin nekromanta szólít meg benneteket: Tarik. Itt biztonságban beszélhettek, mondja, mert itt nincsenek szemek. Ebből azt is megértitek, hogy akik a szemeken át figyelnek, tudnak rólatok. Tarik szerint a „csápos” és a „féreg” nem a barátai, de csak ők tudják visszaadni neki a halott feleségét, [Samirát](../kanon/npc-jegyzet.md#samira), akinek a teste ott fekszik a pentagrammájában. Ha elhozzátok neki a táblát, amit keres, nem bánt benneteket, és segít. Elárulja, hogy Niemeth a műhelyben van; a barlangon nem enged át benneteket, és azt tanácsolja, kerüljétek el a [gólemet](../kanon/bestiarium.md#stone-golem) és a kőlépcsőt.
+**[Tarik](../kanon/npc-jegyzet.md#tarik).** Az erőtér túloldaláról egy bedin nekromanta szólít meg benneteket: Tarik. Itt biztonságban beszélhettek, mondja, mert itt nincsenek szemek. Ebből azt is megértitek, hogy akik a szemeken át figyelnek, tudnak rólatok. Tarik szerint a „[csápos](../kanon/npc-jegyzet.md#a-csapos)” és a „féreg” nem a barátai, de csak ők tudják visszaadni neki a halott feleségét, [Samirát](../kanon/npc-jegyzet.md#samira), akinek a teste ott fekszik a pentagrammájában. Ha elhozzátok neki a táblát, amit keres, nem bánt benneteket, és segít. Elárulja, hogy Niemeth a műhelyben van; a barlangon nem enged át benneteket, és azt tanácsolja, kerüljétek el a [gólemet](../kanon/bestiarium.md#stone-golem) és a kőlépcsőt.
 
 **[Nero](../karakterek/nero.md) vére.** Nero megvizsgálja a pentagrammát, és a körben megmozdul a vér. Tarik innentől csak vele foglalkozik: „A te véred… egy isten vére, akit ölni teremtettek. A féreg ígérete lehet hazugság, de a te véred nem. Egyetlen csepp a körbe, és Samira lélegezni fog.” Nero beleharap az ajkába, és a pentagrammába köp. Samira felemeli a fejét, kimondja Tarik nevét, aztán porrá omlik. Tarik: „Működik. Láttátok. Működik! Több kell. Csak egy kevéssel több!” Innen nincs tovább alku.
 
@@ -254,7 +254,7 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 **Amit levontatok:**
 
 - Sejteni kezditek, hogy valaki áll a szálak mögött.
-- Idelent ketten vannak, a „csápos” és a „féreg”, és nem ugyanazt akarják. Az elszólásaikból és a hálózat beszélgetéseiből úgy sejtitek, hogy egy illithid és egy [phaerimm](../kanon/bestiarium.md#phaerimm).
+- Idelent ketten vannak, a „csápos” és a „féreg”, és nem ugyanazt akarják. Az elszólásaikból és a hálózat beszélgetéseiből úgy sejtitek, hogy egy [illithid](../kanon/bestiarium.md#mind-flayer) és egy [phaerimm](../kanon/bestiarium.md#phaerimm).
 - A gömbök szemek.
 
 ### A fenevad barlangja
@@ -321,7 +321,7 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 </div>
 
-**A csapda.** Ahogy kinyitjátok a műhely északi ajtaját, villám csap belétek: az illithid várt rátok. Közelebb lebeg, és pszichikus lökést zúdít az ajtóban tolongó csapatra. Egy páncélos bedin harcos a lárvákkal teli medencébe rúgja a megkötözött Niemethet, aztán egy társával az ajtóhoz rohan, hogy elállja az utatokat. [Fennit](../karakterek/fenni.md) nem sikerül megbénítani, átjut a vonalukon, de egy harcos őt is közelharcba szorítja.
+**A csapda.** Ahogy kinyitjátok a műhely északi ajtaját, villám csap belétek: az [illithid](../kanon/bestiarium.md#mind-flayer) várt rátok. Közelebb lebeg, és pszichikus lökést zúdít az ajtóban tolongó csapatra. Egy páncélos bedin harcos a lárvákkal teli medencébe rúgja a megkötözött Niemethet, aztán egy társával az ajtóhoz rohan, hogy elállja az utatokat. [Fennit](../karakterek/fenni.md) nem sikerül megbénítani, átjut a vonalukon, de egy harcos őt is közelharcba szorítja.
 
 **A medence.** [Nero](../karakterek/nero.md) egy Shatterrel szétrobbantja a lárvatárolót. Niemeth is megsebesül, de túléli, és megkötözve sem fullad bele, az illithid pedig többé nem tudja a medencébe teleportálni az áldozatait.
 
@@ -355,19 +355,19 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 **Az Őrző.** A terv: valaki elvonja a [gólem](../kanon/bestiarium.md#stone-golem) figyelmét, [Eligor](../karakterek/eligor.md) pedig Dimension Doorral átjuttatja Karát a gólem mögé. [Kara](../karakterek/kara.md) szerint gömb nélkül is menni fog: csak annyi a dolga, hogy a jelszót ne helyesen, hanem rosszul, úgy mondja ki, ahogy le van írva. [Kaya](../karakterek/kaya.md) magára vonja a gólemet és a két [lángoló koponyát](../kanon/bestiarium.md#flameskull). [Larry](../kanon/npc-jegyzet.md#larry) hiába bizonygatja, hogy ismeri őket: a koponyák nem ismerik fel, és tűzzel támadnak. A gólem az egész csapatot lelassítja, csak Eligor és Kara ússza meg, és épp ez kell. Az ugrás sikerül, Kara a gólem mögé kerül… és ott jön rá, hogy nem tud ó-netheriül. Tudja, mit kell tennie, csak azt nem, hogyan kell kiejteni. A kolostorban azért tanult valamennyit a régi nyelvről, és Eligor biztatásával emlékszik a jelszóra és a tipikus hibákra is. Kimondja, és **a gólem megáll.** Közben a koponyák is felismerik Larryt, és ó-netheriül beszélgetni kezdenek vele.
 
-**Az Éhség.** Mialatt a többiek összeszedik magukat, Kara egyedül lemegy a csigalépcsőn. Odalent a [phaerimm](../kanon/bestiarium.md#phaerimm), az Éhség már várja: hallotta a csatazajt. Kara visszamenekül, de az Éhség utána jön. Egy erőfallal bezárja a gólemet, titeket pedig a lépcső alá szorít. Csak egy keskeny rés marad, és az Éhség oda áll, hogy [Nero](../karakterek/nero.md) húsát tépje. Sok sebet kap, de az erőfalat végig fenntartja. Több körön át reménytelennek tűnik, aztán az Éhség levedli a héját, és még gyorsabb, még dühödtebb lesz: villámot és fagyot is szór rátok. Közben a gólem termének kis világító kristályai mellől három apró phaerimm kel ki, de hamar elpusztulnak. Végül Eligor talál egy szöget, ahonnan bedobhatja a második gömböt. A robbanás megtöri az Éhség koncentrációját, az erőfal eltűnik, és a kiszabadult gólem azonnal rátámad. Az Éhség már elmenekülni sem tud: **meghal.**
+**Az [Éhség](../kanon/npc-jegyzet.md#az-ehseg).** Mialatt a többiek összeszedik magukat, Kara egyedül lemegy a csigalépcsőn. Odalent a [phaerimm](../kanon/bestiarium.md#phaerimm), az Éhség már várja: hallotta a csatazajt. Kara visszamenekül, de az Éhség utána jön. Egy erőfallal bezárja a gólemet, titeket pedig a lépcső alá szorít. Csak egy keskeny rés marad, és az Éhség oda áll, hogy [Nero](../karakterek/nero.md) húsát tépje. Sok sebet kap, de az erőfalat végig fenntartja. Több körön át reménytelennek tűnik, aztán az Éhség levedli a héját, és még gyorsabb, még dühödtebb lesz: villámot és fagyot is szór rátok. Közben a gólem termének kis világító kristályai mellől három apró phaerimm kel ki, de hamar elpusztulnak. Végül Eligor talál egy szöget, ahonnan bedobhatja a második gömböt. A robbanás megtöri az Éhség koncentrációját, az erőfal eltűnik, és a kiszabadult gólem azonnal rátámad. Az Éhség már elmenekülni sem tud: **meghal.**
 
 **A kutatóterem.** A laborban szanaszét heverő tekercsekről és tárgyakról kiderül, hogy a mágiájukat kiszívták: az Éhség nem kincset gyűjtött, hanem ezekből táplálkozott. Ami még használható, azt magatokhoz veszitek. Előkerül egy „feltámasztásról” szóló jegyzet is, ó-netheri nyelven: nem a phaerimm írta. Larry elolvassa, és kiderül, hogy nem feltámasztást ír le, hanem egy rituálét, amely csak egy halott emlékeit szólaltatja meg néhány percre. [Tarikot](../kanon/npc-jegyzet.md#tarik) tehát végig félrevezették, ahogy az elejétől sejtettétek.
 
 ### A felszínen
 
-**[Hassan](../kanon/npc-jegyzet.md#hassan-al-murr).** Visszatértek a barlanghoz, ahol az öreg, Hassan már tolmácsolni tud. Elmondja, hogy rendkívül hálásak: élve hoztátok ki Whalide-ot, a sejket, a törzsük vezetőjét. Meghív benneteket a táborukba. Van egy csillagokban jártas bölcsük és vannak gyógyítóik, talán a barátotokon is tudnak segíteni, hiszen tudja, hogy a Csápos a csillagok közül jött. Röviden beszélgettek a bedinek szokásairól, és szóba kerül a vuerthyli ketrecbe zárt fiú is. Elfogadjátok a meghívást.
+**[Hassan](../kanon/npc-jegyzet.md#hassan-al-murr).** Visszatértek a barlanghoz, ahol az öreg, Hassan már tolmácsolni tud. Elmondja, hogy rendkívül hálásak: élve hoztátok ki [Whalide](../kanon/npc-jegyzet.md#whalide)-ot, a sejket, a törzsük vezetőjét. Meghív benneteket a táborukba. Van egy csillagokban jártas bölcsük és vannak gyógyítóik, talán a barátotokon is tudnak segíteni, hiszen tudja, hogy a [Csápos](../kanon/npc-jegyzet.md#a-csapos) a csillagok közül jött. Röviden beszélgettek a bedinek szokásairól, és szóba kerül a vuerthyli ketrecbe zárt fiú is. Elfogadjátok a meghívást.
 
 **[Niemeth](../kanon/npc-jegyzet.md#niemeth).** Megvizsgáljátok: legfeljebb tíz napja van, mielőtt az átalakulás végbemegy. Addig kell segítséget találni.
 
 **Ahol tartotok:**
 
-- A romok véget értek: az Éhség halott, az illithid elmenekült.
+- A romok véget értek: az [Éhség](../kanon/npc-jegyzet.md#az-ehseg) halott, az [illithid](../kanon/bestiarium.md#mind-flayer) elmenekült.
 - A felszínen vagytok Hassannal, Whalide-dal és további hat kiszabadított bedinnel, [Barattal](../kanon/npc-jegyzet.md#barat), [Harolddal](../kanon/npc-jegyzet.md#harold) és Niemethtel. Mindenki él.
 - [Larry](../kanon/npc-jegyzet.md#larry) veletek van, [Nero](../karakterek/nero.md) táskájában.
 - Niemethnek legfeljebb tíz napja van.

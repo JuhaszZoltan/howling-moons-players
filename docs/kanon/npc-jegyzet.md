@@ -29,6 +29,7 @@ hide:
 - Teleportálni nem lehet, és bejegyzett hadihajón sem vihetitek, mert az Academy tele lehet kémekkel. Ezért visz egy kicsi, megbízható csapat, gyalogszerrel.
 - A kazetta nyolc éve porosodott az Academy raktárában. Senki sem tudja, mi van benne, és kulcsot sem sikerült hozzá csinálni.
 - A címzettet nem árulta el: „ha odaértek, keresni fognak benneteket”.
+- A 6. session végén [Fenni](../karakterek/fenni.md) jelentett neki: [Niemethet](npc-jegyzet.md#niemeth) elkapták, és átalakulóban van. Mirt azonnal erősítést ígért, de napokba telhet, mire ideér, és Anaurochban egy mágiával hajtott hajónak is veszélyes repülni.
 
 </div>
 
@@ -47,7 +48,7 @@ hide:
 
 - [Fennivel](../karakterek/fenni.md) és [Niemethtel](npc-jegyzet.md#niemeth) hónapok óta úton van.
 - Az 1. sessionben a csapattal együtt harcolt a [phaerimm](bestiarium.md#phaerimm) ellen.
-- Most fent vár a táborban a kazettával és a karaván felszerelésével, és vele vannak a romokból kimentett foglyok is.
+- A romok idején fent vigyázott a kazettára és a karaván felszerelésére, és nála vártak a kimentett foglyok is. Most a csapattal és a kiszabadított bedinekkel a Qahtan törzs táborába tart.
 
 </div>
 
@@ -57,7 +58,7 @@ hide:
 
 ### Niemeth
 
-<p class="hm-npc-status hm-npc-status--eltunt">eltűnt</p>
+<p class="hm-npc-status hm-npc-status--el">él</p>
 
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/npc/niemeth.webp" alt="Niemeth" loading="lazy"></figure>
 
@@ -66,7 +67,9 @@ hide:
 
 - **Shadow dancer.** Az árnyékok között lép egyik helyről a másikra, árnyékból idézett késekkel harcol, ismeri a Darkness varázslatot, és egy Mage Armorhoz hasonló árnyékpáncélt is használ. Ezt az 1. session harcában láttátok.
 - A [mágiaszívó piócák](bestiarium.md#spell-leech) láttán látványosan kiborult, de nem beszélt róla, és hogy miért, azt nem tudjátok.
-- Mirtul 12-én reggel egyedül ment félre, és elrabolták. [Tarik](npc-jegyzet.md#tarik) szerint a műhelyben van. Még ellenáll, de minden pihenővel fogy az ideje.
+- Mirtul 12-én reggel egyedül ment félre, és elrabolták.
+- A 6. sessionben a műhelyben, az [illithid](bestiarium.md#mind-flayer) foglyaként találtatok rá. A [bábok](bestiarium.md#bedin-thrallok-a-babok) vezére a lárvamedencébe rúgta, de túlélte. Amikor eloldoztátok, félig önkívületben ringatózott, és ezt ismételgette: „Nem. Nem. Nem. Nem akarom!”
+- Átalakulóban van: a vizsgálatotok szerint legfeljebb tíz napja van, addig kell segítséget találni.
 
 </div>
 
@@ -76,14 +79,15 @@ hide:
 
 ### Barat
 
-<p class="hm-npc-status hm-npc-status--eltunt">eltűnt</p>
+<p class="hm-npc-status hm-npc-status--el">él</p>
 
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/npc/barat.webp" alt="Barat" loading="lazy"></figure>
 
 
 **A hótigris.** Állítólag druida, de a nap huszonnégy órájában hótigris alakjában van. Kicsit „kattos”, de a hűsége [Mirt](npc-jegyzet.md#mirt) iránt megkérdőjelezhetetlen, és állítólag az Academy alapítása óta ott van.
 
-- Az 1. session előtt pár nappal „elment vadászni vagy felderíteni”, és azóta sem került elő.
+- Az 1. session előtt pár nappal „elment vadászni vagy felderíteni”, és sokáig nem került elő.
+- A 6. session végén ott volt a felszínen, [Haroldnál](npc-jegyzet.md#harold). [Eligor](../karakterek/eligor.md) látta, de nem állt meg kérdezősködni.
 
 </div>
 
@@ -142,12 +146,16 @@ hide:
 
 ### Larry
 
-<p class="hm-npc-status hm-npc-status--ismeretlen">ismeretlen</p>
+<p class="hm-npc-status hm-npc-status--el">él</p>
 
 <figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/XMM/Demilich.webp" alt="Larry" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <cite>Monster Manual (2025)</cite></figcaption></figure>
 
 
-**Vuerthyl.** Lebegő, kristályszemű koponya. Állandóan fecseg, roppant idegesítő, és semmi haszna. A netheri romok alatt találták, azóta a helyőrségen van; a zhentek már átnéznek rajta. A 3. session napján egész nap nem láttátok, de nem is hiányzott különösebben.
+**Vuerthyl.** Lebegő, zöld smaragdszemű koponya. Állandóan fecseg, és roppant idegesítő. A netheri romok alatt találták, azóta a helyőrségen volt; a zhentek már átnéztek rajta. A 3. session napján egész nap nem láttátok, de nem is hiányzott különösebben.
+
+- A 6. sessionben előkerült, és kiderült, hogy mégis van haszna: tökéletesen olvas és beszél ó-netheriül. Lefordította a [gólem](bestiarium.md#stone-golem) kézikönyvét és a kutatóterem „feltámasztó” jegyzetét.
+- A romok [lángoló koponyái](bestiarium.md#flameskull) végül felismerték, és régi ismerősként beszélgettek vele.
+- Most veletek tart, [Nero](../karakterek/nero.md) táskájában.
 
 </div>
 
@@ -177,12 +185,12 @@ hide:
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/vuerthyl-illithid.webp" alt="A Fogoly" loading="lazy"></figure>
 
 
-**A tömlöc rabja.** Láncra vert mind flayer. A börtönőr szerint a fején lévő szerkezet gátolja a pszionikus képességeit és az érzékelését; nem táplálkozik, de a szerkezet mágiája életben tartja. [Kara](../karakterek/kara.md) szerint a szerkezet hibás, és meg tudná javítani; [Kaya](../karakterek/kaya.md) nem értett vele egyet.
+**A tömlöc rabja.** Láncra vert [mind flayer](bestiarium.md#mind-flayer). A börtönőr szerint a fején lévő szerkezet gátolja a pszionikus képességeit és az érzékelését; nem táplálkozik, de a szerkezet mágiája életben tartja. [Kara](../karakterek/kara.md) szerint a szerkezet hibás, és meg tudná javítani; [Kaya](../karakterek/kaya.md) nem értett vele egyet.
 
 - Az éjszaka közepén mindenkit mély álomba küldött Nerón kívül, és Nerót telepatikusan megszólította. [Eligort](../karakterek/eligor.md) az elf származása megvédte az altatástól; észrevette, hogy valami nincs rendben, és megszakította a beszélgetést. [Nero](../karakterek/nero.md) nem osztott meg vele részleteket.
 - Az illithid azt mondta Nerónak, hogy „a Hatalmasnak lelke van és szabad akarata”, és amikor eljön az idő, ezt tartsa szem előtt. Azt is, hogy ő már nem része a hive mindnak, amely sok száz éve küldte Torilra, hogy előkészítsen valamit; ő inkább figyelmeztetni akarja Nerót.
 
-*Out of character: a beszélgetést mindannyian hallottátok, de a karakterek közül csak Nero tudja, mi hangzott el.*
+*Out of character: a beszélgetést mindannyian hallottátok, de a karakterek közül csak Nero tudja, mi hangzott el. A 6. sessionben a romok illithidje Nero fejében „ketrecbe zárt árulónak” nevezte, és megerősítette: a Hatalmasnak lelke van, „és barátai is”. Ezt is csak Nero hallotta.*
 
 </div>
 
@@ -212,7 +220,7 @@ hide:
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/caged-bedine.webp" alt="A ketrecbe zárt bedin" loading="lazy"></figure>
 
 
-**Vuerthyl, a keleti kapu.** Egy ketrecbe zárt bedin; állítólag kémkedett, ezért zárták be. Megitattátok, de nem ártottátok bele magatokat az ügybe.
+**Vuerthyl, a keleti kapu.** Egy ketrecbe zárt bedin; állítólag kémkedett, ezért zárták be. Megitattátok, de nem ártottátok bele magatokat az ügybe. A 6. session végén [Hassannal](npc-jegyzet.md#hassan-al-murr) is szóba került.
 
 </div>
 
@@ -229,10 +237,11 @@ hide:
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/npc/tarik.webp" alt="Tarik" loading="lazy"></figure>
 
 
-**Bedin nekromanta a romok alatt.** Az erőtér túloldaláról szólított meg benneteket. Azt mondta, ott biztonságban beszélhettek, mert ott nincsenek szemek. A „csápos” és a „féreg” nem a barátai, de csak ők tudják visszaadni neki a halott feleségét, [Samirát](npc-jegyzet.md#samira). Ha elhozzátok neki a táblát, amelyet keres, nem bánt benneteket, és segít.
+**Bedin nekromanta a romok alatt.** Az erőtér túloldaláról szólított meg benneteket. Azt mondta, ott biztonságban beszélhettek, mert ott nincsenek szemek. A „[csápos](npc-jegyzet.md#a-csapos)” és a „féreg” nem a barátai, de csak ők tudják visszaadni neki a halott feleségét, [Samirát](npc-jegyzet.md#samira). Ha elhozzátok neki a táblát, amelyet keres, nem bánt benneteket, és segít.
 
 - [Nero](../karakterek/nero.md) vérétől Samira egy pillanatra felemelte a fejét, kimondta Tarik nevét, aztán porrá omlott. Tarik több vért akart, és harc lett belőle.
 - **Tarik meghalt.** A naplója a csapatnál van (lásd: [Tarik naplója](../handoutok/tarik-naploja.md)). [Eligor](../karakterek/eligor.md) úgy érzi, amit a halott feleség a naplóban mond, az túl ideális: pont az, amit egy gyászoló hallani akarna.
+- A 6. sessionben [Larry](npc-jegyzet.md#larry) lefordította a kutatóterem „feltámasztó” jegyzetét: nem feltámasztást ír le, csak egy rituálét, amely egy halott emlékeit szólaltatja meg néhány percre. Tarikot végig félrevezették, ahogy az elejétől sejtettétek.
 
 </div>
 
@@ -255,14 +264,18 @@ hide:
 
 <div class="hm-npc" markdown>
 
-### A kimentett foglyok
+### A csápos
 
 <p class="hm-npc-status hm-npc-status--el">él</p>
 
-<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/rescued-prisoners.webp" alt="A kimentett foglyok" loading="lazy"></figure>
+<figure class="hm-beast-fig hm-beast-fig--placeholder" aria-hidden="true"><span class="hm-npc-ph"><svg viewBox="0 0 120 160" fill="currentColor"><path d="M60 22c-17 0-29 14-29 32 0 13 6 23 14 28-17 5-31 18-35 36-2 9 4 18 13 18h74c9 0 15-9 13-18-4-18-18-31-35-36 8-5 14-15 14-28 0-18-12-32-29-32z"/><text x="60" y="68" text-anchor="middle" class="hm-npc-ph__q">?</text></svg></span><figcaption>Portré hamarosan</figcaption></figure>
 
 
-**A fenevad barlangja.** Megkötözött bedinek a barlangban. Az [umber hulk](bestiarium.md#umber-hulk) egyiküket megölte; öten élték túl, köztük egy idős férfi. A létrához kísértétek őket, és azt mondtátok nekik, hogy [Harolddal](npc-jegyzet.md#harold) várjanak a táborban. Hálásak. Hogy miért voltak ott, azt nem kérdeztétek meg.
+**A romok [illithidje](bestiarium.md#mind-flayer).** [Tarik](npc-jegyzet.md#tarik) „csáposnak” nevezte. A gömbök voltak a szemei: a hálózatán át figyelt titeket, és a [bábokat](bestiarium.md#bedin-thrallok-a-babok) is ő rángatta. Amikor [Eligor](../karakterek/eligor.md) a műhely felé indult, egy hamis hang Garaele hangján próbálta eltéríteni.
+
+- A 6. sessionben a műhelyben várt rátok: készenléti villámmal és pszichikus lökéssel fogadott az ajtóban, és varázsolt is.
+- Amikor Eligor gömbje szétzúzta az asztali gömbjét, a bábjai felszabadultak. Mielőtt körbezártátok volna, egy fájdalmas villanással elmenekült.
+- A jegyzetei nálatok vannak, Deep Speech nyelven; még senki sem olvasta őket.
 
 </div>
 
@@ -270,14 +283,67 @@ hide:
 
 <div class="hm-npc" markdown>
 
-### A „csápos” és a „féreg”
+### Az Éhség
+
+<p class="hm-npc-status hm-npc-status--halott">halott</p>
+
+<figure class="hm-beast-fig hm-beast-fig--placeholder" aria-hidden="true"><span class="hm-npc-ph"><svg viewBox="0 0 120 160" fill="currentColor"><path d="M60 22c-17 0-29 14-29 32 0 13 6 23 14 28-17 5-31 18-35 36-2 9 4 18 13 18h74c9 0 15-9 13-18-4-18-18-31-35-36 8-5 14-15 14-28 0-18-12-32-29-32z"/><text x="60" y="68" text-anchor="middle" class="hm-npc-ph__q">?</text></svg></span><figcaption>Portré hamarosan</figcaption></figure>
+
+
+**A romok [phaerimmje](bestiarium.md#phaerimm).** [Tarik](npc-jegyzet.md#tarik) „féregnek” nevezte, a hálózat beszélgetéseiben „az Éhség” volt. A csigalépcső alatti kutatóteremben élt, és a kiszívott mágiájú tekercsekből és tárgyakból táplálkozott.
+
+- A 6. sessionben rátámadt Karára a lépcső alján, erőfallal zárta el a [gólemet](bestiarium.md#stone-golem), és titeket a lépcső alá szorított. Amikor vesztésre állt, levedlette a héját, és [fiókák](bestiarium.md#phaerimm-hatchling) keltek ki mellette.
+- [Eligor](../karakterek/eligor.md) második gömbje megtörte az erőfalat, a kiszabadult gólemmel együtt végeztetek vele.
+
+</div>
+
+---
+
+## A Qahtan törzs
+
+<div class="hm-npc" markdown>
+
+### Hassan al-Murr
 
 <p class="hm-npc-status hm-npc-status--el">él</p>
 
-<figure class="hm-beast-fig hm-beast-fig--placeholder" aria-hidden="true"><span class="hm-npc-ph"><svg viewBox="0 0 120 160" fill="currentColor"><path d="M60 22c-17 0-29 14-29 32 0 13 6 23 14 28-17 5-31 18-35 36-2 9 4 18 13 18h74c9 0 15-9 13-18-4-18-18-31-35-36 8-5 14-15 14-28 0-18-12-32-29-32z"/><text x="60" y="68" text-anchor="middle" class="hm-npc-ph__q">?</text></svg></span><figcaption>Még nem találkoztatok velük</figcaption></figure>
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/hassan.webp" alt="Hassan al-Murr" loading="lazy"></figure>
 
 
-**A romok urai, akiket még nem láttatok.** [Tarik](npc-jegyzet.md#tarik) így nevezte őket. A gömbök hálózatán át hallott beszélgetésekből és az elszólásokból úgy sejtitek, hogy a „csápos” egy illithid, a „féreg” (vagy „az Éhség”) pedig egy [phaerimm](bestiarium.md#phaerimm), és nem ugyanazt akarják. A gömbök a szemeik. Valaki közülük tud rólatok: „Á! Lát minket…” Amikor [Eligor](../karakterek/eligor.md) a műhely felé indult, egy hamis hang Garaele hangján próbálta eltéríteni.
+**A törzs öregje.** [Tarik naplójából](../handoutok/tarik-naploja.md) ismertétek a nevét: a törzs vezető alakja, akinek a szava a tűznél törvény. Amikor [Samira](npc-jegyzet.md#samira) meghalt, azt mondta, napnyugta előtt adják vissza a homoknak, ahogy szokás. Mindenki előtt kimondta: idegen varázslóhoz nem fordulnak, a holtakat nem háborgatják, a mágia a férget hívja. Amikor kiderült, hogy [Tarik](npc-jegyzet.md#tarik) a romok tiltott tekercseihez nyúlt, a törzs kitette a táborból. Tarik a [csáposnak](npc-jegyzet.md#a-csapos) elárulta, hol táborozik a törzs, és Hassant is elhurcolták.
+
+- Ő volt az idős férfi, akit a fenevad barlangjából kimentettetek.
+- A 6. session végén ő tolmácsolt: a törzs rendkívül hálás, hogy élve hoztátok ki a sejket, és meghívott benneteket a táborukba. Van egy csillagokban jártas bölcsük és vannak gyógyítóik, talán [Niemethen](npc-jegyzet.md#niemeth) is segíthetnek, hiszen tudja, hogy a Csápos a csillagok közül jött.
+
+</div>
+
+---
+
+<div class="hm-npc" markdown>
+
+### Whalide
+
+<p class="hm-npc-status hm-npc-status--el">él</p>
+
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/whalide.webp" alt="Whalide" loading="lazy"></figure>
+
+
+**A törzs sejkje.** Ő volt a [bábok](bestiarium.md#bedin-thrallok-a-babok) vezére a műhelyben, aki [Niemethet](npc-jegyzet.md#niemeth) a lárvamedencébe rúgta. Amikor az [illithid](bestiarium.md#mind-flayer) gömbje szétzúzódott, felszabadult: a tekintete már nem izzott, csak zavart volt. [Kaya](../karakterek/kaya.md) félrelökte, és nem állt az útjába. [Eligor](../karakterek/eligor.md) szavak nélkül is megértette vele, hogy nem vagytok ellenségek, és tudja, hogy nem a saját akaratából harcolt. Commonul nem beszél.
+
+</div>
+
+---
+
+<div class="hm-npc" markdown>
+
+### A kiszabadított bedinek
+
+<p class="hm-npc-status hm-npc-status--el">él</p>
+
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/rescued-prisoners.webp" alt="A kiszabadított bedinek" loading="lazy"></figure>
+
+
+**Hat bedin a romok alól.** Négyen a fenevad barlangjából (egy társukat az [umber hulk](bestiarium.md#umber-hulk) megölte), ketten a műhelyből, akiket az [illithid](bestiarium.md#mind-flayer) bábként harcoltatott. Commonul nem beszélnek. [Hassannal](npc-jegyzet.md#hassan-al-murr) és [Whalide](npc-jegyzet.md#whalide)-dal együtt hazatérnek a törzs táborába, és ti velük tartotok.
 
 </div>
 
@@ -294,25 +360,7 @@ hide:
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/ailanthis.webp" alt="Ailanthis" loading="lazy"></figure>
 
 
-**Csak hírből.** A börtönőr és [Larry](npc-jegyzet.md#larry) pletykái szerint nekromanta, az enklávé varázslója. Kísérleteket végez az illithiden, ezért nem engedi kivégezni. Nem találkoztatok vele.
-
-</div>
-
----
-
-<div class="hm-npc" markdown>
-
-### Hassan al-Murr
-
-<p class="hm-npc-status hm-npc-status--eltunt">eltűnt</p>
-
-<figure class="hm-beast-fig hm-beast-fig--placeholder" aria-hidden="true"><span class="hm-npc-ph"><svg viewBox="0 0 120 160" fill="currentColor"><path d="M60 22c-17 0-29 14-29 32 0 13 6 23 14 28-17 5-31 18-35 36-2 9 4 18 13 18h74c9 0 15-9 13-18-4-18-18-31-35-36 8-5 14-15 14-28 0-18-12-32-29-32z"/><text x="60" y="68" text-anchor="middle" class="hm-npc-ph__q">?</text></svg></span><figcaption>Csak hírből ismeritek</figcaption></figure>
-
-
-**Csak [Tarik naplójából](../handoutok/tarik-naploja.md).** A törzs vezető alakja, akinek a szava a tűznél törvény. Amikor [Samira](npc-jegyzet.md#samira) meghalt, azt mondta, napnyugta előtt adják vissza a homoknak, ahogy szokás. Mindenki előtt kimondta: idegen varázslóhoz nem fordulnak, a holtakat nem háborgatják, a mágia a férget hívja. [Tarik](npc-jegyzet.md#tarik) szerint mióta az eszét tudja, ugyanezt mondja.
-
-- Amikor kiderült, hogy Tarik a romok tiltott tekercseihez nyúlt, a törzs kitette a táborból.
-- Tarik a csáposnak elárulta, hol táborozik a törzs, és melyik éjjel. A napló szerint Hassan is azok között van, akiket elhurcoltak.
+**Csak hírből.** A börtönőr és [Larry](npc-jegyzet.md#larry) pletykái szerint nekromanta, az enklávé varázslója. Kísérleteket végez az [illithiden](bestiarium.md#mind-flayer), ezért nem engedi kivégezni. Nem találkoztatok vele.
 
 </div>
 
