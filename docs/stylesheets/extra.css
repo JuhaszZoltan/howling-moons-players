@@ -388,6 +388,7 @@
 
 /* Játékos karakterek: kártyák portréval, karakterenként az ikonkészlet színeivel (--pc-a kaszt, --pc-b faj) */
 .md-content__inner:has(.hm-pc-grid) { max-width: 72rem; }
+.md-content__inner:has(.hm-flow) { max-width: none; }  /* a The Flow térképe a teljes szélességet kapja */
 .md-typeset .hm-pc-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(14.5rem, 1fr));
