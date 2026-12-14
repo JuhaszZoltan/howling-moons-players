@@ -266,6 +266,13 @@
   font-variant-caps: normal;
 }
 .md-typeset .hm-soon { color: var(--hm-text-2); font-style: italic; }
+/* The Flow: elérhető, de még próbaváltozat, ezért 🚧 a menüpont mellett (Emp, 2026-12-14) */
+.md-tabs__link[href$="csillagterkep/"]::after,
+.md-nav__link[href$="csillagterkep/"]::after {
+  content: "🚧";
+  margin-left: 0.35em;
+  font-variant-caps: normal;
+}
 
 /* Utazási térkép */
 .hm-map {
