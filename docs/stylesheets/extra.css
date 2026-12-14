@@ -252,15 +252,15 @@
 }
 @media screen and (max-width: 22em) { .md-typeset .hm-tiles { grid-template-columns: 1fr; } }
 
-/* Még nem elérhető menüpontok (The Wonderbringer, The Flow): látszanak, de nem kattinthatók, mellettük 🔜 (Emp, 2026-12-13) */
-.md-tabs__link[href$="hajo/"], .md-tabs__link[href$="csillagterkep/"],
-.md-nav__link[href$="hajo/"], .md-nav__link[href$="csillagterkep/"] {
+/* Még nem elérhető menüpont (The Wonderbringer): látszik, de nem kattintható, mellette 🔜 (Emp, 2026-12-13; a The Flow 2026-12-14 óta elérhető) */
+.md-tabs__link[href$="hajo/"],
+.md-nav__link[href$="hajo/"] {
   pointer-events: none;
   cursor: default;
   opacity: 0.45;
 }
-.md-tabs__link[href$="hajo/"]::after, .md-tabs__link[href$="csillagterkep/"]::after,
-.md-nav__link[href$="hajo/"]::after, .md-nav__link[href$="csillagterkep/"]::after {
+.md-tabs__link[href$="hajo/"]::after,
+.md-nav__link[href$="hajo/"]::after {
   content: "🔜";
   margin-left: 0.35em;
   font-variant-caps: normal;
@@ -744,3 +744,29 @@ body:has(.hm-beast-fig) .md-typeset h2 { clear: both; }
 }
 /* Handout: Larry megjegyzései smaragdzölddel (Emp, 2026-12-13) */
 .md-typeset .hm-handout .hm-larry { color: var(--hm-larry); }
+
+/* The Flow: a phlogiston-térkép, kattintható szférákkal; a szféra saját térképe ugyanabban a keretben nyílik (2026-12-14) */
+.hm-flow {
+  position: relative; height: 78vh; min-height: 440px; overflow: hidden;
+  border: 1px solid var(--hm-border); border-radius: 8px; background: #140F0A;
+  z-index: 0; isolation: isolate;
+}
+@media screen and (max-width: 35em) { .hm-flow { height: 68vh; min-height: 360px; } }
+.hm-flow__map { position: absolute; inset: 0; }
+.hm-flow__map.leaflet-container { background: #140F0A; cursor: grab; }
+.hm-flow__chart { position: absolute; inset: 0; z-index: 1000; background: #060A15; }
+.hm-flow__chart[hidden] { display: none; }
+.hm-flow__chart .hm-flow__map.leaflet-container { background: #060A15; }
+.hm-flow__back {
+  position: absolute; top: 12px; right: 12px; z-index: 1100; cursor: pointer;
+  padding: 0.35em 0.9em; border-radius: 4px; border: 1px solid var(--hm-accent);
+  background: color-mix(in srgb, var(--hm-elevated) 92%, transparent); color: var(--hm-text);
+  font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 0.95rem;
+}
+.hm-flow__back:hover, .hm-flow__back:focus-visible { background: var(--hm-accent); color: var(--hm-bg); }
+.leaflet-interactive.hm-flow__sphere { cursor: pointer; }
+.leaflet-tooltip.hm-flow__tip {
+  background: var(--hm-elevated); color: var(--hm-text); border: 1px solid var(--hm-accent); border-radius: 4px;
+  font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 0.95rem; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+.leaflet-tooltip-top.hm-flow__tip::before { border-top-color: var(--hm-accent); }

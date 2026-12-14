@@ -50,9 +50,9 @@
   });
 })();
 
-/* A még nem elérhető menüpontok (A hajó, Csillagtérkép) billentyűzettel se legyenek elérhetők. */
+/* A még nem elérhető menüpont (The Wonderbringer) billentyűzettel se legyen elérhető. */
 (function () {
-  document.querySelectorAll('a[href$="hajo/"], a[href$="csillagterkep/"]').forEach(function (a) {
+  document.querySelectorAll('a[href$="hajo/"]').forEach(function (a) {
     if (!a.closest(".md-tabs, .md-nav")) return;
     a.setAttribute("tabindex", "-1");
     a.setAttribute("aria-disabled", "true");

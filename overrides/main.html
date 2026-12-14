@@ -1,5 +1,6 @@
 {% extends "base.html" %}
-{% set hm_map = page and page.url == "naplo/terkep/" %}
+{% set hm_flow = page and page.url == "csillagterkep/" %}
+{% set hm_map = page and page.url in ["naplo/terkep/", "csillagterkep/"] %}
 {% set hm_diary = page and page.url == "handoutok/fenni-naploja/" %}
 {% block extrahead %}
   <meta name="robots" content="noindex, nofollow">
@@ -21,4 +22,5 @@
   {% if hm_map %}<script src="{{ 'assets/leaflet/leaflet.js' | url }}"></script>{% endif %}
   {{ super() }}
   {% if hm_diary %}<script src="{{ 'javascripts/diary.js' | url }}"></script>{% endif %}
+  {% if hm_flow %}<script src="{{ 'javascripts/flow.js' | url }}"></script>{% endif %}
 {% endblock %}
