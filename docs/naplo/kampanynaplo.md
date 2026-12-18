@@ -113,7 +113,7 @@ Egy suhanc fiú (látszólag shade és bedin keverék) vámdíjat kér a „kara
 
 **[Fenni](../karakterek/fenni.md) látomása.** Amikor Fenni megpróbál kilépni a cellából, látomása támad: egy sötét helyen van, fátyolszerű valami takarja el az égen a csillagokat, és úgy érzi, egy másik bolygón lehet, nem Torilon. Fél, fuldoklik, majd egy hatalmas reccsenést hall, ami „visszarántja” a valóságba. A csapat megijed, és az illithidet okolja; többen nem hajlandók a tömlöcben tölteni az éjszakát a kazettával.
 
-**Az éjszaka.** Az éjszaka közepén az illithid mindenkit mély álomba küld Nerón kívül, és telepatikusan megszólítja. Figyelmezteti, hogy **„a Hatalmasnak lelke van és szabad akarata”**, és hangsúlyozza: amikor eljön az idő, és döntenie kell, ezt tartsa szem előtt. Kriptikusan arról is beszél, hogy ő már nem része a hive mindnak, de eredetileg az küldte Torilra, sok száz évvel ezelőtt, hogy előkészítsen valamit; ehelyett ő inkább figyelmeztetni szeretné Nerót.
+**Az éjszaka.** Az éjszaka közepén az illithid mindenkit mély álomba küld Nerón kívül, és telepatikusan megszólítja. Figyelmezteti, hogy **„a Hatalmasnak lelke van és szabad akarata”**, és hangsúlyozza: amikor eljön az idő, és döntenie kell, ezt tartsa szem előtt. Kriptikusan arról is beszél, hogy ő már nem része a hive mindnak, de eredetileg az küldte Torilra, közel kétezer évvel ezelőtt, hogy előkészítsen valamit; ehelyett ő inkább figyelmeztetni szeretné Nerót.
 
 Eligort elf származása megvédi a mágikus altatástól. Feltűnik neki, hogy valami nincs rendben, és megszakítja [Nero](../karakterek/nero.md) és az illithid „eszmecseréjét”. Nero nem oszt meg vele részleteket, csak elvonul. Az eset némi bizalmatlanságot szít kettőjük között.
 

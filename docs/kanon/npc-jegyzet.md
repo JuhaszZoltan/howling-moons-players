@@ -188,7 +188,7 @@ hide:
 **A tömlöc rabja.** Láncra vert [mind flayer](bestiarium.md#mind-flayer). A börtönőr szerint a fején lévő szerkezet gátolja a pszionikus képességeit és az érzékelését; nem táplálkozik, de a szerkezet mágiája életben tartja. [Kara](../karakterek/kara.md) szerint a szerkezet hibás, és meg tudná javítani; [Kaya](../karakterek/kaya.md) nem értett vele egyet.
 
 - Az éjszaka közepén mindenkit mély álomba küldött Nerón kívül, és Nerót telepatikusan megszólította. [Eligort](../karakterek/eligor.md) az elf származása megvédte az altatástól; észrevette, hogy valami nincs rendben, és megszakította a beszélgetést. [Nero](../karakterek/nero.md) nem osztott meg vele részleteket.
-- Az illithid azt mondta Nerónak, hogy „a Hatalmasnak lelke van és szabad akarata”, és amikor eljön az idő, ezt tartsa szem előtt. Azt is, hogy ő már nem része a hive mindnak, amely sok száz éve küldte Torilra, hogy előkészítsen valamit; ő inkább figyelmeztetni akarja Nerót.
+- Az illithid azt mondta Nerónak, hogy „a Hatalmasnak lelke van és szabad akarata”, és amikor eljön az idő, ezt tartsa szem előtt. Azt is, hogy ő már nem része a hive mindnak, amely közel kétezer éve küldte Torilra, hogy előkészítsen valamit; ő inkább figyelmeztetni akarja Nerót.
 
 *Out of character: a beszélgetést mindannyian hallottátok, de a karakterek közül csak Nero tudja, mi hangzott el. A 6. sessionben a romok illithidje Nero fejében „ketrecbe zárt árulónak” nevezte, és megerősítette: a Hatalmasnak lelke van, „és barátai is”. Ezt is csak Nero hallotta.*
 
