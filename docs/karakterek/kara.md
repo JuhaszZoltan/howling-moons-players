@@ -30,7 +30,7 @@
 <div class="hm-stat"><span class="hm-stat__k">Speed</span><span class="hm-stat__v">30<small>ft.</small></span></div>
 <div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+0</span><span class="hm-stat__s">Advantage, ha Kaya vagy Nero 30 ft-en belül van (Weapon of Warning)</span></div>
 <div class="hm-stat"><span class="hm-stat__k">PB</span><span class="hm-stat__v">+4</span></div>
-<div class="hm-stat"><span class="hm-stat__k">Spell DC</span><span class="hm-stat__v">15</span><span class="hm-stat__s">WIS</span></div>
+<div class="hm-stat"><span class="hm-stat__k">Spell DC</span><span class="hm-stat__v">14</span><span class="hm-stat__s">WIS</span></div>
 </div>
 
 
@@ -122,7 +122,7 @@
 
 ### [Cleric](https://5e.tools/classes.html#cleric_xphb)
 
-- **Spellcasting.** *(WIS · DC 15 · +7, az [All-Purpose Tool, +1](https://5e.tools/items.html#%2B1%20all-purpose%20tool_tce) bónuszával)*
+- **Spellcasting.** *(WIS · DC 14 · +6; DC 15 · +7, ha kézben tartja az [All-Purpose Tool, +1](https://5e.tools/items.html#%2B1%20all-purpose%20tool_tce)-t)*
 - **Divine Order: Protector.** Martial weapon és Heavy armor jártasság.
 - **Channel Divinity.** *(3 / Long Rest (Short Resten +1))* Divine Spark, Turn Undead, Guided Strike, War God's Blessing.
 - **Sear Undead.** Turn Undeadnél a mentőt elrontó élőholtak 2d8 Radiant sebzést kapnak.

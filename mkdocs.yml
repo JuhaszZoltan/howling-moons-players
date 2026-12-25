@@ -1,5 +1,5 @@
 site_name: Howling Moons
-site_description: A hajó naplója – a Howling Moons kampány játékosoknak szóló kézikönyve
+site_description: A Howling Moons kampány játékosoldala – napló, karakterek, kánon és handoutok
 site_url: https://juhaszzoltan.github.io/howling-moons-players/
 copyright: 'Howling Moons · 1501 DR<br>Howling Moons is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.'
 docs_dir: docs
@@ -34,6 +34,9 @@ theme:
     - search.highlight
     - toc.follow
 
+hooks:
+  - overrides/hooks.py
+
 plugins:
   - search:
       lang: hu
@@ -52,6 +55,7 @@ extra_css:
   - stylesheets/fonts.css
   - stylesheets/extra.css
   - stylesheets/pcs.css
+  - stylesheets/kodex.css
 
 extra_javascript:
   - javascripts/map.js
