@@ -78,6 +78,8 @@ def _home(d):
     # „Hol tartunk most” könyvoldalpár: balra a szöveg, jobbra a dátum, a hely és az XP
     left, right = d.new_tag("div", attrs={"class": "hx-l"}), d.new_tag("div", attrs={"class": "hx-r"})
     data = [now.select_one(s) for s in (".hm-now__when", ".hm-now__where", ".hm-now__xp")]
+    if data[2]:
+        data[2]["data-search-exclude"] = ""  # a kereső kivonatában egybefolyna
     for x in data:
         if x:
             right.append(x.extract())
@@ -100,6 +102,8 @@ def _log(d):
     m = re.match(r"(.+?) – (.+)", d.h1.contents[0]) if isinstance(d.h1.contents[0], str) else None
     if m:  # a cím két sorban, mint a Kánon-oldalakon
         d.h1.contents[0].replace_with(*_frag(f'{m[1]} <span class="hm-h1-sub">{m[2]}</span>'))
+    for x in d.select(".hm-xp-pill, .hm-xp-row > span, .hm-xp-lvl, .hm-xp-total, .hm-xp-lbl > span, .hm-xp-legend > span"):  # szóköz, hogy a keresőben ne folyjanak egybe
+        x.insert_after(" ")
     sessions = d.select("details.hm-session")
     if sessions:
         sessions[-1]["open"] = ""
@@ -364,6 +368,7 @@ def on_page_markdown(markdown, page, config, files):
 
 def on_page_content(html, page, config, files):
     uri = page.file.src_uri
+    html = html.replace('<sup id="fnref', '<sup data-search-exclude id="fnref')  # a lábjegyzetszám a keresőben a szóhoz tapadna
     me = _pc_of(page)
     if me:
         return _sheet(_soup(html), me)

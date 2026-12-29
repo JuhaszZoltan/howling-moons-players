@@ -6,6 +6,7 @@
 
   var W = 4096, H = 3072;
   var IMAGE = el.dataset.image || "../../assets/faerun.webp";
+  var IMAGE_SMALL = "../../assets/faerun-m.webp";  // telefonra, 2048 px (SCRIPTS/small_images.py); nagyításkor a teljes kép váltja
   var STOPS = [
     { pos: [435, 537], name: "Phandalin", date: "kb. egy hónapja", text: "A csapat egy része itt, a Kardparton csatlakozott a karavánhoz. Az odáig vezető út a térképen csak jelzés.", kind: "start" },
     { pos: [497, 1506], name: "Sivatagi karavántábor", date: "Mirtul 10.", text: "A phaerimm támadása a táborra.", link: "../kampanynaplo/#1-session", kind: "done" },
@@ -21,7 +22,8 @@
   var map = L.map(el, { crs: L.CRS.Simple, minZoom: -3, maxZoom: 1, zoomSnap: 0.25, attributionControl: false });
   var bounds = [[-H, 0], [0, W]];
   function ll(p) { return [-p[0], p[1]]; }
-  L.imageOverlay(IMAGE, bounds).addTo(map);
+  var phone = el.clientWidth < 600;
+  var layer = L.imageOverlay(phone ? IMAGE_SMALL : IMAGE, bounds).addTo(map);
   map.setMaxBounds([[-H - 200, -200], [200, W + 200]]);
 
   var css = getComputedStyle(document.body);
@@ -43,6 +45,15 @@
   });
 
   // telefonon szűkebb kezdő nézet: Vuerthyltől Bhaerlithig
-  if (el.clientWidth < 600) map.fitBounds([[-545, 1470], [-430, 1670]]);
-  else map.fitBounds([[-640, 1380], [-320, 2320]]);
+  if (phone) {
+    map.fitBounds([[-545, 1470], [-430, 1670]]);
+    var start = map.getZoom();
+    map.on("zoomend", function full() {
+      if (map.getZoom() <= start) return;
+      map.off("zoomend", full);
+      var img = new Image();  // a kis kép marad látható, amíg a nagy letöltődik
+      img.onload = function () { layer.setUrl(IMAGE); };
+      img.src = IMAGE;
+    });
+  } else map.fitBounds([[-640, 1380], [-320, 2320]]);
 })();
