@@ -7,6 +7,8 @@ from bs4 import BeautifulSoup, Tag
 PCS_INDEX = "karakterek/index.md"
 FULL = {"STR": "Strength", "DEX": "Dexterity", "CON": "Constitution", "INT": "Intelligence", "WIS": "Wisdom", "CHA": "Charisma"}
 _pcs = []
+_faces = set()
+_looks = {}
 
 
 def _soup(html):
@@ -29,6 +31,15 @@ def _minus(s):
 def on_files(files, config):
     """A kártyák egyszer olvasódnak be, minden oldal ezekből dolgozik."""
     _pcs.clear()
+    _faces.clear()
+    _looks.clear()
+    for x in files:
+        if x.src_uri.startswith("assets/images/faces/"):
+            _faces.add(x.src_uri.rsplit("/", 1)[-1])
+        elif x.src_uri.startswith("handoutok/") and x.src_uri.endswith(".md"):
+            m = re.search(r"hm-handout--(\w+)|(hm-diary)", x.content_string)
+            if m:
+                _looks[x.src_uri[10:-3]] = m[1] or "diary"
     f = files.get_file_from_path(PCS_INDEX)
     if not f:
         return files
@@ -46,6 +57,17 @@ def on_files(files, config):
             "primary": [a.b.text for a in c.select(".is-primary")],
         })
     return files
+
+
+def on_nav(nav, config, files):
+    """A még nem elérhető oldalt (The Wonderbringer) a láblécbeli lapozó is átugorja."""
+    for p in nav.pages:
+        if p.file.src_uri == "hajo.md":
+            if p.previous_page:
+                p.previous_page.next_page = p.next_page
+            if p.next_page:
+                p.next_page.previous_page = p.previous_page
+    return nav
 
 
 # ---------- nyitóoldal ----------
@@ -75,6 +97,9 @@ def _home(d):
 
 # ---------- kampánynapló ----------
 def _log(d):
+    m = re.match(r"(.+?) – (.+)", d.h1.contents[0]) if isinstance(d.h1.contents[0], str) else None
+    if m:  # a cím két sorban, mint a Kánon-oldalakon
+        d.h1.contents[0].replace_with(*_frag(f'{m[1]} <span class="hm-h1-sub">{m[2]}</span>'))
     sessions = d.select("details.hm-session")
     if sessions:
         sessions[-1]["open"] = ""
@@ -82,6 +107,16 @@ def _log(d):
         m = re.match(r"\d+", s.h2.text)
         if m:
             s["data-n"] = m[0]
+        for p in s.select(".hm-meta > p"):  # Időpont, Helyszín, Kontextus: soronként egy elem, a folytatás a címke mellé húzva
+            rows = [d.new_tag("span", attrs={"class": "hm-meta__r"})]
+            for x in list(p.contents):
+                x = x.extract()
+                if isinstance(x, Tag) and x.name == "br":
+                    rows.append(d.new_tag("span", attrs={"class": "hm-meta__r"}))
+                else:
+                    rows[-1].append(x)
+            for x in rows:
+                p.append(x)
         for h in s.select("h3"):  # iniciálé a jelenetek első bekezdésén
             p = h.find_next_sibling("p")
             if p is not None and not p.find("strong", recursive=False):
@@ -136,6 +171,49 @@ def _bestiary(d):
         hr.decompose()
 
 
+# ---------- NPC-jegyzet ----------
+def _npc(d):
+    """A lap tetején csoportonként a szereplők kerek arcképe; kattintásra a szereplő dobozához visz."""
+    groups, first = [], None
+    for h in d.find_all(["h2", "h3"]):
+        if h.name == "h2":
+            groups.append((h.contents[0], []))
+            first = first or h
+            continue
+        box = h.find_parent(class_="hm-npc")
+        if not box or not groups:
+            continue
+        img, st = box.find("img"), box.select_one(".hm-npc-status")
+        src = img["src"] if img else ""
+        face = "../../assets/images/faces/" + src.rsplit("/", 1)[-1]
+        if "assets/images/" in src and face.rsplit("/", 1)[-1] in _faces:
+            src = face
+        pic = f'<img src="{src}" alt="" loading="lazy" width="64" height="64" referrerpolicy="no-referrer">' if src else '<span class="hx-face__q">?</span>'
+        dead = ' is-dead" title="halott" aria-label="' + f"{h.contents[0]} (halott)" if st and "hm-npc-status--halott" in st["class"] else ""
+        groups[-1][1].append(f'<a class="hx-face{dead}" href="#{h["id"]}">{pic}<span>{h.contents[0]}</span></a>')
+    rows = "".join(f'<div class="hx-faces__g"><b>{t}</b><div>{"".join(a)}</div></div>' for t, a in groups if a)
+    if first and rows:
+        prev = first.find_previous_sibling()
+        (prev if prev is not None and prev.name == "hr" else first).insert_before(*_frag(f'<nav class="hx-faces" aria-label="Szereplők" data-search-exclude>{rows}</nav>'))
+
+
+# ---------- handoutok ----------
+def _handouts(d):
+    """A kártya a saját iratának anyagát mutatja (levél, napló, pergamen, kristály, bőrkötés)."""
+    for c in d.select(".hm-handout-card"):
+        a = c if c.name == "a" else c.find("a")
+        look = _looks.get(a["href"].strip("/").rsplit("/", 1)[-1])
+        if look:
+            c["class"] = c["class"] + [f"is-{look}"]
+
+
+# ---------- játékos karakterek ----------
+def _party(d):
+    for x in d.select(".hm-pc-card__abil"):  # a képességértékek a keresőben egybefolynának; az elemnév a kereső kihagyása miatt más
+        x.name = "div"
+        x["data-search-exclude"] = ""
+
+
 # ---------- karakterlap ----------
 def _table(t):
     return [tr.find_all(["td", "th"]) for tr in t.find_all("tr")]
@@ -165,6 +243,17 @@ def _dot(s):
     return f'<i class="hs-dot{cls}"' + (f' title="{title}"' if title else "") + "></i>"
 
 
+def _value(s):
+    """„+6 (Advantage, …)”: a szám a sor végén marad, a megjegyzés külön sorba kerül."""
+    m = re.match(r"(\S+)\s+(\(.+\))$", s)
+    return f"<b>{_minus(m[1])}</b> <small>{m[2]}</small>" if m else f"<b>{_minus(s)}</b>"
+
+
+def _tile(s):
+    note = s.select_one(".hm-stat__s")
+    return f'<div class="hs-v{" is-wide" if note and len(note.text) > 45 else ""}">{_inner(s)}</div>'
+
+
 def _sheet(d, me):
     root = "../../"
     info = {c[0].text.strip(): _inner(c[1]) for c in _table(d.find("table")) if len(c) > 1 and c[0].text.strip()}
@@ -192,10 +281,11 @@ def _sheet(d, me):
     for a, full in FULL.items():
         rows = [s for s in skills if s[0].endswith(f"({a})")]
         if rows:
-            sk += f'<div class="hs-sk"><h4>{full}</h4><ul>' + "".join(
-                f'<li class="{"on" if s[1] else "off"}">{_dot(s[1])}<span>{s[0].rsplit(" (", 1)[0]}</span><b>{_minus(s[2])}</b></li>' for s in rows) + "</ul></div>"
+            sk += f'<div class="hs-sk"><h4 aria-level="3">{full}</h4><ul>' + "".join(
+                f'<li class="{"on" if s[1] else "off"}">{_dot(s[1])}<span>{s[0].rsplit(" (", 1)[0]}</span>{_value(s[2])}</li>' for s in rows) + "</ul></div>"
     half = ' <i class="hs-dot is-h"></i>Jack of All Trades' if any("½" in s[1] for s in skills) else ""
-    vit = "".join(f'<div class="hs-v">{_inner(s)}</div>' for s in d.select(".hm-stat")).replace("hm-stat__", "hs-v__")
+    stats = d.select(".hm-stat")
+    vit = "".join(map(_tile, stats)).replace("hm-stat__", "hs-v__")
     atk = "".join(
         f'<li><b>{_inner(r[0])}</b><span class="hs-hit">{_inner(r[1])}</span><span class="hs-dmg">{_inner(r[2])}</span>'
         + (f"<small>{_inner(r[3])}</small>" if len(r) > 3 and r[3].text.strip() else "") + "</li>"
@@ -216,7 +306,7 @@ def _sheet(d, me):
                     st = li.strong.extract() if li.strong else None
                     label = st.text.rstrip(":") if st else ""
                     if st and re.match(r"Cantrips|\d", label):
-                        levels += f'<div class="hs-lv"><h4>{label}</h4><ul>' + "".join(f"<li>{x}</li>" for x in _split(li)) + "</ul></div>"
+                        levels += f'<div class="hs-lv"><h4 aria-level="3">{label}</h4><ul>' + "".join(f"<li>{x}</li>" for x in _split(li)) + "</ul></div>"
                     else:
                         tail += "<p>" + (f"<b>{label}:</b> " if label else "") + re.sub(r"^[:\s]+", "", _inner(li)) + "</p>"
             elif "hm-slots" in n.get("class", []):
@@ -230,7 +320,7 @@ def _sheet(d, me):
     tag = next((p.text for p in d.find_all("p", recursive=False) if p.em and p.em.text == p.text), "")
     btns = "".join(str(b) for b in d.select(".hm-backstory-btn"))
     cls, xp, full_name = info.pop("Kaszt", ""), info.pop("XP", ""), info.pop("Teljes név", "")
-    meta = "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in info.items())
+    meta = "".join(f'<div{" class=is-long" if len(_soup(v).text) > 40 else ""}><dt>{k}</dt><dd>{v}</dd></div>' for k, v in info.items())
     switch = "".join(f'<a href="../{p["key"]}/" style="{p["style"]}"' + (' aria-current="page"' if p is me else "")
                      + f'><img src="{root}{p["small"]}" alt=""><span>{p["name"]}</span></a>' for p in _pcs)
     dl = "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in senses)
@@ -238,20 +328,38 @@ def _sheet(d, me):
 <header class="hs-head"><div class="hs-por"><img src="{root}{me["img"]}" alt="{me["name"]} portréja"></div>
 <div class="hs-id">{d.h1}<p class="hs-cl">{cls}</p>{f'<p class="hs-tag">{tag}</p>' if tag else ""}{f'<p class="hs-full">{full_name}</p>' if full_name else ""}
 <dl class="hs-meta">{meta}<div class="hs-xp"><dt>XP</dt><dd>{xp}</dd></div></dl><p class="hs-btns">{btns}</p></div></header>
-<div class="hs-abs">{abs_html}</div><div class="hs-vit">{vit}</div>
+<section class="hs-abs" data-search-exclude>{abs_html}</section><section class="hs-vit" style="--n: {len(stats) + vit.count("is-wide")}" data-search-exclude>{vit}</section>
 <section class="hs-box hs-skills"><h2 id="skills">Skills</h2>{sk}<p class="hs-key"><i class="hs-dot is-1"></i>jártas <i class="hs-dot is-2"></i>expertise{half}</p></section>
 <section class="hs-box hs-atk"><h2 id="tamadasok">Támadások</h2><ul class="hs-at">{atk}</ul></section>
-<section class="hs-box hs-sen">{head("harci-adatok")}<dl>{dl}</dl><h4>Jártasságok</h4>{prof}</section>
+<section class="hs-box hs-sen">{head("harci-adatok")}<dl>{dl}</dl><h4 aria-level="3">Jártasságok</h4>{prof}</section>
 {spells_box}
 <section class="hs-box hs-fts">{head("kepessegek")}<div class="hs-ftg">{feats}</div></section>
 <section class="hs-box hs-gear">{head("felszereles")}{gear}</section>{extra}</div>'''
 
 
-PAGES = {"index.md": ("home", _home), "naplo/kampanynaplo.md": ("log", _log), "kanon/bestiarium.md": ("bestiary", _bestiary)}
+PAGES = {"index.md": ("home", _home), "naplo/kampanynaplo.md": ("log", _log), "kanon/bestiarium.md": ("bestiary", _bestiary),
+         "kanon/npc-jegyzet.md": ("npc", _npc), "handoutok/index.md": ("handouts", _handouts),
+         PCS_INDEX: ("page", _party)}
 
 
 def _pc_of(page):
     return next((p for p in _pcs if page.file.src_uri == f'karakterek/{p["key"]}.md'), None)
+
+
+def on_page_markdown(markdown, page, config, files):
+    """Bekezdés után közvetlenül kezdődő felsorolás elé üres sor kerül, különben egybefolyó szövegként jelenne meg."""
+    # kereső: a kezdőlap a saját nevén, a karakterlapok előrébb
+    if page.is_homepage:
+        page.meta.setdefault("title", config["site_name"])
+    if _pc_of(page):
+        page.meta.setdefault("search", {"boost": 3})
+    out, item = [], re.compile(r" {0,3}([-*]|\d+\.) ")
+    for line in markdown.split("\n"):
+        prev = out[-1] if out else ""
+        if item.match(line) and prev.strip() and not item.match(prev) and not re.match(r"\s|[|>#<]|---|```", prev):
+            out.append("")
+        out.append(line)
+    return "\n".join(out)
 
 
 def on_page_content(html, page, config, files):
@@ -262,17 +370,21 @@ def on_page_content(html, page, config, files):
     if uri in PAGES:
         d = _soup(html)
         PAGES[uri][1](d)
+        for a in d.select("summary .headerlink"):  # a láthatatlan horgonyjel ne legyen külön megálló a Tab billentyűnek
+            a["tabindex"] = "-1"
         return str(d)
     return html
 
 
 def _body_class(output, cls):
+    output = output.replace('data-md-component="search" role="dialog"', 'data-md-component="search" role="dialog" aria-label="Keresés"', 1)
     return re.sub(r"<body\b", f'<body class="{cls}"', output, count=1)
 
 
 def on_post_page(output, page, config):
     kind = "sheet" if _pc_of(page) else PAGES.get(page.file.src_uri, ("page",))[0]
-    return _body_class(output, f"hm pg-{kind}")
+    band = " hm-band" if kind in ("log", "bestiary", "npc", "handouts") else ""
+    return _body_class(output, f"hm pg-{kind}{band}")
 
 
 def on_post_template(output, template_name, config):

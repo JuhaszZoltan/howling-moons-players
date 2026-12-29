@@ -84,3 +84,34 @@
   openTarget();
   window.addEventListener("hashchange", openTarget);
 })();
+
+/* Vízszintesen görgethető táblázat billentyűzettel is elérhető. */
+window.addEventListener("load", function () {
+  document.querySelectorAll(".md-typeset__scrollwrap").forEach(function (w) {
+    if (w.scrollWidth > w.clientWidth + 1) {
+      w.tabIndex = 0;
+      w.classList.add("hm-scrolls");
+      w.addEventListener("scroll", function () { w.classList.toggle("is-end", w.scrollLeft + w.clientWidth >= w.scrollWidth - 2); });
+    }
+  });
+});
+
+/* Bestiárium: a kinyitott kártya új sorba kerül, ezért a képernyő követi; Escape bezárja. */
+(function () {
+  var cards = document.querySelectorAll("details.hx-beast");
+  if (!cards.length) return;
+  function follow(d) {
+    var r = d.getBoundingClientRect(), top = 110;
+    if (r.top >= top - 5 && (r.bottom <= innerHeight || r.top <= top + 5)) return;
+    var calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    scrollTo({ top: scrollY + r.top - top, behavior: calm ? "auto" : "smooth" });
+  }
+  cards.forEach(function (d) {
+    var s = d.querySelector("summary");
+    s.addEventListener("click", function () { requestAnimationFrame(function () { requestAnimationFrame(function () { follow(d); }); }); });
+    d.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape" || !d.open) return;
+      d.open = false; s.focus(); follow(d);
+    });
+  });
+})();
