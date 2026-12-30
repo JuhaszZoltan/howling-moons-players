@@ -7,6 +7,17 @@ hide:
 
 Mi változott a weboldalon és a Foundryban. A legújabb van felül.
 
+## 2026. 12. 30.
+
+**A weboldalon**
+
+- **Új külső:** az oldal festett kódex lett, sötét és világos változatban, telefonra is igazítva. A Kampánynapló, a Bestiárium, az NPC-jegyzet és a Handoutok festett fejlécet kapott.
+- **Karakterlapok:** igazi karakterlapra hasonlítanak. A spell slotok a varázslatok fölött állnak, a karakter színével rajzolt négyzetekkel.
+- **Bestiárium:** képes kártyák; kattints egyre, és kinyílik a leírás.
+- **NPC-jegyzet:** a lap tetején arcképsor, egy kattintás, és az adott NPC-nél vagy.
+- **Kampánynapló:** két új gomb, A megbízás és a Nyitott kérdések. A második azt gyűjti, aminek még a végére kell járnotok.
+- **The Flow 🚧:** új menüpont, az eddig ismert űr térképe. Kattints egy szférára, és megnyílik a csillagtérképe. Még próbaváltozat.
+
 ## 2026. 12. 06.
 
 **A weboldalon**
