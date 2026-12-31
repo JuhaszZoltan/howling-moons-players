@@ -13,12 +13,25 @@ Mi változott a weboldalon és a Foundryban. A legújabb van felül.
 
 - **Newcomer guide:** új lap a Kampánynapló alatt azoknak, akik most ismerkednek a világgal: Forgotten Realms, Spelljammer, a csapat, a végén pedig egy kezdőbarát útmutató az Assassinhoz. Annak is jó, aki csak felfrissítené, mi történt 1372 óta.
 - **Handoutok, eredetiben is:** Tarik naplóján, az ó-netheri lapokon, a kristálylemezen, a Smaragdszemű meséjén és az illithid jegyzetein gombbal válthattok az eredeti írás és a magyar szöveg között.
+- **Videók a Foundry-bemutatókhoz:** a december 6-i mozgóképek helyén már videó van, a mostani, 10. szintű karakterekkel.
 
 **A Foundryban**
 
 - **Eligor, Yolande's Regal Presence:** ha a 10 ft-os aura elér egy ellenfelet (te lépsz közelebb, vagy ő lép be), Wisdom saving throw-t dob. Ha elrontja, 4d6 Psychic sebzést kap és Prone lesz, te pedig egy ablakban eldöntöd, mennyire lököd el: 10 ft-ra, 5 ft-ra vagy sehogy. Ha 10 másodpercig nem kattintasz, a helyén marad. Sikeres dobásnál csak a sebzés felét kapja. Aki az aurában fejezi be a körét, újra dob. A szövetségeseidre az aura nem hat.
 
     <video class="hm-news-gif" controls muted loop playsinline preload="none" poster="../assets/news/2026-12-31/yolandes-regal-presence.webp" width="1280" height="720" aria-label="Yolande's Regal Presence a Foundryban: Eligor három bugbear felé lép, az elsőt 10 ft-ra, a másodikat 5 ft-ra löki el, a harmadikat a helyén hagyja"><source src="../assets/news/2026-12-31/yolandes-regal-presence.mp4" type="video/mp4"></video>
+
+- **Fenni és Bundás, lovaglás:** a Mount / Dismount gombbal ülsz fel Bundásra, és ugyanezzel szállsz le; leszálláskor kattints a zölddel kiemelt mezők egyikére. Amíg lovagolsz, együtt mozogtok, és Bundás támadása is a barodon van. A Primal Companion → Command után megjelennek mellette Bundás többi akciói is (Dash, Disengage, Dodge, Help). A Beast's Strike-nál Attack vagy Charge közül választasz: a Charge-hoz előbb legalább 20 ft-ot kell egyenesen mozognotok, és ha betalál, a célpont Prone lesz (Huge vagy nagyobb lény nem). A sebzés típusát is te választod, Force is lehet.
+
+    <video class="hm-news-gif" controls muted loop playsinline preload="none" poster="../assets/news/2026-12-31/fenni-bundas.webp" width="1280" height="720" aria-label="Lovaglás a Foundryban: Fenni felül Bundásra, Commandot ad, Bundás Dash-sel nekifut, a Charge Force sebzéssel ledönti a bugbeart, aztán Fenni leszáll"><source src="../assets/news/2026-12-31/fenni-bundas.mp4" type="video/mp4"></video>
+
+- **Nero, Beasts of Ill Omen:** a képességgel 3 Sorcery Pointért, Bonus Actionként idézel árnyéklényt, spell slot nélkül. Az első ablakban eldöntöd, kell-e rá Concentration (nélküle 1 percig marad), a másodikban a lény alakját, aztán a térképen a helyét. Amelyik ellenfél 5 ft-on belül van hozzá, Disadvantage-dzsel dob a spelljeid ellen; ezt a Foundry magától számolja.
+
+    <video class="hm-news-gif" controls muted loop playsinline preload="none" poster="../assets/news/2026-12-31/nero-beasts-of-ill-omen.webp" width="1280" height="720" aria-label="Beasts of Ill Omen a Foundryban: Nero Shadow Cobrát idéz egy bugbear mellé, aki így Disadvantage-dzsel ment a Phantasmal Killer ellen, és elrontja"><source src="../assets/news/2026-12-31/nero-beasts-of-ill-omen.mp4" type="video/mp4"></video>
+
+- **Kaya, Tactical Master:** támadáskor egy ablak megkérdezi, melyik mastery legyen ennél a támadásnál: a fegyver sajátja, Push, Sap vagy Slow. A „Keep” gombbal vagy 10 másodperc után marad az, amelyik most érvényes. Push után azt is te döntöd el, mennyire lököd el: 10 ft-ra, 5 ft-ra vagy sehogy.
+
+    <video class="hm-news-gif" controls muted loop playsinline preload="none" poster="../assets/news/2026-12-31/kaya-tactical-master.webp" width="1280" height="720" aria-label="Tactical Master a Foundryban: Kaya az első támadással 10 ft-ra löki a bugbeart, a másodikkal Sapet tesz rá"><source src="../assets/news/2026-12-31/kaya-tactical-master.mp4" type="video/mp4"></video>
 
 ## 2026. 12. 30.
 
@@ -80,35 +93,33 @@ Mi változott a weboldalon és a Foundryban. A legújabb van felül.
 - **Koncentráció:** ha egy koncentrációs varázslat utolsó hatása is véget ér, a Foundry megkérdezi, befejezed-e a koncentrálást.
 - **Kara, Shield Bash:** ha közelharci fegyverrel eltalálsz valakit, és a pajzs a kezedben van, a Divine Strike és a sebzés után felugrik egy ablak, ahol a Push 5 ft vagy a Prone csempére kattintva a célpontnak Strength mentőt kell dobnia; harcban ezt a saját körödben egyszer kapod meg.
 
-    [![Shield Bash a Foundryban](assets/news/2026-12-06/shield-bash.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/shield-bash.webp)
+    <video class="hm-news-gif" controls muted loop playsinline preload="none" poster="../assets/news/2026-12-06/shield-bash.webp" width="1280" height="720" aria-label="Shield Bash a Foundryban: Kara találat után a Push 5 ft csempét választja, a bugbear elrontja a mentőt, és hátralökődik"><source src="../assets/news/2026-12-06/shield-bash.mp4" type="video/mp4"></video>
 
 - **Kara, Guided Strike:** ha a te támadásod vagy egy 30 ft-on belüli társadé épp nem talál, felugrik egy ablak, és a Guided Strike csempére kattintva +10-et adsz a dobáshoz egy Channel Divinityért (egy társ dobásánál a Reactionöd is elmegy).
 
-    [![Guided Strike a Foundryban](assets/news/2026-12-06/guided-strike.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/guided-strike.webp)
+    <video class="hm-news-gif" controls muted loop playsinline preload="none" poster="../assets/news/2026-12-06/guided-strike.webp" width="1280" height="720" aria-label="Guided Strike a Foundryban: Kara 11-es támadása nem talál, a Guided Strike +10-zel 21 lesz, és talál"><source src="../assets/news/2026-12-06/guided-strike.mp4" type="video/mp4"></video>
 
 - **Eligor, Beguiling Magic:** slotos Enchantment vagy Illusion varázslat után felugrik a Beguiling Magic csempe; kattints rá, aztán a térképen egy 60 ft-on belüli lényre (Esc: mégse), végül a Charmed vagy a Frightened csempére (előbb a napi ingyenes használat fogy, utána egy Bardic Inspiration kocka).
 
-    [![Beguiling Magic a Foundryban](assets/news/2026-12-06/beguiling-magic.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/beguiling-magic.webp)
+    <video class="hm-news-gif" controls muted loop playsinline preload="none" poster="../assets/news/2026-12-06/beguiling-magic.webp" width="1280" height="720" aria-label="Beguiling Magic a Foundryban: Eligor a Mirror Image után a bugbearre kattint, a Frightenedet választja, és a bugbear elrontja a mentőt"><source src="../assets/news/2026-12-06/beguiling-magic.mp4" type="video/mp4"></video>
 
 - **Spell Preparation (Kara, Fenni):** Long Rest után felugrik egy ablak a teljes spelllistáddal, ahol pipával cserélheted a prepared spelleket (Kara bármennyit, Fenni egyet), aztán Save.
 
-    [![Spell Preparation a Foundryban](assets/news/2026-12-06/spell-preparation.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/spell-preparation.webp)
+    <video class="hm-news-gif" controls muted loop playsinline preload="none" poster="../assets/news/2026-12-06/spell-preparation.webp" width="1280" height="720" aria-label="Spell Preparation a Foundryban: Kara a Blesst Commandra cseréli, ment, és a Command megjelenik a bar Custom fülén"><source src="../assets/news/2026-12-06/spell-preparation.mp4" type="video/mp4"></video>
 
 - **Spellek a Custom fülön:** a bar Custom fülén szintenként külön sorban csak a prepared, slotos spelljeid vannak, és ha a prepared spelljeid változnak, ez magától frissül; a többi fülről lekerültek, így ott több a hely.
 
-    [![A Custom fül a Foundryban](assets/news/2026-12-06/custom-tab.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/custom-tab.webp)
+- **Kaya, Know Your Enemy:** kattints a képességre, aztán a lényre (30 ft-on belül): a chatre csak neked és nekem kiíródik, mire sebezhető, mire ellenálló és mire immunis, sebzésre és állapotokra is.
 
-- **Kaya, Know Your Enemy:** jelöld ki targetnek a lényt, és használd a képességet: a chatre csak neked (és a DM-nek) kiíródik, mire sebezhető, mire ellenálló és mire immunis, sebzésre és állapotokra is.
-
-    [![Know Your Enemy a Foundryban](assets/news/2026-12-06/know-your-enemy.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/know-your-enemy.webp)
+    <video class="hm-news-gif" controls muted loop playsinline preload="none" poster="../assets/news/2026-12-06/know-your-enemy.webp" width="1280" height="720" aria-label="Know Your Enemy a Foundryban: Kaya egy Skeletonra használja, és suttogva megkapja, mire sebezhető és mire immunis"><source src="../assets/news/2026-12-06/know-your-enemy.mp4" type="video/mp4"></video>
 
 - **Kaya, Disarming Attack:** ha a találat után a Disarming Attack csempére kattintasz, és a célpont elbukja a Strength mentőt, a fegyvere kirepül a kezéből egy szomszédos üres mezőre (házi szabály; ha nincs üres mező, a saját mezőjére esik), és onnan bárki felveheti.
 
-    [![Disarming Attack a Foundryban](assets/news/2026-12-06/disarming-attack.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/disarming-attack.webp)
+    <video class="hm-news-gif" controls muted loop playsinline preload="none" poster="../assets/news/2026-12-06/disarming-attack.webp" width="1280" height="720" aria-label="Disarming Attack a Foundryban: a bugbear elrontja a mentőt, a kalapácsa egy szomszédos mezőre esik"><source src="../assets/news/2026-12-06/disarming-attack.mp4" type="video/mp4"></video>
 
 - **Kaya, Maneuvering Attack:** harcban a találat után a Maneuvering Attack csempére kattintasz, aztán a térképen egy társadra (Esc: mégse); ő a Reactionjéből a sebessége feléig elmozoghat úgy, hogy közben nem kap opportunity attacket. Harcon kívül csak a plusz sebzés jár.
 
-    [![Maneuvering Attack a Foundryban](assets/news/2026-12-06/maneuvering-attack.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-06/maneuvering-attack.webp)
+    <video class="hm-news-gif" controls muted loop playsinline preload="none" poster="../assets/news/2026-12-06/maneuvering-attack.webp" width="1280" height="720" aria-label="Maneuvering Attack a Foundryban: Kaya találata után Eligor a Reactionjével ellép a bugbear mellől"><source src="../assets/news/2026-12-06/maneuvering-attack.mp4" type="video/mp4"></video>
 
 - **Tíz másodperc:** a csempés ablakok kb. 10 másodperc után maguktól bezárulnak, és ilyenkor a „Nothing” (vagy a „Keep the roll”) számít a válaszodnak.
 
