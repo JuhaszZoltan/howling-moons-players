@@ -65,6 +65,8 @@ hide:
 
 **Az Academy ügynöke.** Fiatalos, csinos forest gnome nő. Körülbelül egy évvel [Fenni](../karakterek/fenni.md) előtt kezdett az Academyn, és négy évig tartalékos, alvó ügynök volt. Sok kitüntetése van.
 
+*Out of character: a négyéves alvó ügynöki múltat a karakterek közül legfeljebb Fenni ismeri.*
+
 - **Shadow dancer.** Az árnyékok között lép egyik helyről a másikra, árnyékból idézett késekkel harcol, ismeri a Darkness varázslatot, és egy Mage Armorhoz hasonló árnyékpáncélt is használ. Ezt az 1. session harcában láttátok.
 - A [mágiaszívó piócák](bestiarium.md#spell-leech) láttán látványosan kiborult, de nem beszélt róla, és hogy miért, azt nem tudjátok.
 - Mirtul 12-én reggel egyedül ment félre, és elrabolták.
@@ -372,10 +374,10 @@ hide:
 
 <p class="hm-npc-status hm-npc-status--ismeretlen">ismeretlen</p>
 
-<figure class="hm-beast-fig hm-beast-fig--placeholder" aria-hidden="true"><span class="hm-npc-ph"><svg viewBox="0 0 120 160" fill="currentColor"><path d="M60 22c-17 0-29 14-29 32 0 13 6 23 14 28-17 5-31 18-35 36-2 9 4 18 13 18h74c9 0 15-9 13-18-4-18-18-31-35-36 8-5 14-15 14-28 0-18-12-32-29-32z"/><text x="60" y="68" text-anchor="middle" class="hm-npc-ph__q">?</text></svg></span><figcaption>Még nem találkoztatok velük</figcaption></figure>
+<figure class="hm-beast-fig hm-beast-fig--placeholder" aria-hidden="true"><span class="hm-npc-ph"><svg viewBox="0 0 120 160" fill="currentColor"><path d="M60 22c-17 0-29 14-29 32 0 13 6 23 14 28-17 5-31 18-35 36-2 9 4 18 13 18h74c9 0 15-9 13-18-4-18-18-31-35-36 8-5 14-15 14-28 0-18-12-32-29-32z"/><text x="60" y="68" text-anchor="middle" class="hm-npc-ph__q">?</text></svg></span><figcaption>Ygert nem ismeritek, Hopant Fenni, Eligor és Kara igen</figcaption></figure>
 
 
-**Csak a levélből.** Az időugrás után a kazetta egy pillanatra kinyílt, és kiköpött magából egy levelet, amelyet egy bizonyos Yger von Rhand'reh írt Hopannak (lásd: [Yger levele Hopannak](../handoutok/yger-level.md)). Egyiküket sem ismeritek.
+**A levélből.** Az időugrás után a kazetta egy pillanatra kinyílt, és kiköpött magából egy levelet, amelyet egy bizonyos Yger von Rhand'reh írt Hopannak (lásd: [Yger levele Hopannak](../handoutok/yger-level.md)). Ygert nem ismeritek. Hopannal [Fenni](../karakterek/fenni.md), [Eligor](../karakterek/eligor.md) és [Kara](../karakterek/kara.md) együtt kalandozott Phandalin környékén, azóta azonban eltűnt.
 
 </div>
 

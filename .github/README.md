@@ -1,4 +1,4 @@
-# Howling Moons – a hajó naplója
+# Howling Moons
 
 A Howling Moons kampány játékosoknak szóló kézikönyve: kampánynapló, szószedetek, handoutok.
 

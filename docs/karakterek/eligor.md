@@ -5,7 +5,7 @@
 
 <img src="../../assets/pcs/eligor.webp" alt="Eligor portréja" width="300" align="right">
 
-*Bárd a College of Glamourből; félelf nemes, Tymora híve.*
+*Bárd a College of Glamourből; nemes, Tymora híve; a világ szemében half-elf.*
 
 | | |
 | --- | --- |
@@ -112,7 +112,7 @@
 | --- | --- | --- | --- |
 | [Crossbow, Light](https://5e.tools/items.html#light%20crossbow_xphb) | +6 | 1d8+2 Piercing | Simple, Ammunition, Loading, Range, Two-Handed, Slow, Range (80/320) |
 | [Fire Bolt](https://5e.tools/spells.html#fire%20bolt_xphb) | +9 | 2d10 Fire | V, S |
-| Unarmed Strike | +2 | 0 Bludgeoning |  |
+| Unarmed Strike | +3 | 0 Bludgeoning |  |
 
 </div>
 

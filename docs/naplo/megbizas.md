@@ -8,7 +8,7 @@
 
 **[Mirt](../kanon/npc-jegyzet.md#mirt)**, akit „the Merciless” néven is ismernek, a Spelljammer Academy vezetője. Ő rendelte el a fedett műveletet.
 
-*[Kara](../karakterek/kara.md), [Eligor](../karakterek/eligor.md), [Kaya](../karakterek/kaya.md) és [Nero](../karakterek/nero.md) karaktere az Academy belső ügyeit nem ismeri: nekik ez egy hajózással foglalkozó magánszervezet, olyasmi, mint a Hárfások vagy a Zhentarim.*
+*[Kara](../karakterek/kara.md), [Eligor](../karakterek/eligor.md), [Kaya](../karakterek/kaya.md) és [Nero](../karakterek/nero.md) karaktere az Academy belső ügyeit sokáig nem ismerte: nekik ez egy hajózással foglalkozó magánszervezet volt, olyasmi, mint a Hárfások vagy a Zhentarim. A 6. sessionben [Fenni](../karakterek/fenni.md) mindent elmondott.*
 
 ---
 

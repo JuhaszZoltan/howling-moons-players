@@ -16,8 +16,8 @@
 
 ## 2. Helyszínek az úton
 
-- [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast) (Kardpart) – innen indult a karaván.
-- [Phandalin](https://forgottenrealms.fandom.com/wiki/Phandalin) – itt, a Kardpart környékén csatlakozott a csapat nagy része a karavánhoz.
+- [Sword Coast](https://forgottenrealms.fandom.com/wiki/Sword_Coast) (Kardpart) – itt csatlakozott a csapat nagy része a karavánhoz.
+- [Phandalin](https://forgottenrealms.fandom.com/wiki/Phandalin) – a Kardpart kisvárosa; a csapat nagy része a környékén csatlakozott.
 - [Neverwinter](https://forgottenrealms.fandom.com/wiki/Neverwinter) – a Kardpart nagyvárosa; Fenni, Kara és Eligor útjai is érintették.
 - [Anauroch](https://forgottenrealms.fandom.com/wiki/Anauroch) – a nagy sivatag, amelyen a karaván átkel. A wiki szerint egy elveszett birodalom helyén terül el.
 - [Black Road](https://forgottenrealms.fandom.com/wiki/Black_Road) – a sivatagon átvezető kereskedőút, amelyen haladtok.
@@ -25,13 +25,13 @@
 - [Bhaerlith](https://forgottenrealms.fandom.com/wiki/Bhaerlith) – a következő zhent oázis, amely felé tartotok.
 - [Netheril](https://forgottenrealms.fandom.com/wiki/Netheril) – az ősi mágusbirodalom, amelynek romjai Anaurochban hevernek. A Vuerthyl melletti „lezuhant netheri város” egy [repülő netheri város (enclave)](https://forgottenrealms.fandom.com/wiki/Netherese_enclave) lehetett; a birodalom bukásáról: [Karsus's Folly](https://forgottenrealms.fandom.com/wiki/Karsus's_Folly).
 - [Zhentil Keep](https://forgottenrealms.fandom.com/wiki/Zhentil_Keep) – a karaván célja.[^zhentilkeep]
-- [Sigil](https://forgottenrealms.fandom.com/wiki/Sigil) – a „Kapuk Városa” (City of Doors), amelyet Yger levele Hopan otthonaként említ.
+- [Sigil](https://forgottenrealms.fandom.com/wiki/Sigil) – a „Kapuk Városa” (City of Doors), ahová Yger levele Hopant visszahívja; a választott otthona a levél szerint Toril.
 
 ## 3. Szervezetek
 
 - [Zhentarim](https://forgottenrealms.fandom.com/wiki/Zhentarim) – a „Fekete Hálózat” (Black Network). Az ő oázisaik és szállítóleveleik mellett utaztok, és tőlük kaptátok a lovakat. Katonáik: [Zhentilar](https://forgottenrealms.fandom.com/wiki/Zhentilar).
-- [Spelljammer Academy](https://forgottenrealms.fandom.com/wiki/Spelljammer_Academy) – a megbízó szervezet; a csapat egy része „hajózással foglalkozó magánszervezetként” ismeri. A kalandmodul: [Spelljammer Academy (kaland)](https://forgottenrealms.fandom.com/wiki/Spelljammer_Academy_%28adventure%29).
-- [Harpers](https://forgottenrealms.fandom.com/wiki/Harpers) (Hárfások) – Garaele és Eligor szervezete.
+- [Spelljammer Academy](https://forgottenrealms.fandom.com/wiki/Spelljammer_Academy) – a megbízó szervezet; a csapat egy része a 6. sessionig csak „hajózással foglalkozó magánszervezetként” ismerte. A kalandmodul: [Spelljammer Academy (kaland)](https://forgottenrealms.fandom.com/wiki/Spelljammer_Academy_%28adventure%29).
+- [Harpers](https://forgottenrealms.fandom.com/wiki/Harpers) (Hárfások) – Garaele szervezete; Eligor velük tartott, de nem lépett be.
 - [Purple Dragons](https://forgottenrealms.fandom.com/wiki/Purple_Dragons) – Cormyr hadserege; Harold fiatalon egy [Purple Dragon Knight](https://forgottenrealms.fandom.com/wiki/Purple_Dragon_knight_%28class%29) fegyverhordozója volt.
 - [Church of Gond](https://forgottenrealms.fandom.com/wiki/Church_of_Gond) – Gond egyháza, Kara „unortodox” vallásának hivatalos változata.
 
@@ -75,10 +75,10 @@
 - [Spelljammer](https://forgottenrealms.fandom.com/wiki/Spelljammer) – a csillagok közti hajózás és a hajók gyűjtőneve.
 - [Crystal sphere](https://forgottenrealms.fandom.com/wiki/Crystal_sphere) – a csillagrendszereket körülzáró kristályhéj; a Toril rendszere: [Realmspace](https://forgottenrealms.fandom.com/wiki/Realmspace).
 - [Wildspace](https://forgottenrealms.fandom.com/wiki/Wildspace) – a kristályszférán belüli „üres tér”.
-- [Phlogiston](https://forgottenrealms.fandom.com/wiki/Phlogiston) – a kristályszférák közti tűzfolyam.
+- [Phlogiston](https://forgottenrealms.fandom.com/wiki/Phlogiston) – a kristályszférák közti teret kitöltő szivárványszínű, gyúlékony „folyadék”.
 - [Spelljamming helm](https://forgottenrealms.fandom.com/wiki/Spelljamming_helm) – a hajókat mozgató mágikus kormányszék.
 - [Rock of Bral](https://forgottenrealms.fandom.com/wiki/Rock_of_Bral) – Realmspace híres aszteroidavárosa; a Sewer Rats-ban Nauputhio itt látta táncolni Roxot.
-- Fenni Academy-s útjainak állomásai: [Anadia](https://forgottenrealms.fandom.com/wiki/Anadia), [Garden](https://forgottenrealms.fandom.com/wiki/Garden), [Chandos](https://forgottenrealms.fandom.com/wiki/Chandos), [Selûne](https://forgottenrealms.fandom.com/wiki/Sel%C3%BBne_%28moon%29).
+- Fenni Academy-s útjainak állomásai: [Anadia](https://forgottenrealms.fandom.com/wiki/Anadia), [Garden](https://forgottenrealms.fandom.com/wiki/Garden), [Chandos](https://forgottenrealms.fandom.com/wiki/Chandos), [H'Catha](https://forgottenrealms.fandom.com/wiki/H%27Catha), [Selûne](https://forgottenrealms.fandom.com/wiki/Sel%C3%BBne_%28moon%29).
 
 ## 8. Ismert alakok
 
@@ -98,7 +98,7 @@
 
 ## 10. A Sewer Rats spinoffból
 
-A spinoff „mi lett volna, ha” részét mindenki ismeri; ezek a hozzá tartozó kánonelemek.
+A spinoff „mi lett volna, ha” részét a régi csapat ismeri; ezek a hozzá tartozó kánonelemek.
 
 - **Alina Bolgreth:** [Thay](https://forgottenrealms.fandom.com/wiki/Thay), [Red Wizards of Thay](https://forgottenrealms.fandom.com/wiki/Red_Wizards_of_Thay), [Thayan knight](https://forgottenrealms.fandom.com/wiki/Thayan_knight); [Mulan](https://forgottenrealms.fandom.com/wiki/Mulan).
 - **Quassin:** [Yuan-ti pureblood](https://forgottenrealms.fandom.com/wiki/Yuan-ti_pureblood); [Black Fingers](https://forgottenrealms.fandom.com/wiki/Black_Fingers); [Beshaba](https://forgottenrealms.fandom.com/wiki/Beshaba). A locket „húga”, Issamera: [Celestian](https://forgottenrealms.fandom.com/wiki/Celestian) papja.

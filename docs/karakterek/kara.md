@@ -25,7 +25,7 @@
 <br clear="right">
 
 <div class="hm-stat-tiles">
-<div class="hm-stat"><span class="hm-stat__k">AC</span><span class="hm-stat__v">21</span></div>
+<div class="hm-stat"><span class="hm-stat__k">AC</span><span class="hm-stat__v">21</span><span class="hm-stat__s">pajzzsal; 18, ha a pajzs helyett az All-Purpose Tool van a kezében (a Lightbringer mellett)</span></div>
 <div class="hm-stat"><span class="hm-stat__k">HP</span><span class="hm-stat__v">93</span><span class="hm-stat__s">Hit Dice 10d8</span></div>
 <div class="hm-stat"><span class="hm-stat__k">Speed</span><span class="hm-stat__v">30<small>ft.</small></span></div>
 <div class="hm-stat"><span class="hm-stat__k">Initiative</span><span class="hm-stat__v">+0</span><span class="hm-stat__s">Advantage, ha Kaya vagy Nero 30 ft-en belül van (Weapon of Warning)</span></div>
@@ -186,9 +186,11 @@ A prepared és a mindig prepared spellek; a többi lent, összecsukva.
 
 **Bájitalok és fogyóeszközök:** [Holy Water](https://5e.tools/items.html#holy%20water_xphb)
 
-**Egyéb felszerelés:** [Crossbow, Heavy](https://5e.tools/items.html#heavy%20crossbow_xphb) · [Backpack](https://5e.tools/items.html#backpack_xphb) · [Pouch](https://5e.tools/items.html#pouch_xphb) · [Brewer's Supplies](https://5e.tools/items.html#brewer%27s%20supplies_xphb) · [Rations](https://5e.tools/items.html#rations_xphb) ×7 · [Robe](https://5e.tools/items.html#robe_xphb) · [Blanket](https://5e.tools/items.html#blanket_xphb) · [Tinderbox](https://5e.tools/items.html#tinderbox_xphb) · [Tinker's Tools](https://5e.tools/items.html#tinker%27s%20tools_xphb) · [Lamp](https://5e.tools/items.html#lamp_xphb) · [Traveler's Clothes](https://5e.tools/items.html#traveler%27s%20clothes_xphb)
+**Egyéb felszerelés:** [Crossbow, Heavy](https://5e.tools/items.html#heavy%20crossbow_xphb) · [Backpack](https://5e.tools/items.html#backpack_xphb) · [Pouch](https://5e.tools/items.html#pouch_xphb) · [Brewer's Supplies](https://5e.tools/items.html#brewer%27s%20supplies_xphb) · [Rations](https://5e.tools/items.html#rations_xphb) ×7 · [Robe](https://5e.tools/items.html#robe_xphb) · [Blanket](https://5e.tools/items.html#blanket_xphb) · [Tinderbox](https://5e.tools/items.html#tinderbox_xphb) · [Tinker's Tools](https://5e.tools/items.html#tinker%27s%20tools_xphb) · [Lamp](https://5e.tools/items.html#lamp_xphb) · [Traveler's Clothes](https://5e.tools/items.html#traveler%27s%20clothes_xphb) · zhent bizonylat
 
 **[Lightbringer](https://5e.tools/items.html#lightbringer_pabtso)** (Kara fegyvere, eredetileg a Lost Mine of Phandelverből): +1 mace, sunburst alakú, tömör sárgaréz fejjel; Lathander papjának készült. Viselője parancsára fáklyányi fényt ad, és amíg világít, Undead ellen +1d6 Radiant sebzést okoz.
+
+**Zhent bizonylat:** a vuerthyli öntözőrendszer megjavításáért kapta; a szervezet értéklerakatát őrző helyőrségekben pénzre váltható.
 
 **Pénz:** 48 gp
 

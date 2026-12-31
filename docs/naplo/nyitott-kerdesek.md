@@ -34,17 +34,19 @@
 - **Mi volt [Fenni](../karakterek/fenni.md) látomása** a tömlöcben? A sötét hely, a csillagokat eltakaró fátyol, a másik bolygó, a reccsenés.
 - **Mi nincs rendjén a Zhentarimmal?** Nero a varázslók házában kezdte sejteni.
 - **Ki [Ailanthis](../kanon/npc-jegyzet.md#ailanthis),** és mit kísérletezik az illithiden?
-- **Miért zárták ketrecbe a bedint** a keleti kapunál?
+- **Mit keresett Vuerthylben a ketrecbe zárt bedin?** A zhentek szerint kémkedett. [Hassan](../kanon/npc-jegyzet.md#hassan-al-murr) szerint egy régi gyermekmese miatt kelt útra, így fogták el. Mit remélt ott találni?
 - **Milyen tárgyat akar visszaszerezni [Annabel](../kanon/npc-jegyzet.md#annabel)?**
 
 ---
 
 ## A romok alatt
 
-- **Miért rabolták el [Niemethet](../kanon/npc-jegyzet.md#niemeth),** és mit csináltak vele a műhelyben? Legfeljebb tíz napja van; tud-e segíteni rajta a Qahtan törzs csillagokban jártas bölcse?
+- **Mit csináltak [Niemethtel](../kanon/npc-jegyzet.md#niemeth) a műhelyben?** [Tarik naplója](../handoutok/tarik-naploja.md) szerint a [csápos](../kanon/npc-jegyzet.md#a-csapos) arra várt, hogy lejöjjetek érte, és magatokkal hozzátok azt, amire vár. Legfeljebb tíz napja van; tud-e segíteni rajta a Qahtan törzs csillagokban jártas bölcse?
 - **Ki a „kis árnyékszövő”, ki a „hold”, és mi a „gyászoló edény”,** amely érik?
-- **Miért voltak itt a kimentett bedinek?** Nem kérdeztétek meg tőlük.
-- **Hova menekült a [csápos](../kanon/npc-jegyzet.md#a-csapos),** és visszatér-e?
+- **Mi „a jel”,** amelyet az [Éhség](../kanon/npc-jegyzet.md#az-ehseg) felfalna, és amelyet a csápos meg akart óvni tőle?
+- **Kinek szólt a „Jelentsd!”?** Akit [Nero](../karakterek/nero.md) a gömbön át hallott, jelentést tesz valakinek.
+- **Mi lett a gubókban maradt emberekkel?** A barlangban humanoid alakokat láttatok bennük, de nem mertetek a közelükbe menni.
+- **Hova menekült a csápos,** és visszatér-e?
 - **Mi áll az [illithid](../kanon/bestiarium.md#mind-flayer) jegyzeteiben?** Deep Speech nyelvűek, és még senki sem olvasta el őket.
 - **Ki írta a Kutatóterem ó-netheri jegyzetét,** ha nem a [phaerimm](../kanon/bestiarium.md#phaerimm)? [Larry](../kanon/npc-jegyzet.md#larry) szerint lélekvisszhang-rituálét ír le, nem feltámasztást.
 - **Mikor és hogyan ér ide [Mirt](../kanon/npc-jegyzet.md#mirt) erősítése?** Napokig is tarthat, és Anaurochban a mágiaviharban egy spelljammer is lezuhanhat.
@@ -60,4 +62,4 @@
 
 ## Nero
 
-- **Mi az „isteni vér”?** [Tarik](../kanon/npc-jegyzet.md#tarik) szerint [Nero](../karakterek/nero.md) ereiben „egy isten vére, akit ölni teremtettek”, és a vér megmozdult a közelében. [Eligor](../karakterek/eligor.md) számon kérte, Nero megígérte, hogy később elmagyarázza.
+- **Mi az „isteni vér”?** [Tarik](../kanon/npc-jegyzet.md#tarik) szerint [Nero](../karakterek/nero.md) ereiben „egy isten vére, akit ölni teremtettek”, és a vér megmozdult a közelében. [Eligor](../karakterek/eligor.md) számon kérte: Nero bevallotta, hogy isteni eredetű a vére, de azt nem árulta el, melyik istené, és megígérte, hogy később elmagyarázza.

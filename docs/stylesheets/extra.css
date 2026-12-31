@@ -79,7 +79,7 @@
   background: color-mix(in srgb, var(--md-primary-fg-color) 92%, transparent);
   border-bottom: 1px solid var(--hm-border);
 }
-/* a menüpontok kiskapitálissal (Emp, 2026-12-06), nagy kezdőbetű nélkül (Emp, 2026-12-13) */
+/* a menüpontok kiskapitálissal, nagy kezdőbetű nélkül */
 .md-tabs__link { font-variant-caps: all-small-caps; letter-spacing: 0.04em; font-size: 0.8rem; }
 .md-header__topic:first-child, .md-header__title {
   font-family: "Cinzel", serif;
@@ -169,7 +169,7 @@
   line-height: 1.15;
   margin: 0;
   color: #ECE8DF;
-  /* sötét körvonal, hogy a világos képrészeken is olvasható legyen (Emp, 2026-12-06) */
+  /* sötét körvonal, hogy a világos képrészeken is olvasható legyen */
   -webkit-text-stroke: 0.14em rgba(11, 16, 32, 0.9);
   paint-order: stroke fill;
   text-shadow: 0 0 2px rgba(11, 16, 32, 0.9), 0 2px 14px rgba(11, 16, 32, 0.9), 0 0 32px rgba(11, 16, 32, 0.6);
@@ -252,7 +252,7 @@
 }
 @media screen and (max-width: 22em) { .md-typeset .hm-tiles { grid-template-columns: 1fr; } }
 
-/* Még nem elérhető menüpont (The Wonderbringer): látszik, de nem kattintható, mellette 🔜 (Emp, 2026-12-13; a The Flow 2026-12-14 óta elérhető) */
+/* Még nem elérhető menüpont (The Wonderbringer): látszik, de nem kattintható, mellette 🔜 (a The Flow 2026-12-14 óta elérhető) */
 .md-tabs__link[href$="hajo/"],
 .md-nav__link[href$="hajo/"] {
   pointer-events: none;
@@ -266,7 +266,7 @@
   font-variant-caps: normal;
 }
 .md-typeset .hm-soon { color: var(--hm-text-2); font-style: italic; }
-/* The Flow: elérhető, de még próbaváltozat, ezért 🚧 a menüpont mellett (Emp, 2026-12-14); a saját lapján a link címe ./ */
+/* The Flow: elérhető, de még próbaváltozat, ezért 🚧 a menüpont mellett; a saját lapján a link címe ./ */
 .md-tabs__link[href$="csillagterkep/"]::after,
 body:has(#hm-flow) .md-tabs__link[href="./"]::after,
 body:has(#hm-flow) .md-nav__link[href="./"]::after,
@@ -458,7 +458,7 @@ body:has(#hm-flow) .md-nav__link[href="./"]::after,
 }
 .hm-pc-card__abil b { color: var(--hm-text-2); font-weight: 600; font-size: 0.9em; }
 .hm-pc-card__abil > span { white-space: pre; }
-/* a kaszt főtulajdonsága erősebb kerettel (Emp, 2026-12-06) */
+/* a kaszt főtulajdonsága erősebb kerettel */
 .hm-pc-card__abil > span.is-primary { border-color: var(--pc-a); box-shadow: inset 0 0 0 1px var(--pc-a); background: color-mix(in srgb, var(--pc-a) 20%, transparent); font-weight: 700; }
 .hm-pc-card__abil > span.is-primary b { color: var(--hm-text); }
 
@@ -476,7 +476,7 @@ body:has(#hm-flow) .md-nav__link[href="./"]::after,
 .hm-xp-harc { background: var(--hm-danger); }
 .hm-xp-skill { background: var(--hm-primary); }
 .hm-xp-quest { background: var(--hm-accent); }
-/* megelőlegezett XP (Emp, 2026-12-13): a sávban sraffozott, a listában szaggatott keretes címke */
+/* megelőlegezett XP: a sávban sraffozott, a listában szaggatott keretes címke */
 .hm-xp-adv { background-image: repeating-linear-gradient(135deg, transparent 0 3px, color-mix(in srgb, var(--hm-surface) 55%, transparent) 3px 5px); }
 .md-typeset .hm-xp-tag { display: inline-block; font-family: Inter, sans-serif; font-size: 0.62rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--hm-accent); border: 1px dashed var(--hm-accent); border-radius: 4px; padding: 0 0.35rem; margin-right: 0.4rem; vertical-align: 1px; white-space: nowrap; }
 .md-typeset .hm-xp-lbl { display: flex; justify-content: space-between; gap: 0.8rem; font-size: 0.72rem; line-height: 1.4; color: var(--hm-text-2); margin-top: 0.35rem; font-family: Inter, sans-serif; font-weight: 400; letter-spacing: 0; }
@@ -635,7 +635,7 @@ body:has(.hm-beast-fig) .md-typeset h2 { clear: both; }
 .md-typeset .hm-now > p { margin: 0 0 0.5em; }
 .md-typeset .hm-now__label { font-family: "Cinzel", serif; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.72rem; color: var(--hm-accent); }
 .md-typeset .hm-now__where { font-family: Inter, sans-serif; font-variant-caps: all-small-caps; letter-spacing: 0.05em; font-weight: 600; font-size: 0.85rem; color: var(--hm-text-2); }
-/* a kristályszféra és a bolygó a hely előtt, külön kiemelőszínnel (Emp, 2026-12-06) */
+/* a kristályszféra és a bolygó a hely előtt, külön kiemelőszínnel */
 .md-typeset .hm-now__sphere { display: inline-block; margin-right: 0.6em; padding: 0 0.6em; border-radius: 999px; border: 1px solid var(--hm-sphere); color: var(--hm-sphere); background: color-mix(in srgb, var(--hm-sphere) 14%, transparent); }
 :root { --hm-sphere: #8FD3E8; }
 [data-md-color-scheme="default"] { --hm-sphere: #1F6F86; }
@@ -668,7 +668,7 @@ body:has(.hm-beast-fig) .md-typeset h2 { clear: both; }
 .md-typeset details.hm-session[open] .hm-session-teaser { display: none; }
 
 /* NPC-jegyzet: vágott portrék, csoport-alcímek, állapotjelvény */
-/* NPC-jegyzet: a portré a helykitöltő keretébe (11rem × 3:4) arányosan belefér, vágás nélkül (Emp, 2026-12-06) */
+/* NPC-jegyzet: a portré a helykitöltő keretébe (11rem × 3:4) arányosan belefér, vágás nélkül */
 .md-content:has(.hm-npc-page) .md-typeset .hm-beast-fig { width: 11rem; }
 .md-content:has(.hm-npc-page) .md-typeset .hm-beast-fig img { display: block; width: auto; height: auto; max-width: 100%; max-height: calc(11rem * 4 / 3); margin: 0 auto; }
 @media screen and (max-width: 35em) { .md-content:has(.hm-npc-page) .md-typeset .hm-beast-fig { width: 100%; } }
@@ -683,9 +683,9 @@ body:has(.hm-beast-fig) .md-typeset h2 { clear: both; }
 .md-typeset .hm-npc-status--eltunt { color: var(--hm-accent); }
 .md-typeset .hm-npc-status--ismeretlen { color: var(--hm-text-2); }
 [data-md-color-scheme="default"] .md-typeset .hm-npc-status--el { color: #2E7A4C; }
-/* egy NPC egy dobozban: a lebegő kép nem lóg át a következő bejegyzés mellé (Emp, 2026-12-06) */
+/* egy NPC egy dobozban: a lebegő kép nem lóg át a következő bejegyzés mellé */
 .md-typeset .hm-npc { display: flow-root; }
-/* az állapotjelvény a név mellett, nem alatta (Emp, 2026-12-06) */
+/* az állapotjelvény a név mellett, nem alatta */
 .md-typeset h3:has(+ .hm-npc-status) { display: inline-block; margin-right: 0.15rem; }
 .md-typeset h3 + .hm-npc-status { margin: 0; vertical-align: 0.25em; }
 
@@ -725,7 +725,7 @@ body:has(.hm-beast-fig) .md-typeset h2 { clear: both; }
 /* Újdonságok lap */
 .md-typeset .hm-news h2 { font-variant-numeric: lining-nums; }
 /* Újdonságok: a Foundry-újdonságok animált képe a sor alatt; kattintásra teljes méretben (2026-12-06) */
-.md-typeset img.hm-news-gif { display: block; width: auto; max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--hm-border); background: var(--hm-surface); margin: 0.3rem 0 0.6rem; }
+.md-typeset :is(img, video).hm-news-gif { display: block; width: auto; max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--hm-border); background: var(--hm-surface); margin: 0.3rem 0 0.6rem; }
 .md-typeset .hm-stat__v small { font-family: Inter, sans-serif; font-size: 0.45em; font-weight: 600; margin-left: 0.25em; color: var(--hm-text-2); }
 
 /* Karakterlap: spell slotok a felkészített spellek fölött, szintenként a karakter színével rajzolt jelekkel */
@@ -752,7 +752,7 @@ body:has(.hm-beast-fig) .md-typeset h2 { clear: both; }
   -webkit-user-select: none; user-select: none;
   margin: 0.4em 0 1em;
 }
-/* Handout: Larry megjegyzései smaragdzölddel (Emp, 2026-12-13) */
+/* Handout: Larry megjegyzései smaragdzölddel */
 .md-typeset .hm-handout .hm-larry { color: var(--hm-larry); }
 
 /* The Flow: a phlogiston-térkép, kattintható szférákkal; a szféra saját térképe ugyanabban a keretben nyílik (2026-12-14) */

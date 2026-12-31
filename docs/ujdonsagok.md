@@ -18,6 +18,39 @@ Mi változott a weboldalon és a Foundryban. A legújabb van felül.
 - **Kampánynapló:** két új gomb, A megbízás és a Nyitott kérdések. A második azt gyűjti, aminek még a végére kell járnotok.
 - **The Flow 🚧:** új menüpont, az eddig ismert űr térképe. Kattints egy szférára, és megnyílik a csillagtérképe. Még próbaváltozat.
 
+## 2026. 12. 20.
+
+**A Foundryban**
+
+- **Kaya, Afterimage Step:** ha egy találat 0 HP-ra vinne, a képesség magától elsül. Kaya 1 HP-n marad, a helyén pedig ott marad a halottnak látszó utóképe. A chatre kiíródik, hogy most 5 ft-ot léphetsz úgy, hogy közben nem kapsz opportunity attacket (a saját körödben ez +5 ft). Az utókép a régi meződön marad, és a harc végén eltűnik.
+
+    <video class="hm-news-gif" controls muted loop playsinline preload="none" poster="../assets/news/2026-12-20/afterimage-step.webp" width="1280" height="720" aria-label="Afterimage Step a Foundryban: egy démon csapása után Kaya ellép, az utóképe a helyén marad"><source src="../assets/news/2026-12-20/afterimage-step.mp4" type="video/mp4"></video>
+
+- **Kaya, Hellfire Halberd:** ha az alabárddal megölsz egy élőlényt (élőhalottat és konstruktumot nem), a lelkéből azonnal egy Lemure kel ki, pontosan a halott helyén. Harcban rögtön a kezdeményezési sor végére kerül, és még abban a körben cselekszik. Mindenkivel ellenséges, veled is. A Cleave második támadása és az Extra Attack is számít.
+
+    <video class="hm-news-gif" controls muted loop playsinline preload="none" poster="../assets/news/2026-12-20/hellfire-halberd.webp" width="1280" height="720" aria-label="Hellfire Halberd a Foundryban: Kaya három goblint öl meg, mindegyikből Lemure lesz"><source src="../assets/news/2026-12-20/hellfire-halberd.mp4" type="video/mp4"></video>
+
+- **Nero, Metamagic:** ha olyan spellt használsz, amelyre illik Metamagic, a barról kattintás után egy ablak megkérdezi, melyiket kéred, és mutatja a Sorcery Pointjaidat. A „Nothing” gombbal vagy 10 másodperc után nélküle megy tovább. A Transmuted Spellt a sebzés előtt külön ablak kínálja: itt válthatod a Fireballt például Cold sebzésűre, 1 Sorcery Pointért.
+
+    <video class="hm-news-gif" controls muted loop playsinline preload="none" poster="../assets/news/2026-12-20/transmuted-spell.webp" width="1280" height="720" aria-label="Transmuted Spell a Foundryban: Nero Cold sebzésűre váltja a Fireballt"><source src="../assets/news/2026-12-20/transmuted-spell.mp4" type="video/mp4"></video>
+
+- **Spellek a bar Custom fülén:** minden karakternél itt van az összes felkészített spell, már a cantripek is. A cantripek vannak elöl, utánuk szintenként, ábécében a többi. A cella jobb alsó sarkában a római szám a spell szintje. A szürke cellát most nem használhatod (például nincs szabad kezed a Somatic komponenshez); ha fölé viszed az egeret, kiírja, miért.
+
+    [![Kara felkészített spelljei a bar Custom fülén](assets/news/2026-12-20/spell-bar.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-20/spell-bar.webp)
+
+- **Kara, All-Purpose Tool:** a +1 csak akkor jár, ha a tool a kezedben van. A bar 2. fegyverslotjában a Lightbringer mellett találod; a nyíllal vagy a kis slotikonnal válthatsz rá, a pajzs ilyenkor lekerül. Kézben DC 15 és +7 spell attack, nélküle DC 14 és +6. Lightbringer és pajzs mellett nincs szabad kezed, ezért a Somatic komponenses spellek szürkék; Lightbringer és tool mellett varázsolhatsz, mert a tool focusnak számít.
+
+    [![A két fegyverslot és a hozzájuk tartozó spell save DC](assets/news/2026-12-20/all-purpose-tool.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-20/all-purpose-tool.webp)
+
+- **Új szekciók a karakterlapon:** a Features fülön külön szekcióban vannak a „Basic Actions” (Dash, Dodge, Help és társaik) és a „Unique Features” (ami csak ebben a kampányban létezik, például Kaya Afterimage Stepje vagy Fenni Mount és Dismountja). Bármelyiket átteheted máshová: jobb klikk, „Move to section…”.
+
+    [![A Basic Actions és a Unique Features szekció a karakterlapon](assets/news/2026-12-20/features-sections.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-20/features-sections.webp)
+
+- **Weapon of Warning (Kaya Morningstarja, Nero Clubja):** ha a fegyver attunement után nálad van (kézben tartani nem kell, csak ne a csomagban legyen), te és a 30 ft-on belüli szövetségeseid Advantage-dzsel dobtok Initiative-et. A Foundry magától számolja: két d20 gurul, és a nagyobbik számít.
+
+    [![Eligor Initiative-dobása két d20-szal, mellette egy goblin egyetlen d20-szal](assets/news/2026-12-20/weapon-of-warning.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-20/weapon-of-warning.webp)
+
+
 ## 2026. 12. 06.
 
 **A weboldalon**

@@ -1,4 +1,4 @@
-/* A sync_player_site.py generálja; kézzel ne szerkeszd. */
+/* Generált fájl. */
 /* A bal oldali menüben a karakterek neve elé kis portré kerül, a név a karakter színét kapja.
    Telefonon csak a menü első kinyitásakor, addig egyik portré sem töltődik le. */
 (function () {
