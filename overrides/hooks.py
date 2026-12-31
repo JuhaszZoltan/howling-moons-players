@@ -222,11 +222,11 @@ def _party(d):
 
 # ---------- newcomer guide ----------
 def _guide(d):
-    """Három bevezető egy lapon: mindhárom egyes szintű cím festett sávot kap a mottójával, a csapaté a portrésort is."""
+    """Bevezetők egy lapon: minden egyes szintű cím festett sávot kap a mottójával, a csapaté a portrésort is."""
     lead = d.find("blockquote")
     lead["class"] = "hm-guide__lead"
     lead.insert_before(*_frag('<p class="hm-guide__kick" data-search-exclude>Newcomer guide</p>'))
-    for h, look in zip(d.find_all("h1"), ("desert", "sky", "party")):
+    for h, look in zip(d.find_all("h1"), ("desert", "sky", "party", "camp")):
         motto = h.find_next_sibling()
         head = d.new_tag("div", attrs={"class": f"hm-guide__ch is-{look}"})
         h.insert_before(head)
@@ -237,6 +237,13 @@ def _guide(d):
         if look == "party" and _pcs:
             faces = "".join(f'<a href="../../karakterek/{p["key"]}/" style="{p["style"]}"><img src="../../{p["small"]}" alt="{p["name"]}" loading="lazy"></a>' for p in _pcs)
             head.append(*_frag(f'<nav class="hm-guide__pcs" aria-label="A csapat" data-search-exclude>{faces}</nav>'))
+    for t in d.find_all("table"):  # három vagy több oszlop telefonon soronként egy kártya, az oszlop nevével
+        heads = [x.get_text(strip=True) for x in t.find_all("th")]
+        if len(heads) > 2:
+            t["class"] = "hm-cards"
+            for row in t.find("tbody").find_all("tr"):
+                for head, cell in zip(heads, row.find_all("td")):
+                    cell["data-l"] = head
     at = d.find(id=re.compile("^realmspace"))
     if at:
         at.find_next_sibling("ol").insert_after(*_frag(
@@ -398,7 +405,7 @@ def on_page_content(html, page, config, files):
     me = _pc_of(page)
     if me:
         return _sheet(_soup(html), me)
-    if uri == GUIDE:  # a sablon csak az első egyes szintű cím alcímeit tenné a tartalomjegyzékbe; közös gyökér alatt mindhárom látszik
+    if uri == GUIDE:  # a sablon csak az első egyes szintű cím alcímeit tenné a tartalomjegyzékbe; közös gyökér alatt mind látszik
         root = AnchorLink("Newcomer guide", "", 1)
         root.children = list(page.toc)
         page.toc.items = [root]

@@ -1,6 +1,6 @@
 > Bevezető azoknak, akik most csatlakoznak a kampányhoz, vagy csak most ismerkednek a világával. Nem szabálykönyv és nem lexikon: arra jó, hogy az első ülésen otthonosan mozogj a nevek és a hangulat között.
 >
-> Három rész: elöl a világ, ahol járunk (Forgotten Realms), aztán a csillagok fölötte ([Spelljammer](#spelljammer)), végül akikkel játszani fogsz ([A csapat](#a-csapat)).
+> Négy rész: elöl a világ, ahol járunk (Forgotten Realms), aztán a csillagok fölötte ([Spelljammer](#spelljammer)), akikkel játszani fogsz ([A csapat](#a-csapat)), végül egy kezdőbarát kasztútmutató ([Assassin](#assassin)).
 
 # Forgotten Realms
 
@@ -210,62 +210,25 @@ További részletek, linkekkel: [Spelljammer-szószedet](../kanon/spelljammer.md
 - **Tárgyalás.** Eligor a kampány egyik legjobb szószólója, Nero megfélemlít.
 - **Felderítés és utazás.** Fenni érzékei és tájékozódása, Kaya nyomozókészsége, Pass without Trace, Tiny Hut.
 
-## Hol van hely egy új karakternek
+## Ami hiányzik belőle
 
-Ezek a csapat összetételéből adódó rések. Nem kötelező egyiket sem betömnöd: a legjobb karakter az, akit szívesen játszol.
+Ezek a csapat összetételéből adódó rések. Jó tudni róluk, amikor tervezünk, de nem kötelező egyiket sem betömnöd.
 
-- **Nincs „tudós” mágus (INT).** Nincs wizard vagy artificer. Az Arcanát és a Historyt Eligor viszi, de Identify és Find Familiar senkinél nincs, és a rituálék köre szűk.
+- **Nincs „tudós” mágus (INT).** Az Arcanát és a Historyt Eligor viszi, de Identify és Find Familiar senkinél nincs, és a rituálék köre szűk.
 - **Egyetlen ember ellenmágiája.** Counterspell csak Eligornál van. Varázsló ellenfelek ellen jól jön egy második.
 - **Zárak, csapdák, lopakodás.** **Thieves' Tools jártassága senkinek sincs**, a Sleight of Hand legfeljebb +4, és Kaya nehéz páncélban lopakodik.
-- **Egy célpontra koncentrált sebzés.** A csapat sebzése inkább területi. Az erős bossok az első néhány „mindent vagy semmit” varázslatot (Hypnotic Pattern, Phantasmal Killer) Legendary Resistance-szel elnyelik; ilyenkor megbízható, nagy egycélpontos sebzés kell (paladin smite, rogue sneak attack, warlock).
-- **Mentődobások.** Nerónak és Kayának +0 a WIS-mentője. Egy paladin aurája mindenkin sokat javítana.
+- **Egy célpontra koncentrált sebzés.** A csapat sebzése inkább területi. Az erős bossok az első néhány „mindent vagy semmit” varázslatot (Hypnotic Pattern, Phantasmal Killer) Legendary Resistance-szel elnyelik; ilyenkor megbízható, nagy egycélpontos sebzés kell.
+- **Mentődobások.** Nerónak és Kayának +0 a WIS-mentője.
 - **Mozgékonyság.** Repülni csak Eligor lantjának egy-egy töltetével lehet, teleportálni csak Misty Steppel és Dimension Doorral.
 - **Nature és Medicine:** mindenkinek alacsony.
 - **A csillagok között** az isteni mágia bizonytalanabb, mint az arkán.
 
-## Karakterötletek
-
-A 2024-es *Player's Handbook* a standard. Régi könyvből az használható, aminek nincs új változata.
-
-### Wizard
-
-- **Mit pótol:** a rituálékat (Identify, Find Familiar, Detect Magic; a varázskönyvéből előkészítés nélkül is rituálézhat), a tudást (Arcana, History), a második Counterspellt, és magával hozza a Wall of Force-t meg a Banishmentet.
-- **Alosztály:** Abjurer (védőpajzs, ellenmágia), Diviner (Portent: két előre dobott d20), Evoker (rombolás; ezt Nero már csinálja), vagy a *Heroes of Faerûn* Bladesingere (elf eredetű kardtáncos mágus).
-- **Kötődés:** netheri romok, mythallarok, csillaghajók helmjei: egy kíváncsi mágusnak terített asztal.
-
-### Rogue
-
-- **Mit pótol:** Thieves' Tools, csapdák, zárak, Expertise, lopakodás; a Sneak Attack egycélpontos sebzése. Evasionnel és Uncanny Dodge-dzsal nehéz megölni.
-- **Alosztály:** Thief, Arcane Trickster (egy kis arkán mágia), Soulknife (pszionikus pengék). A *Heroes of Faerûn* Scion of the Three-jét (Bane, Bhaal, Myrkul) Nero háttere miatt előbb beszéljük meg.
-
-### Artificer
-
-- **Mit pótol:** az INT-tudást, a Thieves' Tools és a Tinker's Tools jártasságot, rituálékat (Detect Magic, Identify); a Replicate Magic Itemmel varázstárgyakat is készít. A mágiája arkán.
-- **Alosztály:** az *Eberron: Forge of the Artificer* (2025) változata használható; a Cartographer (térképek, navigáció) a csillaghajózáshoz a leghangulatosabb.
-- **Kötődés:** Gond, a feltalálás istene, a hajók és a helmek; a Realmsben is otthon van (Lantan, Gond hívei).
-
-### Warlock
-
-- **Mit pótol:** megbízható távolsági egycélpontos sebzés (Eldritch Blast invokációkkal), második Counterspell, short restenként visszatöltődő slotok; a Pact of the Tome rituálékat is ad.
-- **Kötődés:** a patrónus kész kampányhorog (Great Old One, Fiend, Archfey, Celestial).
-
-### Paladin
-
-- **Mit pótol:** az Aura of Protection (a CHA-módosítód 10 lábon belül minden szövetségesnek minden mentőre), a Divine Smite egycélpontos sebzése, Lay on Hands.
-- **Ellene szól:** a harmadik páncélos frontharcos lenne, és a mágiája isteni.
-- **Alosztály:** Devotion, Vengeance, vagy a *Heroes of Faerûn* Oath of the Noble Geniese (calimshani dzsinnmágia; egy sivatagban kifejezetten hangulatos).
-
-### Druid
-
-- **Miért:** a Circle of the Stars csillagképekből merít, a csillaghajózáshoz tökéletes; Nature, Medicine, gyógyítás, Wild Shape-pel felderítés. A szerepe részben átfed Karáéval és Fenniével.
-
-**További alosztályok a *Heroes of Faerûn*ből:** College of the Moon (bard), Knowledge Domain (cleric; Gond, Mystra, Oghma), Banneret (fighter), Winter Walker (ranger), Spellfire Sorcery (sorcerer).
-
 ## Nép, szint, felszerelés
 
+- **Szabálykönyv:** a 2024-es *Player's Handbook* a standard. Régi könyvből az használható, aminek nincs új változata.
 - **Torili népek** (PHB 2024): ember, elf, törp, gnóm, félszerzet, tiefling, aasimar, dragonborn, goliát, ork. Anaurochban ezek a legkézenfekvőbbek.
 - **Csillaghajós népek** (*Astral Adventurer's Guide*): egy sivatagban feltűnő jelenség lennél, ehhez erős belépési történet kell; a csillagok között viszont otthon leszel.
-- **Háttér és featek:** a 2024-es háttér adja a tulajdonságemeléseket és egy Origin featet; a 4. és a 8. szinten ASI vagy feat jár.
+- **Háttér és featek:** a 2024-es háttér adja a tulajdonságemeléseket és egy Origin featet; a 4. és a 8. szinten ASI vagy feat jár (a rogue-nak a 10.-en is).
 - **Szint és felszerelés:** a kezdő szintet és a varázstárgyakat velem beszéled meg, hogy ne lógj ki a csapatból.
 
 ## Olvasnivaló az első ülés előtt
@@ -301,5 +264,154 @@ Ami a 3. kiadás után meg fog lepni az 5e 2024-es szabályaiban:
 - **Online, Foundry VTT-ben,** egymástól távol. Az első ülés előtt érdemes egy rövid próbabelépés.
 - **Közös XP:** mindenki ugyanannyi tapasztalati pontot kap, és szintet csak biztonságos helyen lehet lépni.
 - **Kérdezz nyugodtan:** a szabályokról, a világról vagy a karakteredről jobb az első ülés előtt beszélni, mint közben keresgélni.
+
+# Assassin
+
+*Egy pontos döfés többet ér, mint tíz kapkodó.*
+
+## Mit tud, és mit nem
+
+Az **Assassin** a rogue egyik alosztálya (*Player's Handbook* 2024). Nem feltétlenül bérgyilkos: lehet kém, fejvadász vagy felderítő is, aki ott csap le, ahol a legjobban fáj. Pont azt hozza, ami a csapatból [hiányzik](#ami-hianyzik-belole): zárakat, csapdákat, lopakodást, és nagy sebzést egyetlen célponton.
+
+- **Erős:** az első kör. Hamar kerül sorra, és aki még nem lépett, azt Advantage-dzsel támadja.
+- **Erős:** a harcon kívül. Betör, álcázza magát, hangot és kézírást utánoz.
+- **Gyenge:** közepes HP és AC. Nem tank: üt, és odébbáll.
+- **Gyenge:** a WIS-mentő. Ezért kerül szóba lentebb a Resilient és a Mage Slayer.
+
+**Ha a 3. kiadásból ismered:** ott az Assassin prestige class volt, gonosz jellemmel és három környi megfigyeléssel. Itt egyik sincs. A Sneak Attack élőholtakra és konstrukciókra is hat, és nincs hozzá 30 lábas határ.
+
+## Pár szó, ami végig előkerül
+
+- **Kör és turn:** a kör (round) az, amikor mindenki egyszer sorra kerül; a turn ebből az, amikor te jössz.
+- **Action, Bonus Action, Reaction:** egy turnödben egy nagy és egy kis cselekvésed van, meg mozgásod. A Reaction más turnjében is elsüthető, körönként egyszer.
+- **Advantage / Disadvantage:** két d20-szal dobsz, és a jobbat / a rosszabbat tartod meg.
+- **DC és mentő:** a DC a szám, amit el kell érned. A mentő (saving throw) az a dobás, amellyel kivédesz valamit, például DEX-mentő egy robbanás ellen.
+- **Prone:** a földön fekszik. Közelről Advantage-dzsel ütik, távolról Disadvantage-dzsel lövik.
+
+## A Sneak Attack három szabálya
+
+Ha csak egy dolgot jegyzel meg ebből a részből, ez legyen az.
+
+1. **Finesse vagy Ranged fegyver kell hozzá.** Shortsword, rapier, dagger, shortbow: mind jó.
+2. **Kell egy ok.** Vagy Advantage-ed van a dobásra, vagy a célpont mellett (5 lábon belül) áll egy cselekvőképes társad, és nincs Disadvantage-ed. Kaya, Kara és Bundás szinte mindig ott áll valaki mellett, úgyhogy ez ritkán gond.
+3. **Turnönként egyszer jár.** A saját turnödben tehát csak egy találatodra, de ha valaki más turnjében ütsz, például Opportunity Attackkal, akkor is megkapod.
+
+10. szinten ez **+5d6**, átlagosan 17–18 sebzés. Kritikus találatnál ezek a kockák is duplázódnak.
+
+## Így néz ki egy turnöd
+
+### Az első kör
+
+Az **Assassinate** Advantage-et ad az Initiative-re. Az első körben mindenki ellen Advantage-dzsel támadsz, aki még nem lépett, és ha a Sneak Attack talál, a szinted is hozzáadódik a sebzéshez (10. szinten +10).
+
+1. Válaszd ki a legfontosabb ellenfelet, aki még nem lépett: a varázslót vagy a vezért, ne a legközelebbi gyalogost.
+2. Támadj. Az Advantage már megvan, erre ne költs semmit.
+3. A Bonus Actionöd szabad: Disengage-dzsel vagy Hide-dal tűnj el, mielőtt visszaütnek.
+
+Ha lassabb voltál a célpontnál, az Advantage elveszett, de a +10 nem: az az első kör végéig minden Sneak Attackre jár.
+
+### A többi kör
+
+Mindig ugyanaz a kérdés: miből lesz most Sneak Attack? Felülről lefelé nézd végig.
+
+| Helyzet | Mit tegyél |
+| --- | --- |
+| Társ áll a célpont mellett | Támadj. A Bonus Actionöd a menekülésé: Disengage, Dash vagy Hide. |
+| Nincs ott senki | **Steady Aim** (Bonus Action): Advantage a következő támadásodra. Csak akkor használhatod, ha ebben a turnödben még nem mozogtál. A 9. szinttől utána már léphetsz, tehát a sorrend: Steady Aim, mozgás, támadás. |
+| Van hol elbújni | **Hide** (Bonus Action): legalább háromnegyed fedezék, teljes takarás, sötét vagy sűrű köd kell hozzá, és egyetlen ellenfél se lásson. Ha sikerül, a következő támadásod Advantage-es; utána már nem vagy rejtve. |
+| Már eltaláltad egy Vex fegyverrel | A következő támadásod ugyanarra a célpontra Advantage-es. |
+
+### Cunning Strike: kocka helyett hatás
+
+Amikor a Sneak Attack talál, egy kockát elcserélhetsz egy hatásra. A mentő DC-je 8 + DEX + proficiency, 20-as DEX-szel **17**.
+
+- **Withdraw:** a Speeded feléig elmozogsz, Opportunity Attack nélkül. A legbiztosabb választás, ha nem akarsz ott maradni.
+- **Trip:** legfeljebb Large célpont, DEX-mentő, különben Prone. Akkor jó, ha közelharcos társak jönnek utánad: ők Advantage-et kapnak. A távolról lövőknek viszont árt.
+- **Poison:** CON-mentő, különben Poisoned, tehát egy percig Disadvantage-dzsel támad (minden turnje végén újra dobhat). A Poisoner's Kit legyen nálad. Élőholtak és konstrukciók gyakran immunisak rá.
+
+### Amikor téged ütnek
+
+- **Uncanny Dodge** (Reaction): egy találat sebzését megfelezed. Körönként egy van belőle, a legnagyobb ütésre tartogasd.
+- **Evasion:** ha egy területi hatás DEX-mentőt kér a fele sebzésért, sikernél semmit, kudarcnál a felét kapod.
+
+## Ajánlott karakter 10. szinten
+
+Ez egy kész, működő összeállítás, emberrel. Nem kötelező, de ha ezt követed, nem lehet vele nagyot hibázni.
+
+| | Ajánlás | Miért |
+| --- | --- | --- |
+| **Tulajdonságok** | STR 8, DEX 15, CON 14, INT 10, WIS 14, CHA 10 (point buy) | A DEX a támadásod, a sebzésed, az AC-d és a lopakodásod. |
+| **Háttér** | **Wayfarer:** +2 DEX, +1 WIS, Lucky | Az utcán nőttél fel; Stealth és Insight jár vele. A **Criminal** ugyanilyen jó: Alert, Stealth, Sleight of Hand; ott a +1 CON-ra vagy INT-re megy, WIS-re nem. |
+| **Ember** | **Alert** Origin featnek, plusz egy skill | Az Alert +4 Initiative-et ad 10. szinten. Criminal háttérnél ide a Lucky kerül. Az ember minden Long Rest után Heroic Inspirationt is kap: egy kockát újradobhat. |
+| **Skillek** | Stealth, Insight, Sleight of Hand, Perception, Investigation, Deception, Acrobatics | Hét jár: kettő a háttértől (Wayfarernél Stealth és Insight), négy a rogue-tól, egy az embertől. |
+| **Expertise** (négy) | Stealth, Sleight of Hand, Perception, Deception | Ha Kaya és Fenni mellett nem akarsz még egy éles szemet, a Perception helyett legyen Acrobatics. |
+| **4. szint** | **Skulker** (+1 DEX) | 10 láb Blindsight, harcban Advantage az elrejtőzésre. |
+| **8. szint** | **+2 DEX** | Ezzel 20 a DEX-ed. |
+| **10. szint** | **Resilient (WIS)** vagy **Mage Slayer** | A rogue a 10. szinten is kap featet. A Resilient jártasságot ad a WIS-mentőre; a 15. szinten ezt a rogue magától is megkapja, tehát addig segít. A Mage Slayer pihenőnként egyszer sikerre fordít egy elrontott INT-, WIS- vagy CHA-mentőt, és nehezíti az ellenfél Concentrationjét; a +1 DEX-e viszont elvész, mert a DEX 20 fölé nem megy. |
+
+**Ha inkább íjász lennél:** a Skulker helyett vagy a 10. szinten **Sharpshooter**. Nem zavar a fedezék, a nagy távolság és az sem, ha valaki melletted áll.
+
+Ezzel a karakterrel nagyjából ezek a számaid:
+
+| Mi | Mennyi |
+| --- | --- |
+| Támadás | +9 (+1-es fegyverrel +10) |
+| AC / HP | 17 (studded leather) / 73 |
+| Initiative | +9, Advantage-dzsel |
+| Stealth | +13; a **Reliable Talent** miatt soha nem kevesebb 23-nál |
+| Sebzés egy Sneak Attackkel | shortsworddel átlagosan 26, az első körben 36 |
+
+A Reliable Talent a legkényelmesebb képességed: ha jártas vagy valamiben, a 9-es vagy kisebb dobás 10-esnek számít. A Hide DC 15-ös próbáját így el sem tudod rontani, ha van hol elbújnod.
+
+## Fegyverek és felszerelés
+
+- **Közelre: shortsword és dagger.** A dagger **Nick** tulajdonsága miatt egy Attack actionnel mindkettővel támadsz, és a Bonus Actionöd megmarad. Két dobás, két esély a Sneak Attackre. A sorrend: **előbb a shortsword, aztán a dagger**. Ha a shortsword talál, a **Vex** miatt a dagger már Advantage-dzsel megy ugyanarra a célpontra.
+- **Távolra: shortbow.** Ugyanannyit sebez, mint a shortsword, 80 lábról. Legyen nálad akkor is, ha közelharcos vagy.
+- **Weapon Mastery:** egyszerre két fegyverfajtát választhatsz, Long Rest után cserélheted őket. Alapnak shortsword és dagger.
+- **Páncél:** studded leather. A nehezebbhez nincs jártasságod.
+- **Mindig legyen nálad:** Thieves' Tools, Poisoner's Kit, Disguise Kit, kötél, két-három gyógyital.
+
+**Varázstárgyak, amelyeknek örülni fogsz.** Hogy mivel kezdesz, azt velem beszéled meg.
+
+| Tárgy | Miért |
+| --- | --- |
+| **+1 shortsword** vagy **+1 shortbow** | Mindig jó, és nem kell hozzá hangolódás. |
+| **Goggles of Night** | Az ember nem lát a sötétben, te pedig ott szeretnél dolgozni. |
+| **Cloak of Elvenkind** vagy **Boots of Elvenkind** | Advantage a lopakodásra a harcon kívül is. A csizmához nem kell hangolódás. |
+| **Cloak of Protection** | +1 AC és +1 minden mentőre. |
+| **Hat of Disguise** | Pillanatok alatt más arcot vehetsz fel. |
+| **Dagger of Venom**, **Cloak of Displacement** | Ritkább darabok, inkább későbbi célok. |
+
+## Együtt a csapattal
+
+- **Kaya** és **Kara** a frontvonal: ha egyikük a célpont mellett áll, megvan a Sneak Attack. Kaya az Interceptionnel téged is véd, ha mellette maradsz.
+- **Kara Guided Strike-ja** +10-et adhat egy elvétett támadásodra. Szólj neki, ha épp a nagy ütésed ment mellé.
+- **Fenni** Pass without Trace-e az egész csapatnak +10 Stealth. Ezzel lehet igazi rajtaütést szervezni: akit meglepünk, az Disadvantage-dzsel dob Initiative-et, te pedig Advantage-dzsel. Bundás rohama Prone-ba löki a célpontot, ami közelről újabb Advantage.
+- **Nero** Greater Invisibilityje rajtad majdnem minden támadásodra Advantage. A Darknessében a legtöbben vakok, de a Skulker Blindsightjával te 10 lábon belül látsz benne.
+- **Eligor** Bardic Inspirationje megmenthet egy elvétett támadást, a lantja pedig láthatatlanná tehet egy beszivárgáshoz. Akit elkábított a Hypnotic Patternnel, azt ne üsd meg, mert magához tér.
+
+## A harcon kívül
+
+- **Zárak és csapdák:** ez a te területed, a csapatban más nem ért hozzá. Ha gyanús egy ajtó, szólj, mielőtt valaki kinyitja.
+- **Előőrs:** menj előre, de ne túl messzire. Egy környi távolságból még visszaérsz, vagy odaérnek hozzád.
+- **Álca:** a Disguise Kithez jártas vagy, és a 9. szinttől egyórányi megfigyelés után bárki hangját és kézírását hibátlanul utánzod. Eligor beszél, te közben valaki más vagy.
+- **Kérdezz:** „Van árnyék az ajtó mellett?”, „Fel tudok mászni a tetőre?” A rogue abból él, hogy a környezetet használja, és ha nem mondtam el valamit, attól még ott lehet.
+
+## Gyakori kezdő hibák
+
+- **Előre rohansz egyedül.** Társ nélkül nincs, aki mellett Sneak Attack járna, és te vagy az egyetlen célpont.
+- **A Bonus Actionöd kárba megy.** Szinte minden körben van mire költeni: Steady Aim, Hide, Disengage vagy Dash.
+- **Mozogsz, aztán jut eszedbe a Steady Aim.** Fordítva kell.
+- **Elsütöd a Reactionödet egy apró ütésre,** és a nagyra már nincs Uncanny Dodge.
+- **Mindig Disadvantage-dzsel lősz,** mert egy ellenfél ott áll melletted, és így Sneak Attack sincs. Előbb lépj el Disengage-dzsel, vagy válts kardra.
+- **Megijedsz a sok lehetőségtől.** Kezdésnek elég ennyi: támadj arra, aki mellett társad áll, aztán Disengage, és lépj el.
+
+## Merre tovább
+
+- **11. szint:** 6d6 Sneak Attack, és egyszerre két Cunning Strike-hatás, például Trip és Withdraw.
+- **13. szint:** a Poison hatásod kudarcnál 2d6 mérgezéssebzést is okoz, és átüti az ellenállást.
+- **15. szint:** **Slippery Mind**: jártasság a WIS- és a CHA-mentőkre. Ha a 10. szinten Resilientet választottál, ekkor érdemes megbeszélned velem a cseréjét.
+- **17. szint:** **Death Strike**: az első körben a Sneak Attacked CON-mentőt kér, kudarcnál a sebzés duplázódik.
+- **Multiclass:** az első karaktereddel ne bonyolítsd. A rogue minden szinten ad valamit.
 
 Üdv a fedélzeten!
