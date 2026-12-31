@@ -167,6 +167,24 @@ body.pg-sheet .md-typeset .hs :is(h2, h3) { border: 0; padding: 0; }
   .hs-lvs { columns: 2 7rem; column-gap: .9rem; }
 }
 /* nyomtatás: A4, fehér papír, két oldal; csak a szín marad jelzésnek */
+
+/* ============ Newcomer guide: három fejezet, festett fejezetsávval ============ */
+.md-typeset .hm-guide__kick { margin: 0 0 .4rem; font-size: .8rem; font-weight: 700; color: var(--hm-accent); }
+.md-typeset blockquote.hm-guide__lead { margin: 0 0 2rem; padding: 0; border: 0; background: none; box-shadow: none; outline: 0; color: var(--hm-text); font-size: 1.05rem; line-height: 1.6; }
+.md-typeset .hm-guide__ch { position: relative; isolation: isolate; display: grid; align-content: end; min-height: 13rem; margin: 3.5rem 0 1.8rem; padding: 1.4rem 1.5rem 1.2rem; overflow: hidden; color: #F6EFE2; background: #0B1020 50% 100% / cover no-repeat; }
+.md-typeset .hm-guide__lead + .hm-guide__ch { margin-top: 0; }
+.md-typeset .hm-guide__ch::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(8, 11, 24, .05) 20%, rgba(8, 11, 24, .82)); }
+.hm-guide__ch.is-desert { background-image: url("../assets/hero.webp"); } @media (max-width: 48em) { .hm-guide__ch.is-desert { background-image: url("../assets/hero-m.webp"); } }
+.hm-guide__ch.is-sky { background-image: url("../assets/bands/log.webp"); background-position: 20% 30%; }
+.hm .md-typeset .hm-guide__ch h1 { margin: 0; color: #F6EFE2; text-shadow: 0 1px 12px rgba(0, 0, 0, .55); } .md-typeset .hm-guide__ch .headerlink { color: #F6EFE2; }
+.md-typeset .hm-guide__motto { margin: .3rem 0 0; font-size: 1.05rem; color: #E9DFCB; }
+.hm-guide__ch.is-party { background: linear-gradient(120deg, #1B2036, #2A1E33); }
+.md-typeset .hm-guide__pcs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .5rem; order: -1; margin-bottom: 1rem; }
+.md-typeset .hm-guide__pcs a { display: block; } .md-typeset .hm-guide__pcs img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% 12%; border-bottom: 3px solid var(--pc-a, #C9A66B); }
+.md-typeset .hm-guide__fig { margin: 1.2rem auto; width: min(100%, 30rem); } .md-typeset .hm-guide__fig img { display: block; width: 100%; }
+.pg-guide .md-typeset h2 { scroll-margin-top: 4rem; }
+@media (max-width: 44em) { .md-typeset .hm-guide__ch { min-height: 9.5rem; padding: 1rem 1rem .9rem; margin-top: 2.6rem; } .md-typeset .hm-guide__pcs { gap: .3rem; } }
+
 @media print {
   @page { size: A4; margin: 10mm; }
   html, body { color-scheme: light !important; } html, body, .md-main, .md-container, .md-content { background: #fff !important; }

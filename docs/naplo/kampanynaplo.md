@@ -12,7 +12,7 @@ hide:
 > **Kérés:** olvassátok el, és ha szerintetek valami kimaradt, rosszul emlékszem rá, vagy a karakteretek mást tud róla, írjátok meg!
 
 
-[A megbízás →](megbizas.md){ .md-button .hm-log-link } [Nyitott kérdések →](nyitott-kerdesek.md){ .md-button .hm-log-link }
+[A megbízás →](megbizas.md){ .md-button .hm-log-link } [Nyitott kérdések →](nyitott-kerdesek.md){ .md-button .hm-log-link } [Newcomer guide →](newcomer-guide.md){ .md-button .hm-log-link }
 
 ## A csapat állása {#a-csapat-allasa}
 

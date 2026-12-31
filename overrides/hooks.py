@@ -3,8 +3,10 @@ a napló fejezetszámai, a bestiárium kártyái és a karakterlap. Az adat mind
 import re
 
 from bs4 import BeautifulSoup, Tag
+from mkdocs.structure.toc import AnchorLink
 
 PCS_INDEX = "karakterek/index.md"
+GUIDE = "naplo/newcomer-guide.md"
 FULL = {"STR": "Strength", "DEX": "Dexterity", "CON": "Constitution", "INT": "Intelligence", "WIS": "Wisdom", "CHA": "Charisma"}
 _pcs = []
 _faces = set()
@@ -218,6 +220,30 @@ def _party(d):
         x["data-search-exclude"] = ""
 
 
+# ---------- newcomer guide ----------
+def _guide(d):
+    """Három bevezető egy lapon: mindhárom egyes szintű cím festett sávot kap a mottójával, a csapaté a portrésort is."""
+    lead = d.find("blockquote")
+    lead["class"] = "hm-guide__lead"
+    lead.insert_before(*_frag('<p class="hm-guide__kick" data-search-exclude>Newcomer guide</p>'))
+    for h, look in zip(d.find_all("h1"), ("desert", "sky", "party")):
+        motto = h.find_next_sibling()
+        head = d.new_tag("div", attrs={"class": f"hm-guide__ch is-{look}"})
+        h.insert_before(head)
+        head.append(h.extract())
+        if motto is not None and motto.name == "p" and motto.find("em", recursive=False):
+            motto["class"] = "hm-guide__motto"
+            head.append(motto.extract())
+        if look == "party" and _pcs:
+            faces = "".join(f'<a href="../../karakterek/{p["key"]}/" style="{p["style"]}"><img src="../../{p["small"]}" alt="{p["name"]}" loading="lazy"></a>' for p in _pcs)
+            head.append(*_frag(f'<nav class="hm-guide__pcs" aria-label="A csapat" data-search-exclude>{faces}</nav>'))
+    at = d.find(id=re.compile("^realmspace"))
+    if at:
+        at.find_next_sibling("ol").insert_after(*_frag(
+            '<figure class="hm-guide__fig"><a href="../../csillagterkep/"><img src="../../assets/flow/realmspace-chart.webp" width="2400" height="2400" loading="lazy" '
+            'alt="A Realmspace térképe: a nap, körülötte nyolc bolygó pályája és a kristályhéj"></a><figcaption>A Realmspace. A nagyítható térkép: The Flow.</figcaption></figure>'))
+
+
 # ---------- karakterlap ----------
 def _table(t):
     return [tr.find_all(["td", "th"]) for tr in t.find_all("tr")]
@@ -343,7 +369,7 @@ def _sheet(d, me):
 
 PAGES = {"index.md": ("home", _home), "naplo/kampanynaplo.md": ("log", _log), "kanon/bestiarium.md": ("bestiary", _bestiary),
          "kanon/npc-jegyzet.md": ("npc", _npc), "handoutok/index.md": ("handouts", _handouts),
-         PCS_INDEX: ("page", _party)}
+         GUIDE: ("guide", _guide), PCS_INDEX: ("page", _party)}
 
 
 def _pc_of(page):
@@ -372,6 +398,10 @@ def on_page_content(html, page, config, files):
     me = _pc_of(page)
     if me:
         return _sheet(_soup(html), me)
+    if uri == GUIDE:  # a sablon csak az első egyes szintű cím alcímeit tenné a tartalomjegyzékbe; közös gyökér alatt mindhárom látszik
+        root = AnchorLink("Newcomer guide", "", 1)
+        root.children = list(page.toc)
+        page.toc.items = [root]
     if uri in PAGES:
         d = _soup(html)
         PAGES[uri][1](d)

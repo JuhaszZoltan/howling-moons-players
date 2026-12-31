@@ -11,6 +11,7 @@ Mi változott a weboldalon és a Foundryban. A legújabb van felül.
 
 **A weboldalon**
 
+- **Newcomer guide:** új lap a Kampánynapló alatt azoknak, akik most ismerkednek a világgal: Forgotten Realms, Spelljammer és a csapat, röviden. Annak is jó, aki csak felfrissítené, mi történt 1372 óta.
 - **Handoutok, eredetiben is:** Tarik naplóján, az ó-netheri lapokon, a kristálylemezen, a Smaragdszemű meséjén és az illithid jegyzetein gombbal válthattok az eredeti írás és a magyar szöveg között.
 
 ## 2026. 12. 30.
