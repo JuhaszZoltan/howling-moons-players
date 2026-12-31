@@ -277,7 +277,7 @@ hide:
 
 - A 6. sessionben a műhelyben várt rátok: készenléti villámmal és pszichikus lökéssel fogadott az ajtóban, és varázsolt is.
 - Amikor Eligor gömbje szétzúzta az asztali gömbjét, a bábjai felszabadultak. Mielőtt körbezártátok volna, egy fájdalmas villanással elmenekült.
-- A jegyzetei nálatok vannak, Deep Speech nyelven; még senki sem olvasta őket.
+- A jegyzetei nálatok vannak, Deep Speech nyelven; Eligor felolvasta nektek, ami bennük áll.
 
 </div>
 

@@ -7,6 +7,12 @@ hide:
 
 Mi változott a weboldalon és a Foundryban. A legújabb van felül.
 
+## 2026. 12. 31.
+
+**A weboldalon**
+
+- **Handoutok, eredetiben is:** Tarik naplóján, az ó-netheri lapokon, a kristálylemezen, a Smaragdszemű meséjén és az illithid jegyzetein gombbal válthattok az eredeti írás és a magyar szöveg között.
+
 ## 2026. 12. 30.
 
 **A weboldalon**

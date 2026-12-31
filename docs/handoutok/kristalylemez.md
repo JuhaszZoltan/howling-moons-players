@@ -4,7 +4,11 @@
 
 *Tenyérnyi, vékony kristálylemez a Kutatóterem íróasztaláról. A felülete alig érezhetően meleg. A jelek nem a felszínén vannak, hanem mélyen benne, és csak akkor látszanak, ha az ember ferdén tartja a fény felé. Ó-netheri írás, apró, takarékos kéztől. A csapatból egyedül Larry tudja elolvasni. Ez az, ahogy felolvasta, a megjegyzéseivel együtt.*
 
----
+<div class="hm-view" markdown>
+
+<div class="hm-view__bar" role="radiogroup" aria-label="Az irat nyelve" data-search-exclude><input type="radio" name="hm-view" id="hm-view-orig"><label for="hm-view-orig">Eredeti</label><input type="radio" name="hm-view" id="hm-view-hu" checked><label for="hm-view-hu">Magyar</label></div>
+
+<div class="hm-view__hu" markdown>
 
 „Na, lássuk. Hm. Szép kéz. Takarékos. Az ilyen ember a gyertyát is kétszer gyújtja meg, mielőtt egyszer égetné. Ismertem egy ilyet… vagy valakit, aki ismert egy ilyet. Mindegy. Olvasom.”
 {: .hm-larry }
@@ -55,5 +59,45 @@
 
 „Hát ennyi. Ez nem feltámasztás, gyerekek. Ez egy nagyon szomorú zenélődoboz. Aki ezt feltámasztásnak adta el valakinek, az vagy nem tudott olvasni, vagy nagyon is jól tudott.”
 {: .hm-larry }
+
+</div>
+
+<section class="hm-view__orig hm-view__orig--la" lang="la" data-search-exclude markdown>
+
+**De echo audienda**
+
+*Haec non est ars revocandi. Qui revocationem quaerit, hanc laminam deponat et longius eat.* <span class="hm-note">[…]</span>
+
+*Anima abit. Quod post eam in corpore et in rebus eius manet, non anima est, sed vestigium eius: vox, verba, modus quo ridebat, quo irascebatur. Hoc echo vocamus. Echo non videt, non discit, nihil novi dicere potest. Id tantum dicit quod olim iam dixit, et ita ut tum dixit.*
+
+---
+
+**Quae requiruntur**
+
+*Corpus, aut pars eius, integrum. Quo minus tempus id penetravit, eo purior echo.*
+
+*Vivus aliquis, qui mortuum amavit, et cuius voci echo respondet.* <span class="hm-note">[…]</span> *Echo non ritui respondet, sed voci vocantis.*
+
+*Circulus in aversa lamina. Vis in circulum. Parva vi echo susurrat, magna loquitur.* <span class="hm-note">[…]</span>
+
+---
+
+**Monita**
+
+*1. Echo per paucas minutas durat. Deinde silet, nec iterum excitari potest.*
+
+*2. Si nimia vis in circulum datur, echo fortius sonat, sed corpus eam non fert. Quod ex corpore restat, in pulverem cadit, et cum eo echo.*
+
+*3. <u>Qui echo audit, ne credat mortuum rediisse. Echo id dicit quod vocans audire vult, quia vocans id rogat cuius responsum iam novit.</u>*
+
+*4. Nemini plus promittas quam quod in hac lamina scriptum est.*
+
+---
+
+*Probavi. Mater mea cantum suum veterem canebat, in tertia stropha haesit, ut semper. Deinde nihil. Iterum non faciam.*
+
+</section>
+
+</div>
 
 </div>

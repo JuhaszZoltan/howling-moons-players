@@ -47,7 +47,6 @@
 - **Kinek szólt a „Jelentsd!”?** Akit [Nero](../karakterek/nero.md) a gömbön át hallott, jelentést tesz valakinek.
 - **Mi lett a gubókban maradt emberekkel?** A barlangban humanoid alakokat láttatok bennük, de nem mertetek a közelükbe menni.
 - **Hova menekült a csápos,** és visszatér-e?
-- **Mi áll az [illithid](../kanon/bestiarium.md#mind-flayer) jegyzeteiben?** Deep Speech nyelvűek, és még senki sem olvasta el őket.
 - **Ki írta a Kutatóterem ó-netheri jegyzetét,** ha nem a [phaerimm](../kanon/bestiarium.md#phaerimm)? [Larry](../kanon/npc-jegyzet.md#larry) szerint lélekvisszhang-rituálét ír le, nem feltámasztást.
 - **Mikor és hogyan ér ide [Mirt](../kanon/npc-jegyzet.md#mirt) erősítése?** Napokig is tarthat, és Anaurochban a mágiaviharban egy spelljammer is lezuhanhat.
 
