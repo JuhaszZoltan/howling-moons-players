@@ -14,6 +14,12 @@ Mi változott a weboldalon és a Foundryban. A legújabb van felül.
 - **Newcomer guide:** új lap a Kampánynapló alatt azoknak, akik most ismerkednek a világgal: Forgotten Realms, Spelljammer, a csapat, a végén pedig egy kezdőbarát útmutató az Assassinhoz. Annak is jó, aki csak felfrissítené, mi történt 1372 óta.
 - **Handoutok, eredetiben is:** Tarik naplóján, az ó-netheri lapokon, a kristálylemezen, a Smaragdszemű meséjén és az illithid jegyzetein gombbal válthattok az eredeti írás és a magyar szöveg között.
 
+**A Foundryban**
+
+- **Eligor, Yolande's Regal Presence:** ha a 10 ft-os aura elér egy ellenfelet (te lépsz közelebb, vagy ő lép be), Wisdom saving throw-t dob. Ha elrontja, 4d6 Psychic sebzést kap és Prone lesz, te pedig egy ablakban eldöntöd, mennyire lököd el: 10 ft-ra, 5 ft-ra vagy sehogy. Ha 10 másodpercig nem kattintasz, a helyén marad. Sikeres dobásnál csak a sebzés felét kapja. Aki az aurában fejezi be a körét, újra dob. A szövetségeseidre az aura nem hat.
+
+    <video class="hm-news-gif" controls muted loop playsinline preload="none" poster="../assets/news/2026-12-31/yolandes-regal-presence.webp" width="1280" height="720" aria-label="Yolande's Regal Presence a Foundryban: Eligor három bugbear felé lép, az elsőt 10 ft-ra, a másodikat 5 ft-ra löki el, a harmadikat a helyén hagyja"><source src="../assets/news/2026-12-31/yolandes-regal-presence.mp4" type="video/mp4"></video>
+
 ## 2026. 12. 30.
 
 **A weboldalon**
