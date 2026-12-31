@@ -19,6 +19,22 @@ Mi változott a weboldalon és a Foundryban. A legújabb van felül.
 
 **A Foundryban**
 
+- **Rend a combat baron:** mindenkinek átrendeztem a barját.
+    - **Default nézet:** bal oldalt a basic actionök, középen azok a képességeid, amelyeket önállóan használhatsz, jobb oldalt a harcban hasznos tárgyak (potion, scroll, aktiválható varázstárgy). A fegyvereid a Common fülön vannak: húzd őket onnan weapon setbe, és a bar gondoskodik róla, hogy mindig az legyen a kezedben, amelyik setet kiválasztod.
+    - **Class fül** (a gombján a kasztod neve áll): a képességeid abban a sorrendben, ahogy szintlépéskor megkaptad őket, a featekkel és az Ability Score Improvementtel (ASI) együtt. A végén vannak a fajodból és a featjeidből jövő spellek.
+    - **Passives fül:** elöl az, amit a Foundry magától megkérdez, amikor aktuális (például Kaya legtöbb manővere, Kara Shield Mastere vagy Nero Metamagicje), utána az állandó képességek. Ezekre nem kell kattintanod.
+    - **Fenni:** amíg Bundáson ülsz, a közös akcióitok a középső részben jelennek meg.
+
+    [![Kaya barjának három nézete feliratozva: Default, Class és Passives](assets/news/2026-12-31/bar-layout.webp){ .hm-news-gif loading=lazy }](assets/news/2026-12-31/bar-layout.webp)
+
+- **Unarmed Strike, Grapple vagy Shove:** ha a célpont elrontja a mentőt, három csempéből választasz: Grapple, Prone vagy Push 5 ft. Ha 10 másodpercig nem kattintasz, Grapple lesz.
+
+    [![Az Unarmed Strike ablaka három csempével: Grapple, Prone, Push 5 ft](assets/news/2026-12-31/unarmed-strike-tiles.webp){ .hm-news-gif loading=lazy style="width:19rem" }](assets/news/2026-12-31/unarmed-strike-tiles.webp)
+
+- **Lökés, mennyire?** Eligor Yolande's Regal Presence-énél és Kaya Tactical Masterénél is csempéken választod ki, hogy 0, 5 vagy 10 ft-ra lököd-e a célpontot. Ha 10 másodpercig nem kattintasz, 0 ft, vagyis a helyén marad.
+
+    [![A lökés ablaka három csempével: 0, 5 és 10 ft](assets/news/2026-12-31/yolandes-regal-presence-tiles.webp){ .hm-news-gif loading=lazy style="width:19rem" }](assets/news/2026-12-31/yolandes-regal-presence-tiles.webp)
+
 - **Eligor, Yolande's Regal Presence:** ha a 10 ft-os aura elér egy ellenfelet (te lépsz közelebb, vagy ő lép be), Wisdom saving throw-t dob. Ha elrontja, 4d6 Psychic sebzést kap és Prone lesz, te pedig egy ablakban eldöntöd, mennyire lököd el: 10 ft-ra, 5 ft-ra vagy sehogy. Ha 10 másodpercig nem kattintasz, a helyén marad. Sikeres dobásnál csak a sebzés felét kapja. Aki az aurában fejezi be a körét, újra dob. A szövetségeseidre az aura nem hat.
 
     <video class="hm-news-gif" controls muted loop playsinline preload="none" poster="../assets/news/2026-12-31/yolandes-regal-presence.webp" width="1280" height="720" aria-label="Yolande's Regal Presence a Foundryban: Eligor három bugbear felé lép, az elsőt 10 ft-ra, a másodikat 5 ft-ra löki el, a harmadikat a helyén hagyja"><source src="../assets/news/2026-12-31/yolandes-regal-presence.mp4" type="video/mp4"></video>

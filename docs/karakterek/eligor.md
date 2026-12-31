@@ -148,7 +148,7 @@
 
 - **[Inspiring Leader](https://5e.tools/feats.html#inspiring%20leader_xphb).** *(Short/Long Rest után)* Előadás után legfeljebb hat társ Temp HP-t kap (szint + CHA mod).
 - **[Skilled](https://5e.tools/feats.html#skilled_xphb).** Három további skill vagy tool jártasság.
-- **[Ability Score Improvement](https://5e.tools/feats.html#ability%20score%20improvement_xphb) ×2.** 4. és 8. szint (Noble háttér: +2/+1).
+- **[Ability Score Improvement](https://5e.tools/feats.html#ability%20score%20improvement_xphb).** 4. szint: CHA +2 (a 8. szinten az Inspiring Leader jött; a Noble háttér +2/+1-e külön van).
 
 ---
 
