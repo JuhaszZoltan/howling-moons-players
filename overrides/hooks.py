@@ -240,7 +240,7 @@ def _guide(d):
     for t in d.find_all("table"):  # három vagy több oszlop telefonon soronként egy kártya, az oszlop nevével
         heads = [x.get_text(strip=True) for x in t.find_all("th")]
         if len(heads) > 2:
-            t["class"] = "hm-cards"
+            t["data-cards"] = ""  # osztály nem lehet: a téma csak az osztály nélküli táblázatot formázza
             for row in t.find("tbody").find_all("tr"):
                 for head, cell in zip(heads, row.find_all("td")):
                     cell["data-l"] = head
