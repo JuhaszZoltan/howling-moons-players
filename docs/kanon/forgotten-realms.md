@@ -30,7 +30,7 @@
 ## 3. Szervezetek
 
 - [Zhentarim](https://forgottenrealms.fandom.com/wiki/Zhentarim) – a „Fekete Hálózat” (Black Network). Az ő oázisaik és szállítóleveleik mellett utaztok, és tőlük kaptátok a lovakat. Katonáik: [Zhentilar](https://forgottenrealms.fandom.com/wiki/Zhentilar).
-- [Spelljammer Academy](https://forgottenrealms.fandom.com/wiki/Spelljammer_Academy) – a megbízó szervezet; a csapat egy része a 6. sessionig csak „hajózással foglalkozó magánszervezetként” ismerte. A kalandmodul: [Spelljammer Academy (kaland)](https://forgottenrealms.fandom.com/wiki/Spelljammer_Academy_%28adventure%29).
+- [Spelljammer Academy](https://forgottenrealms.fandom.com/wiki/Spelljammer_Academy) – a karavánt útnak indító szervezet; a csapat egy része a 6. sessionig csak „hajózással foglalkozó magánszervezetként” ismerte. A kalandmodul: [Spelljammer Academy (kaland)](https://forgottenrealms.fandom.com/wiki/Spelljammer_Academy_%28adventure%29).
 - [Harpers](https://forgottenrealms.fandom.com/wiki/Harpers) (Hárfások) – Garaele szervezete; Eligor velük tartott, de nem lépett be.
 - [Purple Dragons](https://forgottenrealms.fandom.com/wiki/Purple_Dragons) – Cormyr hadserege; Harold fiatalon egy [Purple Dragon Knight](https://forgottenrealms.fandom.com/wiki/Purple_Dragon_knight_%28class%29) fegyverhordozója volt.
 - [Church of Gond](https://forgottenrealms.fandom.com/wiki/Church_of_Gond) – Gond egyháza, Kara „unortodox” vallásának hivatalos változata.
@@ -82,7 +82,7 @@
 
 ## 8. Ismert alakok
 
-- [Mirt](https://forgottenrealms.fandom.com/wiki/Mirt) („the Merciless”) – a Spelljammer Academy vezetője, a megbízó.
+- [Mirt](https://forgottenrealms.fandom.com/wiki/Mirt) („the Merciless”) – a Spelljammer Academy vezetője, ő indította útnak a karavánt.
 - [Garaele](https://forgottenrealms.fandom.com/wiki/Garaele) – Tymora papnője és hárfás; Eligor elhunyt szerelme.[^garaele]
 - [Bowgentle](https://forgottenrealms.fandom.com/wiki/Bowgentle) – legendás varázsló; az ő varázskönyvét kereste Garaele.[^bowgentle]
 

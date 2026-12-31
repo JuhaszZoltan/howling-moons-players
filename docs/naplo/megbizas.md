@@ -8,6 +8,8 @@
 
 **[Mirt](../kanon/npc-jegyzet.md#mirt)**, akit „the Merciless” néven is ismernek, a Spelljammer Academy vezetője. Ő rendelte el a fedett műveletet.
 
+A 6. session óta tudjátok, hogy mögötte egy titkos megbízó áll, aki közvetítőn keresztül fizetett. Hogy ki az, azt nem tudjátok.
+
 *[Kara](../karakterek/kara.md), [Eligor](../karakterek/eligor.md), [Kaya](../karakterek/kaya.md) és [Nero](../karakterek/nero.md) karaktere az Academy belső ügyeit sokáig nem ismerte: nekik ez egy hajózással foglalkozó magánszervezet volt, olyasmi, mint a Hárfások vagy a Zhentarim. A 6. sessionben [Fenni](../karakterek/fenni.md) mindent elmondott.*
 
 ---
@@ -39,7 +41,7 @@
 
 ## A csapat
 
-- **[Fenni](../karakterek/fenni.md)**, az Academy tisztje, szedte össze a csapatot. Ő az összekötő a megbízóval, ő igazolja a munkát, és ő maga is a kíséret része. Nála van egy **sending stone**, amely [Mirttel](../kanon/npc-jegyzet.md#mirt) köti össze: ezen keresztül jelent a küldetésről.
+- **[Fenni](../karakterek/fenni.md)**, az Academy tisztje, szedte össze a csapatot. Ő az összekötő az Academyvel, ő igazolja a munkát, és ő maga is a kíséret része. Nála van egy **sending stone**, amely [Mirttel](../kanon/npc-jegyzet.md#mirt) köti össze: ezen keresztül jelent a küldetésről.
 - Fennit arra kérték, hogy a régi kalandozótársait keresse meg. **[Eligor](../karakterek/eligor.md) és [Kara](../karakterek/kara.md)** vele járták végig a Phandalin környéki kalandokat.
 - **Kayát [Harold](../kanon/npc-jegyzet.md#harold)** szervezte be.
 - **[Nero](../karakterek/nero.md)** zsoldosként, pénzért szegődött a karavánhoz; korábban egyikőtöket sem ismerte.

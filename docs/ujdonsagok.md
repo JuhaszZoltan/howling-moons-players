@@ -14,6 +14,7 @@ Mi változott a weboldalon és a Foundryban. A legújabb van felül.
 - **Newcomer guide:** új lap a Kampánynapló alatt azoknak, akik most ismerkednek a világgal: Forgotten Realms, Spelljammer, a csapat, a végén pedig egy kezdőbarát útmutató az Assassinhoz. Annak is jó, aki csak felfrissítené, mi történt 1372 óta.
 - **Handoutok, eredetiben is:** Tarik naplóján, az ó-netheri lapokon, a kristálylemezen, a Smaragdszemű meséjén és az illithid jegyzetein gombbal válthattok az eredeti írás és a magyar szöveg között.
 - **Videók a Foundry-bemutatókhoz:** a december 6-i mozgóképek helyén már videó van, a mostani, 10. szintű karakterekkel.
+- **Ki a megbízó?** A Kampánynapló, A megbízás, a Nyitott kérdések és az NPC-jegyzet kiegészült azzal, amit Fenni a 6. sessionben elmondott.
 
 **A Foundryban**
 

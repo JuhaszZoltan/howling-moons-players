@@ -24,12 +24,13 @@ hide:
 <figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/WDH/Mirt.webp" alt="Mirt" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <cite>Waterdeep: Dragon Heist</cite></figcaption></figure>
 
 
-**A megbízó.** Mirt, akit „the Merciless” néven is ismernek, a Spelljammer Academy vezetője. Ő rendelte el a fedett műveletet: egy háromszekeres „kereskedőkaravánt” kell kísérni a Kardpartról Zhentil Keepbe. A rakomány álca, valójában a fekete adamantiumkazettát kell eljuttatni az Erődbe.
+**A Spelljammer Academy vezetője.** Mirt, akit „the Merciless” néven is ismernek. Ő rendelte el a fedett műveletet, de nem ő a valódi megbízó: egy háromszekeres „kereskedőkaravánt” kell kísérni a Kardpartról Zhentil Keepbe. A rakomány álca, valójában a fekete adamantiumkazettát kell eljuttatni az Erődbe.
 
 - Teleportálni nem lehet, és bejegyzett hadihajón sem vihetitek, mert az Academy tele lehet kémekkel. Ezért visz egy kicsi, megbízható csapat, gyalogszerrel.
 - A kazetta nyolc éve porosodott az Academy raktárában. Senki sem tudja, mi van benne, és kulcsot sem sikerült hozzá csinálni.
 - A címzettet nem árulta el: „ha odaértek, keresni fognak benneteket”.
 - A 6. session végén [Fenni](../karakterek/fenni.md) jelentett neki: [Niemethet](npc-jegyzet.md#niemeth) elkapták, és átalakulóban van. Mirt azonnal erősítést ígért, de napokba telhet, mire ideér, és Anaurochban egy mágiával hajtott hajónak is veszélyes repülni.
+- Ugyanekkor Fenni nektek is elmondta: a kazetta útját egy titkos megbízó fizeti, közvetítőn keresztül.
 
 </div>
 

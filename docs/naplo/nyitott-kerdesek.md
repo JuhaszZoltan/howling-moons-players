@@ -6,6 +6,7 @@
 
 ## A kazetta
 
+- **Ki a valódi megbízó?** [Fenni](../karakterek/fenni.md) szerint egy titkos megbízó fizetett, közvetítőn keresztül. Ki ő, ki a közvetítő, és miért ér meg neki ennyit a kazetta?
 - **Mi van benne?** Nyolc évig porosodott az Academy raktárában, senki sem tudja, mi van benne, és kulcs sincs hozzá.
 - **Ki a címzett?** [Mirt](../kanon/npc-jegyzet.md#mirt) csak annyit mondott: „ha odaértek, keresni fognak benneteket”.
 - **Miért áll meg a mágiaviharokban?** Ilyenkor egyszerűen nem mozdul tovább.
