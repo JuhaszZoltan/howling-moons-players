@@ -24,7 +24,7 @@ hide:
 <figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/WDH/Mirt.webp" alt="Mirt" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <cite>Waterdeep: Dragon Heist</cite></figcaption></figure>
 
 
-**A Spelljammer Academy vezetője.** Mirt, akit „the Merciless” néven is ismernek. Ő rendelte el a fedett műveletet, de nem ő a valódi megbízó: egy háromszekeres „kereskedőkaravánt” kell kísérni a Kardpartról Zhentil Keepbe. A rakomány álca, valójában a fekete adamantiumkazettát kell eljuttatni az Erődbe.
+**A Spelljammer Academy vezetője.** Mirt, akit „the Merciless” néven is ismernek. Ő rendelte el a fedett műveletet: egy háromszekeres „kereskedőkaravánt” kell kísérni a Kardpartról Zhentil Keepbe. A rakomány álca, valójában a fekete adamantiumkazettát kell eljuttatni az Erődbe. A valódi megbízó azonban nem ő.
 
 - Teleportálni nem lehet, és bejegyzett hadihajón sem vihetitek, mert az Academy tele lehet kémekkel. Ezért visz egy kicsi, megbízható csapat, gyalogszerrel.
 - A kazetta nyolc éve porosodott az Academy raktárában. Senki sem tudja, mi van benne, és kulcsot sem sikerült hozzá csinálni.

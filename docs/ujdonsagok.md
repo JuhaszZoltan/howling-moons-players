@@ -15,6 +15,7 @@ Mi változott a weboldalon és a Foundryban. A legújabb van felül.
 - **Handoutok, eredetiben is:** Tarik naplóján, az ó-netheri lapokon, a kristálylemezen, a Smaragdszemű meséjén és az illithid jegyzetein gombbal válthattok az eredeti írás és a magyar szöveg között.
 - **Videók a Foundry-bemutatókhoz:** a december 6-i mozgóképek helyén már videó van, a mostani, 10. szintű karakterekkel.
 - **Ki a megbízó?** A Kampánynapló, A megbízás, a Nyitott kérdések és az NPC-jegyzet kiegészült azzal, amit Fenni a 6. sessionben elmondott.
+- **Forgotten Realms, forrásjegyzék:** új pont Fzoul Chembrylről, és kiderül, hány éves Mirt.
 
 **A Foundryban**
 

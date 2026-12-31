@@ -82,7 +82,7 @@
 
 ## 8. Ismert alakok
 
-- [Mirt](https://forgottenrealms.fandom.com/wiki/Mirt) („the Merciless”) – a Spelljammer Academy vezetője, ő indította útnak a karavánt.
+- [Mirt](https://forgottenrealms.fandom.com/wiki/Mirt) („the Merciless”) – a Spelljammer Academy vezetője, ő indította útnak a karavánt. A hivatalos lore alapján 1283 DR körül született, tehát 1501-ben nagyjából 218 éves. Saját állítása szerint legalább hat [Potion of Longevityt](https://forgottenrealms.fandom.com/wiki/Potion_of_longevity) ivott, és egy ideig egy varázsfejszébe zárva élt; ebből 1479-ben szabadult ki, de hogy mikor került bele, azt a wiki sem tudja.
 - [Garaele](https://forgottenrealms.fandom.com/wiki/Garaele) – Tymora papnője és hárfás; Eligor elhunyt szerelme.[^garaele]
 - [Bowgentle](https://forgottenrealms.fandom.com/wiki/Bowgentle) – legendás varázsló; az ő varázskönyvét kereste Garaele.[^bowgentle]
 
@@ -107,6 +107,7 @@ A spinoff „mi lett volna, ha” részét a régi csapat ismeri; ezek a hozzá 
 - **Sir Boyd Krakenmaster:** [Urdunnir](https://forgottenrealms.fandom.com/wiki/Urdunnir); [Lantan](https://forgottenrealms.fandom.com/wiki/Lantan); [Gond](https://forgottenrealms.fandom.com/wiki/Gond), [Smokepowder](https://forgottenrealms.fandom.com/wiki/Smokepowder).[^gunpowder]
 - **Rox:** [Kenku](https://forgottenrealms.fandom.com/wiki/Kenku); [Spelldancer](https://forgottenrealms.fandom.com/wiki/Spelldancer); [Rock of Bral](https://forgottenrealms.fandom.com/wiki/Rock_of_Bral).
 - **A támadók:** a Zhentarimból kivált csoport, amely [Fzoul Chembryl](https://forgottenrealms.fandom.com/wiki/Fzoul_Chembryl)t akarta feltámasztani; Fzoul [Bane](https://forgottenrealms.fandom.com/wiki/Bane) [exarchja](https://forgottenrealms.fandom.com/wiki/Exarch).
+- **Fzoul Chembryl:** Bane főpapja Zhentil Keepben, [Manshoon](https://forgottenrealms.fandom.com/wiki/Manshoon) gyerekkori barátja. 1370-ben megölte Manshoont, és átvette tőle a Zhentarimot; amikor Bane 1372-ben visszatért, Fzoul a kiválasztottja lett. 1383-ban a [shadovarok](https://forgottenrealms.fandom.com/wiki/Shadovar) Zhentil Keep elleni támadásában esett el. Bane egy évvel később az exarchjává tette, és Fzoul az istene síkján, [Baneholdban](https://forgottenrealms.fandom.com/wiki/Banehold) szolgált tovább.[^fzoul]
 
 ---
 
@@ -116,3 +117,4 @@ A spinoff „mi lett volna, ha” részét a régi csapat ismeri; ezek a hozzá 
 [^garaele]: A kánonban Garaele él, és Phandalinban szolgál. A mi vonalunkon Bowgentle lichje megölte.
 [^bowgentle]: A kánonban Bowgentle régen halott varázsló. A mi vonalunkon lichként tért vissza, és ő ölte meg Garaele-t. Eligor előtörténetében a magyarított nevén, **Gavallér**ként szerepel.
 [^gunpowder]: A Sewer Rats-ban Realmspace-ben a hagyományos puskapor nem működik, mert Gond „visszavette” a használatát a halandóktól; ez a mi vonalunk sajátja.
+[^fzoul]: A *Darkhold: Secrets of the Zhentarim* szerint Fzoul exarchként testben is Torilon jár. A mi vonalunkon a Sewer Rats idején Baneholdhoz kötve szolgált, és Torilon csak nagyon ritkán jelent meg; a szekta ezért tartotta halottnak.
