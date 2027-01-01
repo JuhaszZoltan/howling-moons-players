@@ -113,6 +113,8 @@ def _log(d):
         m = re.match(r"\d+", s.h2.text)
         if m:
             s["data-n"] = m[0]
+        # feliratos gomb, hogy első látásra is kiderüljön, hogy a session lenyitható; a szövege a CSS-ben van, így a keresőbe nem kerül bele
+        s.summary.append(d.new_tag("span", attrs={"class": "hm-session-more", "aria-hidden": "true"}))
         for p in s.select(".hm-meta > p"):  # Időpont, Helyszín, Kontextus: soronként egy elem, a folytatás a címke mellé húzva
             rows = [d.new_tag("span", attrs={"class": "hm-meta__r"})]
             for x in list(p.contents):

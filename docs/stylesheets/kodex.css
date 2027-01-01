@@ -266,7 +266,7 @@ body.pg-sheet .md-typeset .hs :is(h2, h3) { border: 0; padding: 0; }
 .hm:not(.pg-home, .pg-sheet, .pg-bestiary) .md-content__inner { max-width: 44rem; }
 .hm .md-typeset blockquote { border: 0; padding: 0; font-style: italic; font-size: 1.08em; }
 .hm .md-typeset details.hm-session { background: none; border: 0; border-top: 1px solid var(--rule); border-radius: 0; padding: 0; margin: 0; font-size: 1em; }
-.hm .md-typeset details.hm-session > summary { margin: 0; padding: 1.1rem 2.4rem 1.1rem 4.6rem; border: 0; }
+.hm .md-typeset details.hm-session > summary { margin: 0; padding: 1.1rem .2rem 1.1rem 4.6rem; border: 0; }
 .hm .md-typeset details.hm-session > summary h2 { font-size: 1.55rem; padding-right: 6.5rem; }
 .hm details.hm-session > summary::before { content: attr(data-n); }
 .hm .md-typeset details.hm-session > summary::before { display: none; }
@@ -277,7 +277,7 @@ body.pg-sheet .md-typeset .hs :is(h2, h3) { border: 0; padding: 0; }
 .hm .md-typeset :is(.hm-session-teaser, .hm-session-date, .hm-session-ig) { font-family: "Alegreya", serif; }
 .hm .md-typeset .hm-session-date { font-size: .6em; font-weight: 500; font-variant-caps: normal; letter-spacing: 0; }
 .hm .md-typeset .hm-session-ig { font-variant-caps: normal; letter-spacing: 0; font-weight: 700; }
-.hm .hm-xp-plus { font-family: "Alegreya"; font-size: 1rem; top: 1.3rem; }
+.hm .hm-xp-plus { font-family: "Alegreya"; font-size: 1rem; top: 1.3rem; right: .2rem; }
 .hm .md-typeset details.hm-session h3 { font-size: 1.45rem; margin: 2em 0 .5em; }
 .hm .md-typeset .hm-meta { border: 0; border-block: 1px solid var(--hm-border); padding: .6rem 0; font-size: .9em; font-style: italic; }
 .hm .md-typeset .hm-meta strong { font-style: normal; }
@@ -354,7 +354,7 @@ body.pg-sheet .md-typeset .hs :is(h2, h3) { border: 0; padding: 0; }
   .hm .md-typeset .hm-now { grid-template-columns: 1fr; } .hx-l, .hx-r { padding: 1.4rem 1.2rem; } .hm .hx-r { background: linear-gradient(rgba(0,0,0,.16), transparent 1.4rem); }
   .hm .hx-party { gap: .8rem; }
   .hm .md-typeset .hm-tiles { grid-template-columns: 1fr; }
-  .hm .md-typeset details.hm-session > summary { padding: 1rem 1.8rem 1rem 3.2rem; } .hm details.hm-session::before { font-size: 2.6rem; width: 2.4rem; }
+  .hm .md-typeset details.hm-session > summary { padding: 1rem .2rem 1rem 3.2rem; } .hm details.hm-session::before { font-size: 2.6rem; width: 2.4rem; }
   .hm .md-typeset details.hm-session > summary h2 { padding: 0; font-size: 1.3rem; }
   .hm .hs-head { padding: 1rem; }
 }
@@ -399,8 +399,16 @@ body.pg-sheet .md-typeset .hs :is(h2, h3) { border: 0; padding: 0; }
 .hm .md-typeset details.hm-session > summary + * h3:first-child, .hm .md-typeset details.hm-session > summary + h3 { margin-top: .6em; }
 @media (max-width: 44em) {
   .hm-xp-sbar .hm-xp-lbl { flex-direction: column; gap: 0 !important; } .hm .md-typeset .hm-xp-sbar .hm-xp-lbl > span:last-child { text-align: left; }
-  .hm .md-typeset details.hm-session > summary::after { top: 1.75rem; right: .2rem; }
 }
+/* napló: a lenyitás feliratos gombja a halvány nyíl helyett (Emp, 2027-01-02); az egész fejléc kattintható */
+.hm .md-typeset details.hm-session > summary::after { display: none; }
+.hm-session-more { display: inline-flex; align-items: center; gap: .55rem; margin-top: .8rem; padding: .3rem .9rem; border: 1px solid var(--hm-accent); border-radius: 3px; color: var(--hm-accent); font: 700 .9rem/1.4 "Alegreya", serif; transition: background-color .15s, color .15s; }
+.hm-session-more::before { content: "A teljes beszámoló"; }
+.hm-session-more::after { content: ""; width: .42rem; height: .42rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-.12rem) rotate(45deg); }
+details[open] > summary > .hm-session-more::before { content: "Bezárás"; }
+details[open] > summary > .hm-session-more::after { transform: translateY(.12rem) rotate(-135deg); }
+summary:is(:hover, :focus-visible) > .hm-session-more { background: var(--hm-accent); color: var(--hm-bg); }
+@media print { .hm-session-more { display: none; } }
 .md-typeset .hm-meta__r strong { margin-right: -.25em; }
 /* ============ Festett fejlécsáv, NPC-portrésor, anyagszerű handout-kártyák ============ */
 /* háttérként, külön elem nélkül: a Material a görgetést az offsetTop-okból számolja, egy pozicionált szülő eltüntetné a menüt */
