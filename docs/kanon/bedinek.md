@@ -91,7 +91,7 @@ A bedinek inkább félik és engesztelik az isteneiket, mint imádják. Varázsl
 | **Elah** | a hold | [Selûne](https://forgottenrealms.fandom.com/wiki/Sel%C3%BBne) |
 | **Kozah** | a viharok ura, At'ar férje; a homokvihar az ő dühe, amiért a felesége elhagyja | [Talos](https://forgottenrealms.fandom.com/wiki/Talos) |
 | **N'asr** | a holtak ura; At'ar minden éjjel az ő sátrába tér, ezért megy le a nap | [Kelemvor](https://forgottenrealms.fandom.com/wiki/Kelemvor), a régi könyvben [Cyric](https://forgottenrealms.fandom.com/wiki/Cyric) |
-| **Shaundakul** | ártó csínytevő: eltéríti az utast, kiszárítja az oázist | [Beshaba](https://forgottenrealms.fandom.com/wiki/Beshaba), aki egy másik isten nevét bitorolja |
+| **Shaundakul** | ártó csínytevő, akit sakálfejű embernek képzelnek: eltéríti az utast, kiszárítja az oázist | [Beshaba](https://forgottenrealms.fandom.com/wiki/Beshaba), aki egy másik isten nevét bitorolja |
 | **Eldath** | a Vizek Anyja, akit At'ar féltékenységből Elah'zadba zárt | [Eldath](https://forgottenrealms.fandom.com/wiki/Eldath) |
 
 **A helyek szellemei.** A nagy istenek messze vannak, a „kis istenek” viszont közel: a bedinek szerint az oázisoknak, a hegyeknek és a magányos szikláknak is saját szellemük van. Ezekkel nap mint nap dolguk akad, és áldozatot mutatnak be nekik. A szellem a helyét nem hagyhatja el, de segíthet vagy árthat annak, aki oda belép.
