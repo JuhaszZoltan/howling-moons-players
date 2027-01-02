@@ -36,7 +36,6 @@
 - **Mi nincs rendjén a Zhentarimmal?** Nero a varázslók házában kezdte sejteni.
 - **Hova tűnt a Fogoly?** A cellájában már csak a hűlt helyét találtátok.
 - **Ki [Ailanthis](../kanon/npc-jegyzet.md#ailanthis),** és mit kísérletezett az illithiden?
-- **Mit keresett [Rashid](../kanon/npc-jegyzet.md#rashid) Vuerthylben?** A zhentek szerint kémkedett. [Hassan](../kanon/npc-jegyzet.md#hassan-al-murr) szerint egy régi gyermekmese miatt kelt útra, így fogták el. A kiváltása után is körül akart nézni odabent, de nem mondta el, miért.
 - **Mit látott [Purmezoth](../kanon/npc-jegyzet.md#purmezoth) a jövőben,** és miért könnyebbült meg tőle?
 
 ---

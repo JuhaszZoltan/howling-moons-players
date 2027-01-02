@@ -408,7 +408,7 @@ hide:
 **A ketrecbe zárt bedin.** [Tanzim](npc-jegyzet.md#tanzim) embere. A 3. sessionben a vuerthyli keleti kapunál láttátok egy ketrecben; állítólag kémkedett. Megitattátok, de akkor nem ártottátok bele magatokat az ügybe.
 
 - A 7. sessionben száz aranyért kiváltottátok. Beszél commonul.
-- Ragaszkodott hozzá, hogy [Eligor](../karakterek/eligor.md) „tulajdonaként” bejusson a helyőrségre, és körülnézzen. Hogy miért, azt nem árulta el.
+- Ragaszkodott hozzá, hogy [Eligor](../karakterek/eligor.md) „tulajdonaként” bejusson a helyőrségre, és körülnézzen. Hogy miért, azt nem árulta el, de ti sejtitek: [Larryt](npc-jegyzet.md#larry) keresi, hogy eltemesse. [Hassantól](npc-jegyzet.md#hassan-al-murr) tudjátok, hogy Rashid hallott egy beszélő koponyáról, amelyet régen Vuerthylben ástak ki a romok alól. Szóltatok is neki, hogy az erődben nem fogja megtalálni.
 - Hálából a szabadságáért ő vezetett el benneteket három nap alatt Bhaerlithbe. A démon elleni harcban a háttérben maradt.
 
 </div>
