@@ -487,7 +487,7 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 **Gond hallgat.** [Kara](../karakterek/kara.md) az istenéhez fohászkodik, hogy hozza vissza Niemethet. Gond nem válaszol.
 
-**A szérum.** Az egyik zhent katona emlékezteti Annabelt, hogy nem maradhat adós, és „amúgy is le kell tesztelni a szérumot”. Annabel egy fecskendővel Niemeth testébe juttatja. A sebek összeforrnak, és Niemeth azonnal magához tér, az arcán felhőtlen, gyermeki mosollyal. Annabel megnyugtat benneteket, hogy az emlékezetvesztés ismert mellékhatás, pár órán belül elmúlik. De mielőbb tűnjetek el innen, mert a démont nem lehet véglegesen elpusztítani. A szérumból az elesett katonájának is ad.
+**A szérum.** Az egyik zhent katona emlékezteti Annabelt, hogy nem maradhat adós, és „amúgy is le kell tesztelni a szérumot”. Annabel egy fecskendővel Niemeth testébe juttatja. A sebek összeforrnak, és Niemeth azonnal magához tér, az arcán felhőtlen, gyermeki mosollyal. Annabel megnyugtat benneteket, hogy az emlékezetvesztés ismert mellékhatás, pár órán belül elmúlik. A démont nem lehet véglegesen elpusztítani, de csak a hetedik napon ébred fel újra, addig nyugodtan időzhettek a tónál. A szérumból az elesett katonájának is ad.
 
 **Amiért a zhentek itt vannak.** Annabel annyit még elmond, hogy visszaszerezték, amiért elindultak: a szérumot. Azért jöttek Bhaerlithbe, mert tudták, hogy az őrdémon majd segít nekik. Segített is, de az egyik [phaerimm](../kanon/bestiarium.md#phaerimm) valahogy ellenük fordította.
 
@@ -497,7 +497,7 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 **Ahol tartotok:**
 
-- Bhaerlithben álltok, a tó partján. Az őrző legyőzve, de nem végleg, Annabel szerint mielőbb mennetek kell.
+- Bhaerlithben álltok, a tó partján. Az őrző legyőzve, de nem végleg: Annabel szerint a hetedik napon ébred fel, addig időzhettek itt.
 - Niemeth él, és a lárva eltűnt belőle, de a saját nevére nem ismer rá, és Gilwessnek nevezi magát.
 - [Rashid](../kanon/npc-jegyzet.md#rashid) veletek van, [Larry](../kanon/npc-jegyzet.md#larry) [Nero](../karakterek/nero.md) táskájában.
 - [Harold](../kanon/npc-jegyzet.md#harold), [Barat](../kanon/npc-jegyzet.md#barat) és a kazetta a Qahtan táborban maradt, [Tanzimék](../kanon/npc-jegyzet.md#tanzim) vigyáznak rájuk.
