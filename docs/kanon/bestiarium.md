@@ -197,6 +197,8 @@ Az impek az alsóbb síkok apró ördögei. Láthatatlanná válnak, állatok al
 
 ## Bhaerlith őrzője
 
+<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/MPMM/Molydeus.webp" alt="Bhaerlith őrzője" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <cite>Mordenkainen Presents: Monsters of the Multiverse</cite></figcaption></figure>
+
 *Hatalmas démon, amely a tó vizéből emelkedik ki.*
 
 Bhaerlithet, a Medve Oázisát egy szellem őrzi. A Qahtan kútjának szelleme szerint nagyon erős, de a zhentek ismerik a nevét, ezért engedelmeskedik nekik. Hogy akkor miért támadt éppen egy zhentre, azt nem tudjátok. [Annabel](npc-jegyzet.md#annabel) szerint véglegesen nem lehet elpusztítani.
