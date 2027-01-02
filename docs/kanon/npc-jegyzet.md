@@ -73,7 +73,7 @@ hide:
 - Mirtul 12-én reggel egyedül ment félre, és elrabolták.
 - A 6. sessionben a műhelyben, az [illithid](bestiarium.md#mind-flayer) foglyaként találtatok rá. A [bábok](bestiarium.md#bedin-thrallok-a-babok) vezére a lárvamedencébe rúgta, de túlélte. Amikor eloldoztátok, félig önkívületben ringatózott, és ezt ismételgette: „Nem. Nem. Nem. Nem akarom!”
 - Átalakulóban volt: a vizsgálatotok szerint a 6. session végén legfeljebb tíz napja maradt.
-- A 7. sessionben a [kút szelleme](npc-jegyzet.md#a-kut-szelleme) enyhített az állapotán: kijött az önkívületből, és mély álomba merült. [Purmezoth](npc-jegyzet.md#purmezoth) jóslata szerint, ha három napon belül Bhaerlithbe viszitek, ott megfordul a sorsa.
+- A 7. sessionben a [kút szelleme](npc-jegyzet.md#a-kut-szelleme) enyhített az állapotán: kijött az önkívületből, és mély álomba merült. [Purmezoth](npc-jegyzet.md#purmezoth) jóslata szerint, ha öt napon belül Bhaerlithbe viszitek, ott megfordul a sorsa.
 - Bhaerlithben [Annabel](npc-jegyzet.md#annabel) elé lépett, és az [oázis őrzőjének](bestiarium.md#bhaerlith-orzoje) első csapásába belehalt. [Kara](../karakterek/kara.md) imájára Gond nem felelt. Annabel széruma hozta vissza: a sebei összeforrtak, és gyermeki mosollyal tért magához. Kara megvizsgálta: a lárvának nyoma sincs benne.
 - A saját nevére nem ismer rá: „Az én nevem Gilwess.” Annabel szerint az emlékezetvesztés pár órán belül elmúlik.
 
@@ -221,7 +221,7 @@ hide:
 **Vuerthyl, a varázslók háza.** Ősöreg férfi ember, súlyos bronzmedált visel a nyakában. [Nero](../karakterek/nero.md) és [Kaya](../karakterek/kaya.md) az enklávé varázslóinak szállása előcsarnokában találkozott vele. Nem engedte őket kutakodni, de az épület bizonyos jellegzetességei miatt Nero azt kezdte sejteni, hogy mostanában valami nincs rendjén a Zhentarimmal.
 
 - A 7. sessionben ő volt az ügyeletes a kapunál, és száz aranyért engedte el [Rashidot](npc-jegyzet.md#rashid). Neki ez „ingyen pénz” volt.
-- Kiderült, hogy ő Vuerthyl nagy hatalmú jósa. Foresighttal nézte meg [Niemeth](npc-jegyzet.md#niemeth) jövőjét, és láthatóan megkönnyebbült: „Három napon belül vigyétek Bhaerlithbe, és ott megfordul a sorsa.” Többet nem mondott. Egy [imp](bestiarium.md#imp) szolgálja.
+- Kiderült, hogy ő Vuerthyl nagy hatalmú jósa. Foresighttal nézte meg [Niemeth](npc-jegyzet.md#niemeth) jövőjét, és láthatóan megkönnyebbült: „Öt napon belül vigyétek Bhaerlithbe, és ott megfordul a sorsa.” Többet nem mondott. Egy [imp](bestiarium.md#imp) szolgálja.
 
 </div>
 
@@ -409,7 +409,7 @@ hide:
 
 - A 7. sessionben száz aranyért kiváltottátok. Beszél commonul.
 - Ragaszkodott hozzá, hogy [Eligor](../karakterek/eligor.md) „tulajdonaként” bejusson a helyőrségre, és körülnézzen. Hogy miért, azt nem árulta el, de ti sejtitek: [Larryt](npc-jegyzet.md#larry) keresi, hogy eltemesse. [Hassantól](npc-jegyzet.md#hassan-al-murr) tudjátok, hogy Rashid hallott egy beszélő koponyáról, amelyet régen Vuerthylben ástak ki a romok alól. Szóltatok is neki, hogy az erődben nem fogja megtalálni.
-- Hálából a szabadságáért ő vezetett el benneteket három nap alatt Bhaerlithbe. A démon elleni harcban a háttérben maradt.
+- Hálából a szabadságáért ő vezetett el benneteket öt nap alatt Bhaerlithbe. A démon elleni harcban a háttérben maradt.
 
 </div>
 
