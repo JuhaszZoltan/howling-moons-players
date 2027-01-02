@@ -14,6 +14,7 @@ Mi változott a weboldalon és a Foundryban. A legújabb van felül.
 - **7. session:** kint van a beszámoló, Fenni új naplóbejegyzése, az XP és a frissített Nyitott kérdések. A térkép már Bhaerlithig mutatja az utat.
 - **A bedinek:** új lap a Kánon alatt a sivatag népéről: törzsek, vendégjog, a víz, a mágia és az istenek.
 - **NPC-jegyzet és Bestiárium:** új Tanzim, Tahnon, Rashid és a kút szelleme, illetve az imp és Bhaerlith őrzője, az őrző a harcban használt értékekkel.
+- **Ó-netheri iratok:** a lapok és a kristálylemez eredetije latin helyett most már igazi ó-netheri nyelven van. Próbáljátok ki az Eredeti gombot a Handoutok között.
 - **Kampánynapló:** minden sessionnél felirat jelzi, hol nyílik ki a teljes beszámoló.
 
 **A Foundryban**
@@ -32,7 +33,7 @@ Mi változott a weboldalon és a Foundryban. A legújabb van felül.
 **A weboldalon**
 
 - **Newcomer guide:** új lap a Kampánynapló alatt azoknak, akik most ismerkednek a világgal: Forgotten Realms, Spelljammer, a csapat, a végén pedig egy kezdőbarát útmutató az Assassinhoz. Annak is jó, aki csak felfrissítené, mi történt 1372 óta.
-- **Handoutok, eredetiben is:** Tarik naplóján, az ó-netheri lapokon, a kristálylemezen, a Smaragdszemű meséjén és az illithid jegyzetein gombbal válthattok az eredeti írás és a magyar szöveg között.
+- **Handoutok, eredetiben is:** Tarik naplóján, az ó-netheri lapokon, a kristálylemezen, a Smaragdszemű meséjén és az illithid jegyzetein gombbal válthattok az eredeti írás és a közös nyelvű fordítás között.
 - **Videók a Foundry-bemutatókhoz:** a december 6-i mozgóképek helyén már videó van, a mostani, 10. szintű karakterekkel.
 - **Ki a megbízó?** A Kampánynapló, A megbízás, a Nyitott kérdések és az NPC-jegyzet kiegészült azzal, amit Fenni a 6. sessionben elmondott.
 - **Forgotten Realms, forrásjegyzék:** új pont Fzoul Chembrylről, és kiderül, hány éves Mirt.

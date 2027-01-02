@@ -6,7 +6,7 @@
 
 <div class="hm-view" markdown>
 
-<div class="hm-view__bar" role="radiogroup" aria-label="Az irat nyelve" data-search-exclude><input type="radio" name="hm-view" id="hm-view-orig"><label for="hm-view-orig">Eredeti</label><input type="radio" name="hm-view" id="hm-view-hu" checked><label for="hm-view-hu">Magyar</label></div>
+<div class="hm-view__bar" role="radiogroup" aria-label="Az irat nyelve" data-search-exclude><input type="radio" name="hm-view" id="hm-view-orig"><label for="hm-view-orig">Eredeti</label><input type="radio" name="hm-view" id="hm-view-hu" checked><label for="hm-view-hu">Közös</label></div>
 
 <div class="hm-view__hu" markdown>
 

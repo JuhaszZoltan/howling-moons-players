@@ -6,7 +6,7 @@
 
 <div class="hm-view" markdown>
 
-<div class="hm-view__bar" role="radiogroup" aria-label="Az irat nyelve" data-search-exclude><input type="radio" name="hm-view" id="hm-view-orig"><label for="hm-view-orig">Eredeti</label><input type="radio" name="hm-view" id="hm-view-hu" checked><label for="hm-view-hu">Magyar</label></div>
+<div class="hm-view__bar" role="radiogroup" aria-label="Az irat nyelve" data-search-exclude><input type="radio" name="hm-view" id="hm-view-orig"><label for="hm-view-orig">Eredeti</label><input type="radio" name="hm-view" id="hm-view-hu" checked><label for="hm-view-hu">Közös</label></div>
 
 <div class="hm-view__hu" markdown>
 
@@ -44,35 +44,35 @@
 
 </div>
 
-<section class="hm-view__orig hm-view__orig--la" lang="la" data-search-exclude markdown>
+<section class="hm-view__orig hm-view__orig--net" lang="art-x-netheri" translate="no" data-search-exclude markdown>
 
-**De orrakh tenendo et de verbo eius**
+**Orrakh-rakhen kha orrakh-neth**
 
-*Exemplar stationis. A circulo auferre vetitum.*
+*Khaldur-ghethar. Ra rhun rakhen ash-ishmar.*
 
-**1.** Orrakh ad unam rem factus est. Hostis eius: Fames. Ad alia opera eum adhibere, scilicet ad onera trahenda, ad portas custodiendas, ad debitores terrendos, vetitum est, et ruinam *thael* affert.
+**1.** Orrakh onn vorrim: thur Zhorr. Rakh rakhen, quorai khalen, veshvarai shaden ash-ishmar, kha thael-drokh rakhen.
 
-**2.** In corpore orrakh nullum est *thael*, sed verbum incisum tantum. Ideo Fames ex eo edere non potest. Ideo corpori eius postea nihil incantandum, nihil pingendum, nihil *ishmar*. Quod incantatur, Fames devorat, et cum eo ipsum orrakh devorat.
+**2.** Il orrakh-thol ash thael, onn ghethar-neth. Zha Zhorr ra ser ash zhorren. Zha om orrakh-thol ash aranen, ash ghethen, ash ishmar. Athar om ser aranen, Zhorr zhorren, kha orrakh zhorren.
 
-**3.** Orrakh verbum suum a *veshtar* accipit, per orbem circuli. Cuius orbis, eius orrakh. Si orbis a circulo tollitur, orrakh consistit ubi est, et *ul-dhen*. Tum periculosus non est, sed viae obstare potest. Noli eum loco movere: tres novissimi non <span class="hm-note">[…]</span>uerunt.
+**3.** Veshtar orrakhim neth dauen, mir rhun-maen. Athar maen, serra orrakh. Sha maen ra rhun rakhen, orrakh ulen, kha ul-dhen. Ser ash thurvar, ash hadhen. Ash rakh ser: ithr <span class="hm-note">[…]</span>en.
 
-**4.** <span class="hm-note">[…]</span> diurni *nethvar* officium est capita memoriae cottidie curare. Capita omnis verbi dati meminerunt, etiam eius quod *nethvar* iam oblitus est. Si dubitas, capita interroga, non orrakh. Orrakh non respondet. Capita non desinunt.
+**4.** <span class="hm-note">[…]</span> nethvar ol aur kaurai dholen. Kaurai ol neth neth-maren, azh athar nethvar neth-thalen. Sha vek ash nethen, ath kaurai, ash orrakh. Orrakh ash azh-aranen. Kaurai ash ulen.
 
-**5.** Cura. Plenilunio *quorai* o<span class="hm-note">[…]</span> unguenda sunt. Signa pectoris delere, polire, corrigere vetitum est, etiam si errores scribendi videntur.
+**5.** Khalen. Sha selun vaur, quorai o<span class="hm-note">[…]</span> vorren. Ghethai om thol ushken, azh-ghethen ash-ishmar, azh sha ser drokh.
 
 **6.** <span class="hm-note">[…]</span>
 
-**7.** Restitutio ad *sorthal*. Si verbum orrakh corruptum est, aut orbis in manum alienam venit:
+**7.** Azh-hadhen sorthalim. Sha orrakh-neth drokhen, oth maen il ash-dorrai hask:
 
-- Sta ad parietem posteriorem loculi quietis, ubi tergum orrakh quiescit. Ibi est *hask*.
-- Impone ei palmam, et dic *vesh'aran*.
-- **Cave.** *Vesh'aran* supra loculum incisum est, sed consulto non ita ut ex regula legendum est. Dic ut incisum est, non ut rectum esset. Qui ex regula legit, ei orrakh non paret. *…contra furem doctum.*
+- Ul il dhenar, athar orrakh-thorn dhen. Il dhenar hask.
+- Hask om hask, kha aran vesh'aran.
+- **Khel.** Vesh'aran om dhenar ghethen, ash sor rethar. Aran sor ghethen, ash sor rethar. Athar sor rethar aranen, orrakh serim ash liren. *…thur nethar-skolvar.*
 
-**8.** Post restitutionem orrakh nullum *veshtar* sequitur, sed primum verbum suum tantum. Noli stare inter eum et Famem. <span class="hm-note">[…]</span>
+**8.** Zha orrakh ash hadhen om veshtar, onn om serra vesh'aran. Ash ul khe orrakh kha Zhorr. <span class="hm-note">[…]</span>
 
 ---
 
-*Orbis circuli iam noster non est. Cuius sit, nescio. Ab imo edit. Quicumque hoc inveneris: orrakh hostis tuus non est. Redde ei primum verbum suum.*
+*Rhun-maen ash dorrai. Ath serra? Dor ash nethen. Ra nedh zhorren. Athar ghethar khelen: orrakh ash vekra thurvar. Azh-dau serim serra vesh'aran.*
 
 </section>
 

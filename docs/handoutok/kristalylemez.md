@@ -6,7 +6,7 @@
 
 <div class="hm-view" markdown>
 
-<div class="hm-view__bar" role="radiogroup" aria-label="Az irat nyelve" data-search-exclude><input type="radio" name="hm-view" id="hm-view-orig"><label for="hm-view-orig">Eredeti</label><input type="radio" name="hm-view" id="hm-view-hu" checked><label for="hm-view-hu">Magyar</label></div>
+<div class="hm-view__bar" role="radiogroup" aria-label="Az irat nyelve" data-search-exclude><input type="radio" name="hm-view" id="hm-view-orig"><label for="hm-view-orig">Eredeti</label><input type="radio" name="hm-view" id="hm-view-hu" checked><label for="hm-view-hu">Közös</label></div>
 
 <div class="hm-view__hu" markdown>
 
@@ -62,39 +62,39 @@
 
 </div>
 
-<section class="hm-view__orig hm-view__orig--la" lang="la" data-search-exclude markdown>
+<section class="hm-view__orig hm-view__orig--net" lang="art-x-netheri" translate="no" data-search-exclude markdown>
 
-**De echo audienda**
+**Azh-lir liren**
 
-*Haec non est ars revocandi. Qui revocationem quaerit, hanc laminam deponat et longius eat.* <span class="hm-note">[…]</span>
+*Ash azh-hadhen nethar. Athar azh-hadhen orthen, khir thalen, kha hadhen.* <span class="hm-note">[…]</span>
 
-*Anima abit. Quod post eam in corpore et in rebus eius manet, non anima est, sed vestigium eius: vox, verba, modus quo ridebat, quo irascebatur. Hoc echo vocamus. Echo non videt, non discit, nihil novi dicere potest. Id tantum dicit quod olim iam dixit, et ita ut tum dixit.*
-
----
-
-**Quae requiruntur**
-
-*Corpus, aut pars eius, integrum. Quo minus tempus id penetravit, eo purior echo.*
-
-*Vivus aliquis, qui mortuum amavit, et cuius voci echo respondet.* <span class="hm-note">[…]</span> *Echo non ritui respondet, sed voci vocantis.*
-
-*Circulus in aversa lamina. Vis in circulum. Parva vi echo susurrat, magna loquitur.* <span class="hm-note">[…]</span>
+*Vael hadhen. Athar il thol maren, ash vael, onn vael-skarn: lir, nethai, sor ser ghirren, sor ser drauren. Ser azh-lir. Azh-lir ash khelen, ash nethen, ash ehr neth aranen. Onn neth aranen, athar vesh aranen, kha sor vesh aranen.*
 
 ---
 
-**Monita**
+**Athar rakhen**
 
-*1. Echo per paucas minutas durat. Deinde silet, nec iterum excitari potest.*
+*Thol, oth thol-nih, ash ushk. Sha nih aur mir ser hadhen, azh-lir vaurra.*
 
-*2. Si nimia vis in circulum datur, echo fortius sonat, sed corpus eam non fert. Quod ex corpore restat, in pulverem cadit, et cum eo echo.*
+*Ash-diemar, athar diemar sholen, kha serra lirim azh-lir azh-aranen.* <span class="hm-note">[…]</span> *Azh-lir retharim ash azh-aranen, onn lirim.*
 
-*3. <u>Qui echo audit, ne credat mortuum rediisse. Echo id dicit quod vocans audire vult, quia vocans id rogat cuius responsum iam novit.</u>*
-
-*4. Nemini plus promittas quam quod in hac lamina scriptum est.*
+*Rhun om khir-thorn. Thrakh il rhun. Nih thrakh: azh-lir shiren. Vaur thrakh: azh-lir aranen.* <span class="hm-note">[…]</span>
 
 ---
 
-*Probavi. Mater mea cantum suum veterem canebat, in tertia stropha haesit, ut semper. Deinde nihil. Iterum non faciam.*
+**Khel**
+
+*1. Azh-lir nih aur maren. Zha ash-lir, kha ash azh.*
+
+*2. Sha vaurra thrakh il rhun, azh-lir vaurra, thol ash rakhen. Thol ushk, kha azh-lir ushk.*
+
+*3. <u>Athar azh-lir liren, ash veshen: diemar ash azh-hadhen. Azh-lir aranen athar vek velthen, zha vek athen athar vek nethen.</u>*
+
+*4. Ash vesh ash-athim vaurra sor khir aranen.*
+
+---
+
+*Dor vorren. Emmar lirthar aranen, il ithr ulen, sor ol. Zha ashonn. Dor ash vorren azh.*
 
 </section>
 
