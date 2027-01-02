@@ -11,10 +11,11 @@
     { pos: [435, 537], name: "Phandalin", date: "kb. másfél hónapja", text: "A csapat nagy része itt, a Kardparton csatlakozott a karavánhoz. Fenni, Niemeth, Harold és Barat ekkor már majdnem egy éve úton volt. Az odáig vezető út a térképen csak jelzés.", kind: "start" },
     { pos: [497, 1506], name: "Sivatagi karavántábor", date: "Mirtul 10.", text: "A phaerimm támadása a táborra.", link: "../kampanynaplo/#1-session", kind: "done" },
     { pos: [496, 1514], name: "Agávéfarm", date: "Mirtul 10., napközben", text: "Megálló a Black Road mentén.", link: "../kampanynaplo/#2-session", kind: "done" },
-    { pos: [495, 1522], name: "Vuerthyl Oasis", date: "Mirtul 10–11.", text: "Zhentarim oázis a Black Roadon. Este érkezés, másnap dél körül indulás.", link: "../kampanynaplo/#2-session", kind: "done" },
+    { pos: [495, 1522], name: "Vuerthyl Oasis", date: "Mirtul 10–11. és 14.", text: "Zhentarim oázis a Black Roadon. Mirtul 14-én Rashidért tértetek vissza, és itt hangzott el Purmezoth jóslata.", link: "../kampanynaplo/#2-session", kind: "done" },
     { pos: [493, 1544], name: "Lakatlan barlang", date: "Mirtul 11–12., éjszaka", text: "Az időugrás utáni éjszakai tábor; a kazetta rúnákat vetít a falra.", link: "../kampanynaplo/#3-session", kind: "done" },
-    { pos: [492, 1553], name: "Az illúzió-szikla alatti romok", date: "Mirtul 12–13.", text: "Egy hatalmas illúzió-szikla mögött mélyre vezető létra.", link: "../kampanynaplo/#6-session", kind: "here" },
-    { pos: [484, 1639], name: "Bhaerlith", date: "a következő cél", text: "A karaván következő úti célja a Black Roadon.", kind: "next" },
+    { pos: [492, 1553], name: "Az illúzió-szikla alatti romok", date: "Mirtul 12–13.", text: "Egy hatalmas illúzió-szikla mögött mélyre vezető létra.", link: "../kampanynaplo/#6-session", kind: "done" },
+    { pos: [502, 1549], name: "A Qahtan törzs tábora", date: "Mirtul 13–14.", text: "A bedinek befogadtak benneteket. Harold, Barat és a kazetta itt maradt.", link: "../kampanynaplo/#7-session", kind: "done" },
+    { pos: [484, 1639], name: "Bhaerlith", date: "Mirtul 17. körül", text: "A Medve Oázisa. Három nap erőltetett menet után értetek ide.", link: "../kampanynaplo/#7-session", kind: "here" },
     { pos: [445, 1807], name: "Oasis of Vipers", date: "a Black Roadon", text: "Oázis a Black Road keleti szakaszán.", kind: "later" },
     { pos: [415, 2227], name: "Zhentil Keep", date: "végcél", text: "Ide kell eljuttatni a fekete adamantiumkazettát.", kind: "goal" }
   ];
@@ -32,10 +33,11 @@
 
   // az odavezető út csak jelzés
   L.polyline([ll(STOPS[0].pos), ll(STOPS[1].pos)], { color: ink, weight: 2, dashArray: "2 8", opacity: 0.6 }).addTo(map);
-  var done = STOPS.slice(1, 6).map(function (s) { return ll(s.pos); });
+  // a megtett út: a törzs táborából vissza Vuerthylbe, onnan Bhaerlithbe
+  var done = [1, 2, 3, 4, 5, 6, 3, 7].map(function (i) { return ll(STOPS[i].pos); });
   L.polyline(done, { color: ink, weight: 6, opacity: 0.5 }).addTo(map);
   L.polyline(done, { color: gold, weight: 3, opacity: 1 }).addTo(map);
-  L.polyline([ll(STOPS[5].pos), ll(STOPS[6].pos)], { color: ink, weight: 2.5, dashArray: "6 8", opacity: 0.85 }).addTo(map);
+  L.polyline(STOPS.slice(7).map(function (s) { return ll(s.pos); }), { color: ink, weight: 2.5, dashArray: "6 8", opacity: 0.85 }).addTo(map);
 
   STOPS.forEach(function (s) {
     var icon = L.divIcon({ className: "hm-marker hm-marker--" + s.kind, iconSize: [16, 16], iconAnchor: [8, 8] });

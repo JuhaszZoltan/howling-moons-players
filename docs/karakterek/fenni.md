@@ -17,7 +17,7 @@
 | **Hit** | Nature |
 | **Alkat** | Nő, 30 éves, Small, 81 cm, 16 kg |
 | **Külső** | Bőr: világos · Szem: barna · Haj: barna, rövid |
-| **XP** | 64 415 |
+| **XP** | 74 265 |
 
 
 [Fenni előtörténete →](fenni-elotortenet.md){ .md-button .hm-backstory-btn } [Fenni naplója →](../handoutok/fenni-naploja.md){ .md-button .hm-backstory-btn }
@@ -103,7 +103,7 @@
 - **Armor:** Light Armor, Medium Armor, Shields
 - **Weapons:** Martial Weapons, Simple Weapons
 - **Tools:** Navigator's Tools
-- **Languages:** Common, Druidic, Dwarvish, Goblin, Orc
+- **Languages:** Common, Druidic, Dwarvish, Goblin, Orc; a Primordialt is érti (házi szabály: a Druidic a Primordial egyik dialektusa)
 
 **Támadások**
 

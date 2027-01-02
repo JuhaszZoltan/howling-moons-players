@@ -17,7 +17,7 @@
 | **Hit** | Gond |
 | **Alkat** | Nő, Medium (kor, magasság, súly: nincs megadva) |
 | **Külső** | nincs megadva |
-| **XP** | 64 415 |
+| **XP** | 74 265 |
 
 
 [Kara előtörténete →](kara-elotortenet.md){ .md-button .hm-backstory-btn }

@@ -147,6 +147,9 @@ def _bestiary(d):
     if not cards:
         return
     for s in cards:
+        for th in s.select("thead"):  # értéktábla: az üres fejléc nem kell
+            if not th.get_text(strip=True):
+                th.decompose()
         for p in s.find_all("p", recursive=False):
             st = p.find("strong")
             if st and re.match(r"Ahol|\d+\. session", st.text):
@@ -159,6 +162,9 @@ def _bestiary(d):
         cap = fig.find("figcaption") if fig else None
         if fig and fig.img:
             head.append(fig.img.extract())
+        else:  # kép nélküli lény: a csukott kártyán kérdőjel, kinyitva a szöveg a teljes szélességet kapja
+            s["class"] = s["class"] + ["is-plain"]
+            head.append(d.new_tag("span", attrs={"class": "hx-beast__q", "aria-hidden": "true"}))
         head.append(h)
         if lead:
             head.append(lead)

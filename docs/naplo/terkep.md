@@ -5,7 +5,7 @@ hide:
 
 # Térkép <span class="hm-h1-sub">az eddig megtett út</span>
 
-Az út eddigi állomásai Anauroch sivatagán át. Az arany vonal a megtett út, a szaggatott a következő cél felé vezet. Kattints egy pontra a részletekért; görgetéssel nagyíthatsz, húzással mozgathatod a térképet. Vuerthyl, Bhaerlith és az Oasis of Vipers a térkép három név nélküli oázisjelölőjén van; a kisebb állomások (tábor, farm, barlang, romok) helye vázlatos.
+Az út eddigi állomásai Anauroch sivatagán át. Az arany vonal a megtett út, a szaggatott a hátralévő út Zhentil Keepig. Kattints egy pontra a részletekért; görgetéssel nagyíthatsz, húzással mozgathatod a térképet. Vuerthyl, Bhaerlith és az Oasis of Vipers a térkép három név nélküli oázisjelölőjén van; a kisebb állomások (táborok, farm, barlang, romok) helye vázlatos.
 
 A térkép Faerûn 1372 DR-es állapotát mutatja, ezért néhány név a kampány idején (1501 DR) már elavult: az Empire of Shadow és Shade városa például azóta elbukott.
 

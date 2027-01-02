@@ -85,14 +85,18 @@
   window.addEventListener("hashchange", openTarget);
 })();
 
-/* Vízszintesen görgethető táblázat billentyűzettel is elérhető. */
+/* Vízszintesen görgethető táblázat billentyűzettel is elérhető. A csukott blokkban lévő csak kinyitáskor mérhető. */
 window.addEventListener("load", function () {
+  function measure(w) {
+    var wide = w.clientWidth > 0 && w.scrollWidth > w.clientWidth + 1;
+    w.classList.toggle("hm-scrolls", wide);
+    if (wide) w.tabIndex = 0; else w.removeAttribute("tabindex");
+  }
   document.querySelectorAll(".md-typeset__scrollwrap").forEach(function (w) {
-    if (w.scrollWidth > w.clientWidth + 1) {
-      w.tabIndex = 0;
-      w.classList.add("hm-scrolls");
-      w.addEventListener("scroll", function () { w.classList.toggle("is-end", w.scrollLeft + w.clientWidth >= w.scrollWidth - 2); });
-    }
+    w.addEventListener("scroll", function () { w.classList.toggle("is-end", w.scrollLeft + w.clientWidth >= w.scrollWidth - 2); });
+    var d = w.closest("details");
+    if (d) d.addEventListener("toggle", function () { measure(w); });
+    if (!d || d.open) measure(w);
   });
 });
 

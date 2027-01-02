@@ -63,7 +63,7 @@
 - [Phaerimm](https://forgottenrealms.fandom.com/wiki/Phaerimm) – a sivatagban rátok támadó mágiaevő lény. A wiki szerint ők tették sivataggá Anaurochot.
 - [Mind flayer](https://forgottenrealms.fandom.com/wiki/Mind_flayer) (illithid) – a vuerthyli tömlöc foglya. Arról, amiből „kiszakadt”: [Elder brain](https://forgottenrealms.fandom.com/wiki/Elder_brain) (a mind flayer-közösségek közös elméje). Hajójuk: [Nautiloid](https://forgottenrealms.fandom.com/wiki/Nautiloid).
 - [Githyanki](https://forgottenrealms.fandom.com/wiki/Githyanki) – a mind flayerek ősi nemezisei. Fenni az ő kalózaik harcmodorát ismerte fel az illúzió-szikla alatti romok bedin thralljain.
-- [Bedine](https://forgottenrealms.fandom.com/wiki/Bedine) – Anauroch sivatagi népe.
+- [Bedine](https://forgottenrealms.fandom.com/wiki/Bedine) – Anauroch sivatagi népe; bővebben: [A bedinek](bedinek.md).
 - [Shade](https://forgottenrealms.fandom.com/wiki/Shade) – árnyékkal egyesült ember; az agávéfarmon vámot kérő fiú félig shade-nek tűnt. Kapcsolódó nép: [Shadovar](https://forgottenrealms.fandom.com/wiki/Shadovar).
 - [Demilich](https://forgottenrealms.fandom.com/wiki/Demilich) – Larry állítólag ilyen (vagy nem).
 - [Shadow demon](https://forgottenrealms.fandom.com/wiki/Shadow_demon) – a fáklyák árnyékaiból előbukkanó démonok az illúzió-szikla alatti romokban.

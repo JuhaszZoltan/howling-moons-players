@@ -49,7 +49,7 @@ hide:
 
 - [Fennivel](../karakterek/fenni.md) és [Niemethtel](npc-jegyzet.md#niemeth) hónapok óta úton van.
 - Az 1. sessionben a csapattal együtt harcolt a [phaerimm](bestiarium.md#phaerimm) ellen.
-- A romok idején fent vigyázott a kazettára és a karaván felszerelésére, és nála vártak a kimentett foglyok is. Most a csapattal és a kiszabadított bedinekkel a Qahtan törzs táborába tart.
+- A romok idején fent vigyázott a kazettára és a karaván felszerelésére, és nála vártak a kimentett foglyok is. A 7. sessionben a Qahtan törzs táborában maradt: ő vigyáz a kazettára, [Tanzimék](npc-jegyzet.md#tanzim) pedig őrá, amíg távol vagytok.
 
 </div>
 
@@ -72,7 +72,10 @@ hide:
 - A [mágiaszívó piócák](bestiarium.md#spell-leech) láttán látványosan kiborult, de nem beszélt róla, és hogy miért, azt nem tudjátok.
 - Mirtul 12-én reggel egyedül ment félre, és elrabolták.
 - A 6. sessionben a műhelyben, az [illithid](bestiarium.md#mind-flayer) foglyaként találtatok rá. A [bábok](bestiarium.md#bedin-thrallok-a-babok) vezére a lárvamedencébe rúgta, de túlélte. Amikor eloldoztátok, félig önkívületben ringatózott, és ezt ismételgette: „Nem. Nem. Nem. Nem akarom!”
-- Átalakulóban van: a vizsgálatotok szerint legfeljebb tíz napja van, addig kell segítséget találni.
+- Átalakulóban van: a vizsgálatotok szerint a 6. session végén legfeljebb tíz napja maradt.
+- A 7. sessionben a [kút szelleme](npc-jegyzet.md#a-kut-szelleme) enyhített az állapotán: kijött az önkívületből, és mély álomba merült. [Purmezoth](npc-jegyzet.md#purmezoth) jóslata szerint, ha három napon belül Bhaerlithbe viszitek, ott megfordul a sorsa.
+- Bhaerlithben [Annabel](npc-jegyzet.md#annabel) elé lépett, és az [oázis őrzőjének](bestiarium.md#bhaerlith-orzoje) első csapásába belehalt. [Kara](../karakterek/kara.md) imájára Gond nem felelt. Annabel széruma hozta vissza: a sebei összeforrtak, és gyermeki mosollyal tért magához.
+- A saját nevére nem ismer rá: „Az én nevem Gilwess.” Annabel szerint az emlékezetvesztés pár órán belül elmúlik.
 
 </div>
 
@@ -91,6 +94,7 @@ hide:
 
 - Az 1. session előtt pár nappal „elment vadászni vagy felderíteni”, és sokáig nem került elő.
 - A 6. session végén ott volt a felszínen, [Haroldnál](npc-jegyzet.md#harold). [Eligor](../karakterek/eligor.md) látta, de nem állt meg kérdezősködni.
+- A 7. session éjszakáján a táborban éberen figyelte az alvó [Niemethet](npc-jegyzet.md#niemeth). [Fenni](../karakterek/fenni.md) Bundáson keresztül kérdezte ki: „Nagy macska mondja, északon árnyék, annak a szagát követte, nem találta a forrást, de még most is érzi.” Amikor Vuerthylbe indultatok, a táborban maradt.
 
 </div>
 
@@ -141,6 +145,9 @@ hide:
 
 **Vuerthyl.** Zhent felderítő. Hallottátok, ahogy [phaerimm](bestiarium.md#phaerimm)-támadásokról és komoly emberveszteségekről számol be az ott állomásozó katonáknak. Beszéltetek is vele: csapatot gyűjt egy tárgy visszaszerzésére.
 
+- A 7. sessionben Bhaerlithben futottatok össze vele újra. Ő figyelmeztetett benneteket az [oázis őrzőjére](bestiarium.md#bhaerlith-orzoje), és a csapás, amely [Niemethet](npc-jegyzet.md#niemeth) megölte, neki szólt.
+- Az egyik katonája emlékeztette, hogy nem maradhat adós, és hogy a szérumot amúgy is ki kell próbálni. Annabel Niemethen használta, aztán az elesett katonáján is, és mindketten feltámadtak.
+
 </div>
 
 ---
@@ -159,6 +166,7 @@ hide:
 - A 6. sessionben előkerült, és kiderült, hogy mégis van haszna: tökéletesen olvas és beszél ó-netheriül. Lefordította a [gólem](bestiarium.md#stone-golem) kézikönyvét és a kutatóterem „feltámasztó” jegyzetét.
 - A romok [lángoló koponyái](bestiarium.md#flameskull) végül felismerték, és régi ismerősként beszélgettek vele.
 - Most veletek tart, [Nero](../karakterek/nero.md) táskájában.
+- A 7. sessionben végig a táskában maradt.
 
 </div>
 
@@ -183,7 +191,7 @@ hide:
 
 ### „A Fogoly”
 
-<p class="hm-npc-status hm-npc-status--el">él</p>
+<p class="hm-npc-status hm-npc-status--ismeretlen">ismeretlen</p>
 
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/vuerthyl-illithid.webp" alt="A Fogoly" loading="lazy"></figure>
 
@@ -192,6 +200,7 @@ hide:
 
 - Az éjszaka közepén mindenkit mély álomba küldött Nerón kívül, és Nerót telepatikusan megszólította. [Eligort](../karakterek/eligor.md) az elf származása megvédte az altatástól; észrevette, hogy valami nincs rendben, és megszakította a beszélgetést. [Nero](../karakterek/nero.md) nem osztott meg vele részleteket.
 - Az illithid azt mondta Nerónak, hogy „a Hatalmasnak lelke van és szabad akarata”, és amikor eljön az idő, ezt tartsa szem előtt. Azt is, hogy ő már nem része a hive mindnak, amely közel kétezer éve küldte Torilra, hogy előkészítsen valamit; ő inkább figyelmeztetni akarja Nerót.
+- A 7. sessionben lementetek hozzá a tömlöcbe, de már csak a hűlt helyét találtátok.
 
 *Out of character: a beszélgetést mindannyian hallottátok, de a karakterek közül csak Nero tudja, mi hangzott el. A 6. sessionben a romok illithidje Nero fejében „ketrecbe zárt árulónak” nevezte, és megerősítette: a Hatalmasnak lelke van, „és barátai is”. Ezt is csak Nero hallotta.*
 
@@ -210,20 +219,8 @@ hide:
 
 **Vuerthyl, a varázslók háza.** Ősöreg férfi ember, súlyos bronzmedált visel a nyakában. [Nero](../karakterek/nero.md) és [Kaya](../karakterek/kaya.md) az enklávé varázslóinak szállása előcsarnokában találkozott vele. Nem engedte őket kutakodni, de az épület bizonyos jellegzetességei miatt Nero azt kezdte sejteni, hogy mostanában valami nincs rendjén a Zhentarimmal.
 
-</div>
-
----
-
-<div class="hm-npc" markdown>
-
-### A ketrecbe zárt bedin
-
-<p class="hm-npc-status hm-npc-status--ismeretlen">ismeretlen</p>
-
-<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/caged-bedine.webp" alt="A ketrecbe zárt bedin" loading="lazy"></figure>
-
-
-**Vuerthyl, a keleti kapu.** Egy ketrecbe zárt bedin; állítólag kémkedett, ezért zárták be. Megitattátok, de nem ártottátok bele magatokat az ügybe. A 6. session végén [Hassannal](npc-jegyzet.md#hassan-al-murr) is szóba került.
+- A 7. sessionben ő volt az ügyeletes a kapunál, és száz aranyért engedte el [Rashidot](npc-jegyzet.md#rashid). Neki ez „ingyen pénz” volt.
+- Kiderült, hogy ő Vuerthyl nagy hatalmú jósa. Foresighttal nézte meg [Niemeth](npc-jegyzet.md#niemeth) jövőjét, és láthatóan megkönnyebbült: „Három napon belül vigyétek Bhaerlithbe, és ott megfordul a sorsa.” Többet nem mondott. Egy [imp](bestiarium.md#imp) szolgálja.
 
 </div>
 
@@ -317,6 +314,7 @@ hide:
 
 - Ő volt az idős férfi, akit a fenevad barlangjából kimentettetek.
 - A 6. session végén ő tolmácsolt: a törzs rendkívül hálás, hogy élve hoztátok ki a sejket, és meghívott benneteket a táborukba. Van egy csillagokban jártas bölcsük és vannak gyógyítóik, talán [Niemethen](npc-jegyzet.md#niemeth) is segíthetnek, hiszen tudja, hogy a Csápos a csillagok közül jött.
+- A 7. sessionben elmesélte a smaragdszemű varázsló történetét, végig tolmácsolt nektek, és az ő javaslatára fogadott be benneteket a törzs. Ő kért meg arra is, hogy állítsátok meg [Tanzimot](npc-jegyzet.md#tanzim).
 
 </div>
 
@@ -333,6 +331,82 @@ hide:
 
 **A törzs sejkje.** Ő volt a [bábok](bestiarium.md#bedin-thrallok-a-babok) vezére a műhelyben, aki [Niemethet](npc-jegyzet.md#niemeth) a lárvamedencébe rúgta. Amikor az [illithid](bestiarium.md#mind-flayer) gömbje szétzúzódott, felszabadult: a tekintete már nem izzott, csak zavart volt. [Kaya](../karakterek/kaya.md) félrelökte, és nem állt az útjába. [Eligor](../karakterek/eligor.md) szavak nélkül is megértette vele, hogy nem vagytok ellenségek, és tudja, hogy nem a saját akaratából harcolt. Commonul nem beszél.
 
+- A 7. sessionben a vérdíj helyett a befogadást ajánlotta fel: egy ezüstkehelyből ittatok a borból, amelybe a véretek is belekerült, és azóta a törzshöz tartoztok.
+
+*Out of character: [Nero](../karakterek/nero.md) vérétől a bor elfeketedett. Ezt csak Nero és Whalide látta.*
+
+</div>
+
+---
+
+<div class="hm-npc" markdown>
+
+### Tanzim
+
+<p class="hm-npc-status hm-npc-status--el">él</p>
+
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/tanzim.webp" alt="Tanzim" loading="lazy"></figure>
+
+
+**A törzs harcosa.** Ő jött elétek tevéken, és ő kísért be benneteket a táborba.
+
+- A halottak lemosásakor az anyja felismerte, hogy a fiát, Tanzim testvérét [Fenni](../karakterek/fenni.md) fegyvere ölte meg. Tanzim kikiáltotta a vérdíjat, és a befogadás után elvonult.
+- Amikor megtudta, hogy az emberét, [Rashidot](npc-jegyzet.md#rashid) Vuerthylben tartják fogva, egy tucat harcossal elindult érte. Éppen csak sikerült elé vágnotok; [Eligor](../karakterek/eligor.md) beszélte le a támadásról, varázslattal, mert Tanzim nem beszél commonul.
+- Kölcsönadta nektek a tevéit, és vigyáz [Haroldra](npc-jegyzet.md#harold).
+
+</div>
+
+---
+
+<div class="hm-npc" markdown>
+
+### Tahnon
+
+<p class="hm-npc-status hm-npc-status--el">él</p>
+
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/tahnon.webp" alt="Tahnon" loading="lazy"></figure>
+
+
+**A törzs csillagismerője.** Commonul is beszél. A kútnál egy ősrégi igét mondott el, amelyre megjelent a [kút szelleme](npc-jegyzet.md#a-kut-szelleme), de hogy a szellem mit mond, azt ő sem értette.
+
+- Tőle tudjátok, hogy a barlang falán felvillanó rúna a bedinek egyik csillagképe, a Nyelő.
+- A nyakában egy mechanikusnak tűnő szerkezet lóg. [Kara](../karakterek/kara.md) kérdezett volna róla, de [Hassan](npc-jegyzet.md#hassan-al-murr) közbevágott.
+
+</div>
+
+---
+
+<div class="hm-npc" markdown>
+
+### A kút szelleme
+
+<p class="hm-npc-status hm-npc-status--ismeretlen">ismeretlen</p>
+
+
+**A tábor kútjának szelleme.** Hatalmas, áttetsző, zölden izzó, sakálfejű alak. Primordial nyelven beszél, ezért egyedül [Fenni](../karakterek/fenni.md) értette. Amikor Fenni gondolatban megszólította, egy félszerzet nő alakját vette fel.
+
+- Elmondta Fenninek, merre van a Medve Oázisa, és hogy az ottani szellem nagyon erős, de a zhentek ismerik a nevét, és engedelmeskedik nekik.
+- [Niemeth](npc-jegyzet.md#niemeth) állapotán enyhített, friss vizet fakasztott a kútból, aztán eltűnt.
+
+</div>
+
+---
+
+<div class="hm-npc" markdown>
+
+### Rashid
+
+<p class="hm-npc-status hm-npc-status--el">él</p>
+
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/rashid-freed.webp" alt="Rashid" loading="lazy"></figure>
+
+
+**A ketrecbe zárt bedin.** [Tanzim](npc-jegyzet.md#tanzim) embere. A 3. sessionben a vuerthyli keleti kapunál láttátok egy ketrecben; állítólag kémkedett. Megitattátok, de akkor nem ártottátok bele magatokat az ügybe.
+
+- A 7. sessionben száz aranyért kiváltottátok. Beszél commonul.
+- Ragaszkodott hozzá, hogy [Eligor](../karakterek/eligor.md) „tulajdonaként” bejusson a helyőrségre, és körülnézzen. Hogy miért, azt nem árulta el.
+- Hálából a szabadságáért ő vezetett el benneteket három nap alatt Bhaerlithbe. A démon elleni harcban a háttérben maradt.
+
 </div>
 
 ---
@@ -346,7 +420,7 @@ hide:
 <figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/rescued-prisoners.webp" alt="A kiszabadított bedinek" loading="lazy"></figure>
 
 
-**Hat bedin a romok alól.** Négyen a fenevad barlangjából (egy társukat az [umber hulk](bestiarium.md#umber-hulk) megölte), ketten a műhelyből, akiket az [illithid](bestiarium.md#mind-flayer) bábként harcoltatott. Commonul nem beszélnek. [Hassannal](npc-jegyzet.md#hassan-al-murr) és [Whalide](npc-jegyzet.md#whalide)-dal együtt hazatérnek a törzs táborába, és ti velük tartotok.
+**Hat bedin a romok alól.** Négyen a fenevad barlangjából (egy társukat az [umber hulk](bestiarium.md#umber-hulk) megölte), ketten a műhelyből, akiket az [illithid](bestiarium.md#mind-flayer) bábként harcoltatott. Commonul nem beszélnek. A 7. sessionben [Hassannal](npc-jegyzet.md#hassan-al-murr) és [Whalide](npc-jegyzet.md#whalide)-dal együtt hazatértek a törzs táborába.
 
 </div>
 

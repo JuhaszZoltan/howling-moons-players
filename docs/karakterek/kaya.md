@@ -16,7 +16,7 @@
 | **Hit** | – |
 | **Alkat** | Nő, 30 éves, Medium (alacsony, a Medium alsó határán; magasság, súly: nincs megadva) |
 | **Külső** | nincs megadva |
-| **XP** | 64 415 |
+| **XP** | 74 265 |
 
 
 [Kaya előtörténete →](kaya-elotortenet.md){ .md-button .hm-backstory-btn }

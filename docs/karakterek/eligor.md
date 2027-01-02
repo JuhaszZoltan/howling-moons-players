@@ -16,7 +16,7 @@
 | **Hit** | Tymora |
 | **Alkat** | Férfi, 30 éves, Medium, 176 cm, 70 kg |
 | **Külső** | Bőr: halványbarna · Szem: zöldesbarna · Haj: ősz |
-| **XP** | 64 415 |
+| **XP** | 74 265 |
 
 
 [Eligor előtörténete →](eligor-elotortenet.md){ .md-button .hm-backstory-btn }

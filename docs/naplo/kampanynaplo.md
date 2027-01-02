@@ -17,8 +17,8 @@ hide:
 ## A csapat állása {#a-csapat-allasa}
 
 <div class="hm-xp-status">
-<div class="hm-xp-top"><span class="hm-xp-lvl">10. szint</span><span class="hm-xp-total">64 415<small>XP</small></span><span class="hm-xp-note">közös: mindenkinek ugyanannyi, akkor is, ha nem volt ott az ülésen</span></div>
-<div class="hm-xpbar"><span class="hm-xp-quest hm-xp-adv" style="width:1.98%"></span></div><div class="hm-xp-lbl"><span>10 → 11. szint</span><span>a 11. szintig még <b>20 585 XP</b></span></div>
+<div class="hm-xp-top"><span class="hm-xp-lvl">10. szint</span><span class="hm-xp-total">74 265<small>XP</small></span><span class="hm-xp-note">közös: mindenkinek ugyanannyi, akkor is, ha nem volt ott az ülésen</span></div>
+<div class="hm-xpbar"><span class="hm-xp-quest hm-xp-adv" style="width:1.98%"></span><span class="hm-xp-skill" style="width:4.76%"></span><span class="hm-xp-quest" style="width:2.38%"></span><span class="hm-xp-quest" style="width:3.81%"></span><span class="hm-xp-skill" style="width:7.62%"></span><span class="hm-xp-quest" style="width:3.81%"></span><span class="hm-xp-skill" style="width:3.81%"></span><span class="hm-xp-quest" style="width:7.62%"></span><span class="hm-xp-harc" style="width:13.10%"></span></div><div class="hm-xp-lbl"><span>10 → 11. szint</span><span>a 11. szintig még <b>10 735 XP</b></span></div>
 <div class="hm-xp-legend"><span><i class="hm-xp-harc"></i>combat</span><span><i class="hm-xp-skill"></i>skill</span><span><i class="hm-xp-quest"></i>quest</span><span><i class="hm-xp-quest hm-xp-adv"></i>megelőlegezve</span></div>
 <p class="hm-xp-pol">Szintet lépni csak biztonságos helyen lehet; ami addig összegyűlik, nem vész el.</p>
 </div>
@@ -303,7 +303,7 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 </details>
 
-<details class="hm-session" open markdown>
+<details class="hm-session" markdown>
 <summary markdown="block">
 
 ## 6. session <span class="hm-session-date">(2026. 12. 12.)</span> {#6-session}
@@ -379,6 +379,126 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 - A tervetek: a bedinekkel a táborukba mentek.
 
 <div class="hm-xp-block" id="6-session-tapasztalat"><p class="hm-xp-title">Tapasztalat <span class="hm-xp-sum">+12 662 XP</span></p><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--harc">COMBAT</span><span class="hm-xp-text">Legyőzitek a műhely urát és a harcosait</span><span class="hm-xp-n">2 500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Élve kimentitek Niemethet</span><span class="hm-xp-n">2 100</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Kiszabadítjátok a bedin harcosokat az irányítás alól, mindhárman élnek</span><span class="hm-xp-n">1 000</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Szavak nélkül megértetitek magatokat a bedinekkel</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">A felboncolt githyanki: beigazolódik Fenni gyanúja</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--harc">COMBAT</span><span class="hm-xp-text">Visszaállítjátok az Őrzőt, és lecsillapítjátok a lángoló koponyákat</span><span class="hm-xp-n">1 620</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--harc">COMBAT</span><span class="hm-xp-text">Legyőzitek az Éhséget és a fiókáit</span><span class="hm-xp-n">1 942</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Felmérítek Niemeth állapotát</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">A bedinek meghívnak a táborukba</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text"><span class="hm-xp-tag">megelőlegezve</span> Eléritek a Qahtan törzs táborát</span><span class="hm-xp-n">1 000</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text"><span class="hm-xp-tag">megelőlegezve</span> Élve visszajuttatjátok a törzshöz Hassant, a törzs öregjét, és Whalide-ot, a sejket</span><span class="hm-xp-n">500</span></div><div class="hm-xp-foot"><span>A csapat ezzel együtt</span><b>64 415 XP</b></div></div>
+
+
+</details>
+
+<details class="hm-session" open markdown>
+<summary markdown="block">
+
+## 7. session <span class="hm-session-date">(2026. 12. 19.)</span> {#7-session}
+
+<p class="hm-session-sub"><span class="hm-session-ig">Mirtul 13–17.</span><span class="hm-session-teaser">Egy kehely bor, amelyért vérrel fizettek, egy jóslat, amely három napot ad, és Niemeth, aki nem tudja, ki az a Niemeth.</span></p>
+
+<span class="hm-xp-plus">+9 850 XP</span>
+<div class="hm-xp-sbar"><div class="hm-xpbar"><span class="hm-xp-prev" style="width:1.98%"></span><span class="hm-xp-skill" style="width:4.76%"></span><span class="hm-xp-quest" style="width:2.38%"></span><span class="hm-xp-quest" style="width:3.81%"></span><span class="hm-xp-skill" style="width:7.62%"></span><span class="hm-xp-quest" style="width:3.81%"></span><span class="hm-xp-skill" style="width:3.81%"></span><span class="hm-xp-quest" style="width:7.62%"></span><span class="hm-xp-harc" style="width:13.10%"></span></div><div class="hm-xp-lbl"><span>10 → 11. szint</span><span>a 11. szintig még <b>10 735 XP</b></span></div></div>
+
+</summary>
+
+### A holtak
+
+<div class="hm-meta" markdown>
+
+**Időpont:** Mirtul 13., hajnaltól  
+**Helyszín:** az illúzió-szikla alatti netheri romok, aztán a sivatag a Qahtan törzs tábora felé  
+**Kontextus:** a romok véget értek, [Hassan](../kanon/npc-jegyzet.md#hassan-al-murr) meghívott benneteket a törzse táborába. [Niemethnek](../kanon/npc-jegyzet.md#niemeth) legfeljebb tíz napja van.
+
+</div>
+
+**A gubók.** Mielőtt elindultok, még egyszer lementek a romokba, a holttestekért. Megvizsgáljátok azokat is, akik a gubókban maradtak, de egyiküket sem tudjátok megmenteni. A halottakat felhozzátok, és magatokkal viszitek a törzshöz.
+
+**Úton.** Hassan elmeséli a smaragdszemű varázsló történetét (a mese külön lapon: [A Smaragdszemű varázsló meséje](../handoutok/smaragdszemu-varazslo.md)). [Whalide](../kanon/npc-jegyzet.md#whalide) előreküldi a legfiatalabb harcost. Nem sokkal később [Tanzim](../kanon/npc-jegyzet.md#tanzim) jön elétek egy csapattal, tevéken, és bekísér benneteket a táborba.
+
+### A tábor
+
+<div class="hm-meta" markdown>
+
+**Időpont:** Mirtul 13., nappal és este  
+**Helyszín:** a Qahtan törzs tábora
+
+</div>
+
+**A vérdíj.** A törzs elkezdi lemosni a halottait. [Tanzim](../kanon/npc-jegyzet.md#tanzim) anyja ekkor ismeri fel, hogy a másik fián a halálos sebet [Fenni](../karakterek/fenni.md) fegyvere ejtette. Tanzim kikiáltja a vérdíjat. [Whalide](../kanon/npc-jegyzet.md#whalide), [Hassan](../kanon/npc-jegyzet.md#hassan-al-murr) javaslatára, mást ajánl: a törzs befogad benneteket. Egy ezüstkehelyből mindannyian isztok a borból, amelybe a véretek is belekerült, és Hassan végig tolmácsol. Tanzim ezután elvonul, a törzs többi tagja viszont barátságosabb lesz veletek. Az ékszereiket, amelyeket a romokban találtatok, visszaadjátok nekik.
+
+*Out of character: amikor [Nero](../karakterek/nero.md) vére a borhoz ért, a bor elfeketedett. Ezt csak Nero és Whalide látta.*
+
+**A [kút szelleme](../kanon/npc-jegyzet.md#a-kut-szelleme).** Megkérdezitek, tudnak-e segíteni [Niemethen](../kanon/npc-jegyzet.md#niemeth). Hassan [Tahnonhoz](../kanon/npc-jegyzet.md#tahnon) küld benneteket, a törzs csillagismerőjéhez, aki commonul is beszél. Tahnon a kút szellemének útmutatását akarja kérni: a kúthoz vezet titeket, és elmond egy ősrégi igét. A kútból hatalmas, áttetsző, zölden izzó, sakálfejű alak emelkedik ki, közel öt méter magas, és a nyelvén számon kér valamit. A törzs leborul előtte, de felelni senki sem tud neki, maga Tahnon sem érti. Egyedül Fenni érti: „Miért idéztél már meg megint!??”
+
+*Out of character: a szellem Primordial nyelven beszélt. Nálunk a Druidic ennek az egyik dialektusa, ezért értette Fenni.*
+
+**„Kérlek, segíts!”** Fenni gondolatban szólítja meg a szellemet, az pedig őszintén meglepődik, hogy valaki érti. Barátságosabb alakot vesz fel, egy félszerzet nőét, és innentől csak Fennivel beszél. Elmondja, merre van a Medve Oázisa, azaz Bhaerlith. Az ottani szellem nagyon erős, de a zhentek ismerik a nevét, és engedelmeskedik nekik. Niemeth sorsát meg tudja könnyíteni, de megmenteni nem tudja. Van azonban a közelben egy lezuhant város nagy hatalmú varázslókkal, és egy lény, aki már nem tagja a Kollektívának: ha valaki tud valamit erről az átalakulásról, akkor ő. Ott kérjetek segítséget.
+
+**Niemeth elalszik.** A szellem keze Niemeth tarkóján át a fejébe nyúl, és „elteker” ott valamit. Niemeth arca megkönnyebbül, és mély álomba merül. A szellem azt mondja, a lárva most gyenge, és még néhány napig az is marad. Búcsúzóul friss vizet fakaszt a kútból, a törzs tapsol és ujjong, a szellem pedig eltűnik. Fenni mindent elmond nektek.
+
+**Az éjszaka.** Végre nyugodtan pihentek, és itt léptek 9., majd 10. szintre. Fenninek feltűnik, hogy [Barat](../kanon/npc-jegyzet.md#barat) teljesen éber, és az alvó Niemethet figyeli. Bundáson keresztül próbálja kikérdezni, de csak ennyit tud meg: „Nagy macska mondja, északon árnyék, annak a szagát követte, nem találta a forrást, de még most is érzi.”
+
+### A Nyelő és a hajsza
+
+<div class="hm-meta" markdown>
+
+**Időpont:** Mirtul 14., reggel  
+**Helyszín:** a tábor, aztán a sivatag Vuerthyl felé
+
+</div>
+
+**A csillagkép.** Reggel [Fenni](../karakterek/fenni.md) a csillagokról kérdezi [Tahnont](../kanon/npc-jegyzet.md#tahnon), és kiderül valami: a rúna, amely a barlang falán felvillant, a bedinek egyik csillagképe, a **Nyelő**. [Kara](../karakterek/kara.md) a Tahnon nyakában lógó, mechanikusnak tűnő szerkezetről is faggatózna, de [Hassan](../kanon/npc-jegyzet.md#hassan-al-murr) közbevág.
+
+**Hassan kérése.** Amíg aludtatok, a törzs mindent megbeszélt, azt is, amit tőletek tudtak meg. Így jutott el [Tanzimhoz](../kanon/npc-jegyzet.md#tanzim), hogy [Rashidot](../kanon/npc-jegyzet.md#rashid), az egyik emberét a vuerthyli helyőrség tartja fogva: ő az a bedin, akit ketrecben láttatok. Tanzim egy tucat harcossal elindult, hogy kiszabadítsa. Azonnal tudjátok, hogy ez gyakorlatilag öngyilkosság: egy maréknyi nomádnak nincs esélye a veterán katonák és a nagy hatalmú varázslók ellen. Hassan is sejti, ezért sürget benneteket.
+
+**A hajsza.** [Eligor](../karakterek/eligor.md) és [Kaya](../karakterek/kaya.md) a két lovon indul, Kaya ölében az alvó [Niemethtel](../kanon/npc-jegyzet.md#niemeth), Fenni Bundáson. [Nero](../karakterek/nero.md) és Kara néhány varázslattal segít nekik, aztán a jóval lassabb tevéken követi a nyomokat. Éppen csak sikerül Tanzim elé vágnotok. Tanzim nem beszél commonul, de Eligor az új varázslatával szót ért vele: lebeszéli a támadásról, és azt kéri, hadd intézze ő. Tanzim a fegyvert nem teszi le: egy közeli dűne tetejéről néz farkasszemet a kapuőrökkel. Eligor ugyanezzel a varázslattal a [csápos](../kanon/npc-jegyzet.md#a-csapos) jegyzeteit is elolvassa (külön lapon: [Az illithid jegyzetei](../handoutok/illithid-jegyzetei.md)).
+
+### Vuerthyl
+
+<div class="hm-meta" markdown>
+
+**Időpont:** Mirtul 14.  
+**Helyszín:** Vuerthyl kapuja, aztán a varázslók szállása
+
+</div>
+
+**Száz arany.** Az őrök régi ismerősként köszöntik a bárdot, és [Purmezothot](../kanon/npc-jegyzet.md#purmezoth) hívják, ő az ügyeletes. Mivel lehetne kiváltani a bedin rabot? Purmezoth rávágja: száz arannyal. Senki sem alkudozik. Amikor [Eligor](../karakterek/eligor.md) hálálkodni kezd, Purmezoth leinti: ez az ember pár napon belül kiszáradt volna, rabszolga-kereskedők errefelé nem járnak, keletről pedig a távozásotok óta senki sem érkezett. Neki ez ingyen pénz.
+
+**[Rashid](../kanon/npc-jegyzet.md#rashid).** Kiderül, hogy Rashid beszél commonul, és furcsa kérése van: hadd maradjon Eligor mellett, mint a „tulajdona”, mert így bejuthat a helyőrségre. Eligor nem akar rabszolgát, ő Rashid szabadságáért fizetett, és egy fölösleges vérontást akart elkerülni. Rashid megköszöni, de mindenképpen körül akar nézni odabent, és hogy miért, azt nem árulja el. Belementek, ő pedig előbb megnyugtatja [Tanzimékat](../kanon/npc-jegyzet.md#tanzim).
+
+**A jós.** Eligor elmondja Purmezothnak, mi történik [Niemethtel](../kanon/npc-jegyzet.md#niemeth), és hogy állítólag él itt egy nagy hatalmú jós. Purmezoth szerint az valószínűleg ő, és készséggel segít. Leemeli a nyeregből az alvó Niemethet, és a levegőben lebegtetve viszi a szobájába; Eligor, [Fenni](../karakterek/fenni.md), [Kaya](../karakterek/kaya.md) és Rashid vele tarthat. Egy [imp](../kanon/bestiarium.md#imp) szedi össze a varázslat kellékeit, és Eligor felismeri, mi készül: Foresight. Purmezoth arcán egyértelmű megkönnyebbülést láttok, de csak ennyit mond: **„Három napon belül vigyétek Bhaerlithbe, és ott megfordul a sorsa.”** Hiába mondjátok, hogy ez lehetetlen: ő látta a jövőt, oda fogtok érni. Aztán kitessékel benneteket.
+
+**Három nap.** Közben [Nero](../karakterek/nero.md) és [Kara](../karakterek/kara.md) is megérkezik. Rashid megkérdezi, hogy Bhaerlith az a hely-e, amelyet ők a Medve Oázisának hívnak, keletre, a Fekete Úton. Az. Akkor nem lehetetlen: kemény lesz, de tevékkel sikerülhet, és ennyivel tartozik a szabadságáért, elkísér benneteket.
+
+**A döntés.** [Haroldot](../kanon/npc-jegyzet.md#harold) viszont nem szívesen hagynátok magára, amíg a [csápos](../kanon/npc-jegyzet.md#a-csapos) szabadon kószál, és a kazettát akarja. Mielőtt Rashidra bíznátok magatokat, megnézitek a másik lehetőséget: a tömlöcöt, amelybe a falakon kívülről is le lehet jutni. A csapóajtót rozsdás lakat zárja, és sokkal tovább tart kinyitni, mint szeretnétek. Odalent a Fogolynak már csak a hűlt helyét találjátok. Választanotok kell, és Niemeth életét választjátok. Elkéritek Tanzimék tevéit, a lelkükre kötitek Haroldot, és nekivágtok a sivatagnak.
+
+### Bhaerlith
+
+<div class="hm-meta" markdown>
+
+**Időpont:** háromnapos erőltetett menet után, Mirtul 17. körül  
+**Helyszín:** Bhaerlith, a Medve Oázisa
+
+</div>
+
+**Az út.** Három kemény nap, többen kimerülten értek oda. [Niemeth](../kanon/npc-jegyzet.md#niemeth) útközben magához tér, beszélgettek is vele, de semmi fontos nem hangzik el.
+
+**„Ne gyertek közelebb!”** Az oázis közelében [Annabel](../kanon/npc-jegyzet.md#annabel) rohan ki az egyik házból, és rátok kiált. Későn: egy hatalmas démon már kiemelkedett a tóból, és Annabelre támad. Niemeth egyetlen árnyéklépéssel elé áll. **Az első csapás megöli.**
+
+**A harc.** A zhentekkel együtt harcoltok az [oázis őrzője](../kanon/bestiarium.md#bhaerlith-orzoje) ellen, egyikük el is esik. A második körben [Kaya](../karakterek/kaya.md) akkora csapást kap, hogy össze kellene esnie, mégsem ott áll, ahol a démon keresi. Néhány kör alatt végül legyőzitek.
+
+*Out of character: Kaya 0 HP-ra került, és ekkor nyílt meg az Afterimage Stepje.*
+
+**Gond hallgat.** [Kara](../karakterek/kara.md) az istenéhez fohászkodik, hogy hozza vissza Niemethet. Gond nem válaszol.
+
+**A szérum.** Az egyik zhent katona emlékezteti Annabelt, hogy nem maradhat adós, és „amúgy is le kell tesztelni a szérumot”. Annabel egy fecskendővel Niemeth testébe juttatja. A sebek összeforrnak, és Niemeth azonnal magához tér, az arcán felhőtlen, gyermeki mosollyal. Annabel megnyugtat benneteket, hogy az emlékezetvesztés ismert mellékhatás, pár órán belül elmúlik. De mielőbb tűnjetek el innen, mert a démont nem lehet véglegesen elpusztítani. A szérumból az elesett katonájának is ad.
+
+**„Gilwess.”** [Eligor](../karakterek/eligor.md) a nevén szólítja Niemethet, és megkérdezi, jól van-e. Ő értetlenül néz vissza rátok: **„Az kicsoda? Miért így nevezel? Az én nevem Gilwess.”**
+
+**Ahol tartotok:**
+
+- Bhaerlithben álltok, a tó partján. Az őrző legyőzve, de nem végleg, Annabel szerint mielőbb mennetek kell.
+- Niemeth él, de a saját nevére nem ismer rá, és Gilwessnek nevezi magát.
+- [Rashid](../kanon/npc-jegyzet.md#rashid) veletek van, [Larry](../kanon/npc-jegyzet.md#larry) [Nero](../karakterek/nero.md) táskájában.
+- [Harold](../kanon/npc-jegyzet.md#harold), [Barat](../kanon/npc-jegyzet.md#barat) és a kazetta a Qahtan táborban maradt, [Tanzimék](../kanon/npc-jegyzet.md#tanzim) vigyáznak rájuk.
+- A Qahtan törzs befogadott benneteket.
+- A Fogoly eltűnt a vuerthyli cellájából.
+
+<div class="hm-xp-block" id="7-session-tapasztalat"><p class="hm-xp-title">Tapasztalat <span class="hm-xp-sum">+9 850 XP</span></p><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">A vérdíj helyett a Qahtan törzs befogad benneteket</span><span class="hm-xp-n">1 000</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Fenni szót ért a kút szellemével, és Niemeth állapota enyhül</span><span class="hm-xp-n">500</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Kiderül, hogy a rúna a bedinek Nyelő csillagképe</span><span class="hm-xp-n">800</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Megelőzitek Tanzimot, és Eligor vér nélkül megállítja</span><span class="hm-xp-n">1 600</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Kiváltjátok Rashidot</span><span class="hm-xp-n">800</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--skill">SKILL</span><span class="hm-xp-text">Három nap erőltetett menetben Bhaerlithig</span><span class="hm-xp-n">800</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--quest">QUEST</span><span class="hm-xp-text">Niemethet időben elviszitek Bhaerlithbe</span><span class="hm-xp-n">1 600</span></div><div class="hm-xp-row"><span class="hm-xp-pill hm-xp-pill--harc">COMBAT</span><span class="hm-xp-text">Legyőzitek Bhaerlith őrzőjét</span><span class="hm-xp-n">2 750</span></div><div class="hm-xp-foot"><span>A csapat ezzel együtt</span><b>74 265 XP</b></div></div>
 
 
 </details>

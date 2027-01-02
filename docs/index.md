@@ -16,15 +16,15 @@ hide:
 
 <p class="hm-now__label">Hol tartunk most</p>
 
-<p class="hm-now__when">1501 DR, Mirtul 13., hajnal.</p>
+<p class="hm-now__when">1501 DR, Mirtul 17. körül.</p>
 
-<p class="hm-now__where"><span class="hm-now__sphere">Realmspace · Toril</span>Anauroch · Black Road · a netheri romok fölött, a felszínen</p>
+<p class="hm-now__where"><span class="hm-now__sphere">Realmspace · Toril</span>Anauroch · Black Road · Bhaerlith, a Medve Oázisa</p>
 
-A romok mélyén az Éhség halott, az illithid elmenekült. A felszínen vagytok Whalide sejkkel, Hassannal és további hat kiszabadított bedinnel, Barattal, Harolddal és a félig önkívületben lévő Niemethtel, akinek legfeljebb tíz napja van. Larry veletek tart. Hassan meghívott benneteket a törzse táborába, ahol egy csillagokban jártas bölcs és gyógyítók várnak, és ti elindultok velük.
+Háromnapos erőltetett menet után értetek Bhaerlithbe. Az oázis démoni őrzőjét legyőztétek, de Annabel szerint nem végleg, ezért mielőbb tovább kell mennetek. Niemeth az első csapásba belehalt, aztán Annabel széruma visszahozta, és most Gilwessnek nevezi magát. Rashid veletek van, Larry Nero táskájában. Harold, Barat és a kazetta a Qahtan törzs táborában maradt, Tanzimék vigyáznak rájuk.
 
-<div class="hm-now__xp"><span class="hm-now__lvl">10. szint · 64 415 XP</span><span class="hm-now__next">a 11. szintig még 20 585 XP</span><div class="hm-xpbar hm-xpbar--thin"><span class="hm-xp-quest hm-xp-adv" style="width:1.98%"></span></div></div>
+<div class="hm-now__xp"><span class="hm-now__lvl">10. szint · 74 265 XP</span><span class="hm-now__next">a 11. szintig még 10 735 XP</span><div class="hm-xpbar hm-xpbar--thin"><span class="hm-xp-quest hm-xp-adv" style="width:1.98%"></span><span class="hm-xp-skill" style="width:4.76%"></span><span class="hm-xp-quest" style="width:2.38%"></span><span class="hm-xp-quest" style="width:3.81%"></span><span class="hm-xp-skill" style="width:7.62%"></span><span class="hm-xp-quest" style="width:3.81%"></span><span class="hm-xp-skill" style="width:3.81%"></span><span class="hm-xp-quest" style="width:7.62%"></span><span class="hm-xp-harc" style="width:13.10%"></span></div></div>
 
-[Tovább a 6. sessionhöz →](naplo/kampanynaplo.md#6-session){ .md-button }
+[Tovább a 7. sessionhöz →](naplo/kampanynaplo.md#7-session){ .md-button }
 
 </div>
 

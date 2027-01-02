@@ -167,7 +167,7 @@ A mind flayerek, más néven illithidek, egy egykor világokat leigázó, síkok
 
 Hírhedt cselszövők és manipulátorok. A saját különös életciklusukkal is kísérleteznek: illithid ivadékot ültetnek más lényekbe, hogy természetellenes szolgákat teremtsenek. Csoportban egy hatalmas, agyszerű lény, az elder brain irányítja őket; vezető nélkül egymásnak esnek. A githyankik és a githzeraik régóta az ellenségeik. Vannak, akik varázslattal is erősítik a pszionikus képességeiket, és a többi mind flayer undorral és félelemmel néz rájuk.
 
-**Ahol találkoztatok velük:** 2. session, Vuerthyl: a tömlöc láncra vert rabja, „a Fogoly”. 6. session, a műhely: a romok „[csáposa](npc-jegyzet.md#a-csapos)” készenléti villámmal és pszichikus lökéssel fogadott az ajtóban, és a lárvákkal teli medencébe akarta juttatni az áldozatait. Varázsolt is. Amikor a gömbje szétzúzódott, és a bábjai felszabadultak, elmenekült.
+**Ahol találkoztatok velük:** 2. session, Vuerthyl: a tömlöc láncra vert rabja, „a Fogoly”; a 7. sessionben már csak a hűlt helyét találtátok. 6. session, a műhely: a romok „[csáposa](npc-jegyzet.md#a-csapos)” készenléti villámmal és pszichikus lökéssel fogadott az ajtóban, és a lárvákkal teli medencébe akarta juttatni az áldozatait. Varázsolt is. Amikor a gömbje szétzúzódott, és a bábjai felszabadultak, elmenekült.
 
 ---
 
@@ -180,3 +180,50 @@ Hírhedt cselszövők és manipulátorok. A saját különös életciklusukkal i
 A phaerimmek féltve őrzik ritka fiókáikat, de nem szülői odaadásból, hanem azért, hogy a fajtájuk ereje gyarapodjon.
 
 **Ahol találkoztatok velük:** 6. session. Amikor az [Éhség](npc-jegyzet.md#az-ehseg) levedlette a héját, a [gólem](bestiarium.md#stone-golem) termének kis világító kristályai mellől három fióka kelt ki. Hamar elpusztultak, és nagy kárt nem tettek; a harmadikkal [Eligor](../karakterek/eligor.md) gömbje végzett.
+
+---
+
+## Imp
+
+<figure class="hm-beast-fig"><img src="https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/bestiary/XMM/Imp.webp" alt="Imp" loading="lazy" referrerpolicy="no-referrer"><figcaption>Kép: <cite>Monster Manual (2025)</cite></figcaption></figure>
+
+*Apró, vörös bőrű ördög denevérszárnyakkal és hosszú, mérges fullánkban végződő farokkal.*
+
+Az impek az alsóbb síkok apró ördögei. Láthatatlanná válnak, állatok alakját veszik fel, és gyakran szegődnek varázshasználók mellé familiárisnak: kémkednek, hírt visznek, apró szolgálatokat tesznek. A hűségüknek többnyire ára van, mert egy ördög ritkán szolgál ingyen.
+
+**Ahol találkoztatok vele:** 7. session, Vuerthyl. [Purmezoth](npc-jegyzet.md#purmezoth) impje a jóslathoz szükséges kellékeket szedte össze a szobában.
+
+---
+
+## Bhaerlith őrzője
+
+*Hatalmas démon, amely a tó vizéből emelkedik ki.*
+
+Bhaerlithet, a Medve Oázisát egy szellem őrzi. A Qahtan kútjának szelleme szerint nagyon erős, de a zhentek ismerik a nevét, ezért engedelmeskedik nekik. Hogy akkor miért támadt éppen egy zhentre, azt nem tudjátok. [Annabel](npc-jegyzet.md#annabel) szerint véglegesen nem lehet elpusztítani.
+
+**Ahol találkoztatok vele:** 7. session, Bhaerlith. Annabelre támadt, de [Niemeth](npc-jegyzet.md#niemeth) elé lépett, és az első csapásba belehalt. A zhentekkel együtt győztétek le.
+
+**A harcban használt értékek** (a Molydeus alapján, *Monsters of the Multiverse*; Huge Fiend, CR 21)
+
+| | |
+| --- | --- |
+| **AC** | 19 |
+| **HP** | 108 |
+| **Speed** | 40 ft. |
+| **STR · DEX · CON** | 28 (+9) · 22 (+6) · 25 (+7) |
+| **INT · WIS · CHA** | 21 (+5) · 24 (+7) · 24 (+7) |
+| **Saving Throws** | STR +16, CON +14, WIS +14, CHA +14 |
+| **Skills** | Perception +21 |
+| **Resistances** | Cold, Fire, Lightning; Bludgeoning, Piercing, Slashing, ha a támadás nem mágikus |
+| **Immunities** | Poison; Blinded, Charmed, Deafened, Frightened, Poisoned, Stunned |
+| **Senses** | Truesight 120 ft., Passive Perception 31 |
+| **Languages** | Abyssal, telepathy 120 ft. |
+
+- **Legendary Resistance (3/Day):** egy elrontott mentődobását sikeresre cserélheti.
+- **Magic Resistance:** Advantage a varázslatok és más mágikus hatások elleni mentődobásokra.
+- **Multiattack:** egy Demonic Weapon, egy Snakebite és egy Wolf Bite.
+- **Demonic Weapon:** +16, reach 15 ft., 35 (4d12 + 9) Force. Natúr 20-nál lefejezi a célpontot; akire ez nem hat (például mert Huge vagy nagyobb), az további 27 (6d8) Force sebzést kap.
+- **Snakebite:** +16, reach 15 ft., 16 (2d6 + 9) Poison. DC 22 CON mentő, vagy a célpont HP-maximuma a sebzéssel csökken a következő Long Restig. Ha így 0-ra esik, a célpont manesszé változik, és ezt csak egy Wish fordítja vissza.
+- **Wolf Bite:** +16, reach 10 ft., 25 (3d10 + 9) Necrotic.
+- **Spellcasting (DC 22):** korlátlanul Dispel Magic, Polymorph, Telekinesis, Teleport; naponta háromszor Lightning Bolt.
+- **Legendary Actions (3):** egy Demonic Weapon vagy Snakebite; mozgás Opportunity Attack nélkül; két akcióért egy varázslat.

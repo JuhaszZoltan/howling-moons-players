@@ -470,3 +470,12 @@ summary:is(:hover, :focus-visible) > .hm-session-more { background: var(--hm-acc
   .hm .hm-npc, .hm .hx-beast { break-inside: avoid; }
   body .hs-vit { display: grid; grid-template-columns: repeat(var(--n, 6), 1fr) !important; } .hs-v.is-wide { grid-column: span 2; order: 0; }
 }
+/* telefonon a táblázat cellái szűkebbek, hogy a háromoszlopos tábla görgetés nélkül kiférjen */
+@media (max-width: 44em) { .hm .md-typeset table:not([class]) :is(th, td) { min-width: 0; padding: .6em .55em; } }
+/* bestiárium: kép nélküli lény és értéktábla */
+.hx-beast__q { display: grid; place-items: center; height: 13rem; background: radial-gradient(closest-side, color-mix(in srgb, var(--rule) 22%, var(--leaf)), var(--leaf)); font: 700 5rem/1 "Texturina", serif; color: color-mix(in srgb, var(--hm-accent) 45%, transparent); }
+.hx-beast__q::before { content: "?"; }
+details[open] > summary > .hx-beast__q { display: none; }
+.hm .md-typeset details.hx-beast.is-plain[open] { padding-left: 1.8rem; min-height: 0; }
+.hm .md-typeset .hx-beast__b table:not([class]) { background: none; } .hm .md-typeset .hx-beast__b table:not([class]) :is(th, td) { padding: .35em .8em; } .hm .md-typeset .hx-beast__b table:not([class]) td:first-child { white-space: nowrap; }
+@media (max-width: 44em) { .hx-beast__q { height: 9.5rem; } .hm .md-typeset details.hx-beast.is-plain[open] { padding-left: .7rem; } .hm .md-typeset .hx-beast__b table:not([class]) :is(th, td) { padding: .35em .5em; } .hx-face > span:last-child { overflow-wrap: normal; } .md-typeset a.hx-face { font-size: .7rem; } }
