@@ -7,6 +7,26 @@ hide:
 
 Mi változott a weboldalon és a Foundryban. A legújabb van felül.
 
+## 2027. 01. 02.
+
+**A weboldalon**
+
+- **7. session:** kint van a beszámoló, Fenni új naplóbejegyzése, az XP és a frissített Nyitott kérdések. A térkép már Bhaerlithig mutatja az utat.
+- **A bedinek:** új lap a Kánon alatt a sivatag népéről: törzsek, vendégjog, a víz, a mágia és az istenek.
+- **NPC-jegyzet és Bestiárium:** új Tanzim, Tahnon, Rashid és a kút szelleme, illetve az imp és Bhaerlith őrzője, az őrző a harcban használt értékekkel.
+- **Kampánynapló:** minden sessionnél felirat jelzi, hol nyílik ki a teljes beszámoló.
+
+**A Foundryban**
+
+- **Kara, Shoka Leaves:** ott van a barodon 10 adag shokalevél, a harci tárgyak között.
+    - **Főzés:** Long Rest alatt kattints a levélre. Egy adagból egy csésze Shoka Tea lesz, és megjelenik mellette a baron. Főzhetsz többet is.
+    - **Ivás:** kattints a teára (harcban Bonus Action). A következő három D20 Testedre Advantage-et kapsz: ability check, mentő vagy támadás, az Initiative is számít. Az effekt neve mutatja, hány dobás van még hátra.
+    - **Átadás:** húzd a teát a karakterlapodról egy társad tokenjére; nála ugyanígy működik.
+    - **Megromlik:** amit a következő Long Restig senki nem iszik meg, az eltűnik.
+    - **Függőség:** a szabálya a tea leírásában és a karakterlapodon van, ezt nem a Foundry számolja.
+
+    [![A shokatea három lépése Kara barján: főzés a levélből, a kész tea a levelek mellett, végül az Advantage és a hátralévő dobások száma](assets/news/2027-01-02/shoka-tea.webp){ .hm-news-gif loading=lazy style="width:30rem" }](assets/news/2027-01-02/shoka-tea.webp)
+
 ## 2026. 12. 31.
 
 **A weboldalon**
