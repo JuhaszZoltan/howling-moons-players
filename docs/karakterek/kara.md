@@ -184,13 +184,20 @@ A prepared és a mindig prepared spellek; a többi lent, összecsukva.
 
 **Mágikus tárgyak:** [Shield, +1](https://5e.tools/items.html#%2B1%20shield_xdmg) · [Lightbringer](https://5e.tools/items.html#lightbringer_pabtso) · [Mithral Plate Armor](https://5e.tools/items.html#mithral%20plate%20armor_xdmg) · [All-Purpose Tool, +1](https://5e.tools/items.html#%2B1%20all-purpose%20tool_tce) *(attuned)*
 
-**Bájitalok és fogyóeszközök:** [Holy Water](https://5e.tools/items.html#holy%20water_xphb)
+**Bájitalok és fogyóeszközök:** [Holy Water](https://5e.tools/items.html#holy%20water_xphb) · Shokalevél ×10
 
 **Egyéb felszerelés:** [Crossbow, Heavy](https://5e.tools/items.html#heavy%20crossbow_xphb) · [Backpack](https://5e.tools/items.html#backpack_xphb) · [Pouch](https://5e.tools/items.html#pouch_xphb) · [Brewer's Supplies](https://5e.tools/items.html#brewer%27s%20supplies_xphb) · [Rations](https://5e.tools/items.html#rations_xphb) ×7 · [Robe](https://5e.tools/items.html#robe_xphb) · [Blanket](https://5e.tools/items.html#blanket_xphb) · [Tinderbox](https://5e.tools/items.html#tinderbox_xphb) · [Tinker's Tools](https://5e.tools/items.html#tinker%27s%20tools_xphb) · [Lamp](https://5e.tools/items.html#lamp_xphb) · [Traveler's Clothes](https://5e.tools/items.html#traveler%27s%20clothes_xphb) · zhent bizonylat
 
 **[Lightbringer](https://5e.tools/items.html#lightbringer_pabtso)** (Kara fegyvere, eredetileg a Lost Mine of Phandelverből): +1 mace, sunburst alakú, tömör sárgaréz fejjel; Lathander papjának készült. Viselője parancsára fáklyányi fényt ad, és amíg világít, Undead ellen +1d6 Radiant sebzést okoz.
 
 **Zhent bizonylat:** a vuerthyli öntözőrendszer megjavításáért kapta; a szervezet értéklerakatát őrző helyőrségekben pénzre váltható.
+
+**Shokalevél** (10 adag): a vuerthyli ültetvény őreitől kapta, amiért megjavította az öntözőrendszert. A bedinek shokának, a zhentek zhokának hívják; a helyőrség kávé helyett issza a teáját.
+
+- **Elkészítés:** Long Rest alatt kell lefőzni, és a következő hajnalig meginni, utána hatástalan.
+- **Hatás:** az első három D20 Test (ability check, saving throw vagy attack roll) Advantage-dzsel megy.
+- **Függőség:** ha két egymást követő napon issza, CON mentő DC 15 ellen; a DC minden további egymást követő nappal 1-gyel nő. Kudarcnál minden tea nélkül kezdett nap +1 Exhaustion, amelyet a Long Rest sem vesz le, amíg a függőség tart.
+- **Leszokás:** minden tea nélkül kezdett nap hajnalán új CON mentő a legutóbbi DC ellen; sikernél a függőség véget ér.
 
 **Pénz:** 48 gp
 

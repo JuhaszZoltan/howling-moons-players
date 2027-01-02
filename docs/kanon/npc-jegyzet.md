@@ -72,9 +72,9 @@ hide:
 - A [mágiaszívó piócák](bestiarium.md#spell-leech) láttán látványosan kiborult, de nem beszélt róla, és hogy miért, azt nem tudjátok.
 - Mirtul 12-én reggel egyedül ment félre, és elrabolták.
 - A 6. sessionben a műhelyben, az [illithid](bestiarium.md#mind-flayer) foglyaként találtatok rá. A [bábok](bestiarium.md#bedin-thrallok-a-babok) vezére a lárvamedencébe rúgta, de túlélte. Amikor eloldoztátok, félig önkívületben ringatózott, és ezt ismételgette: „Nem. Nem. Nem. Nem akarom!”
-- Átalakulóban van: a vizsgálatotok szerint a 6. session végén legfeljebb tíz napja maradt.
+- Átalakulóban volt: a vizsgálatotok szerint a 6. session végén legfeljebb tíz napja maradt.
 - A 7. sessionben a [kút szelleme](npc-jegyzet.md#a-kut-szelleme) enyhített az állapotán: kijött az önkívületből, és mély álomba merült. [Purmezoth](npc-jegyzet.md#purmezoth) jóslata szerint, ha három napon belül Bhaerlithbe viszitek, ott megfordul a sorsa.
-- Bhaerlithben [Annabel](npc-jegyzet.md#annabel) elé lépett, és az [oázis őrzőjének](bestiarium.md#bhaerlith-orzoje) első csapásába belehalt. [Kara](../karakterek/kara.md) imájára Gond nem felelt. Annabel széruma hozta vissza: a sebei összeforrtak, és gyermeki mosollyal tért magához.
+- Bhaerlithben [Annabel](npc-jegyzet.md#annabel) elé lépett, és az [oázis őrzőjének](bestiarium.md#bhaerlith-orzoje) első csapásába belehalt. [Kara](../karakterek/kara.md) imájára Gond nem felelt. Annabel széruma hozta vissza: a sebei összeforrtak, és gyermeki mosollyal tért magához. Kara megvizsgálta: a lárvának nyoma sincs benne.
 - A saját nevére nem ismer rá: „Az én nevem Gilwess.” Annabel szerint az emlékezetvesztés pár órán belül elmúlik.
 
 </div>
@@ -147,6 +147,7 @@ hide:
 
 - A 7. sessionben Bhaerlithben futottatok össze vele újra. Ő figyelmeztetett benneteket az [oázis őrzőjére](bestiarium.md#bhaerlith-orzoje), és a csapás, amely [Niemethet](npc-jegyzet.md#niemeth) megölte, neki szólt.
 - Az egyik katonája emlékeztette, hogy nem maradhat adós, és hogy a szérumot amúgy is ki kell próbálni. Annabel Niemethen használta, aztán az elesett katonáján is, és mindketten feltámadtak.
+- Ez a szérum volt az, amit vissza akart szerezni. Azért mentek vele Bhaerlithbe, mert számítottak az őrdémon segítségére, és meg is kapták, de az egyik phaerimm valahogy ellenük fordította.
 
 </div>
 
@@ -369,6 +370,7 @@ hide:
 
 **A törzs csillagismerője.** Commonul is beszél. A kútnál egy ősrégi igét mondott el, amelyre megjelent a [kút szelleme](npc-jegyzet.md#a-kut-szelleme), de hogy a szellem mit mond, azt ő sem értette.
 
+- A jelek szerint nem először idézte meg a szellemet.
 - Tőle tudjátok, hogy a barlang falán felvillanó rúna a bedinek egyik csillagképe, a Nyelő.
 - A nyakában egy mechanikusnak tűnő szerkezet lóg. [Kara](../karakterek/kara.md) kérdezett volna róla, de [Hassan](npc-jegyzet.md#hassan-al-murr) közbevágott.
 

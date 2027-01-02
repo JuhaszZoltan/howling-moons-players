@@ -201,7 +201,7 @@ Az impek az alsóbb síkok apró ördögei. Láthatatlanná válnak, állatok al
 
 *Hatalmas démon, amely a tó vizéből emelkedik ki.*
 
-Bhaerlithet, a Medve Oázisát egy szellem őrzi. A Qahtan kútjának szelleme szerint nagyon erős, de a zhentek ismerik a nevét, ezért engedelmeskedik nekik. Hogy akkor miért támadt éppen egy zhentre, azt nem tudjátok. [Annabel](npc-jegyzet.md#annabel) szerint véglegesen nem lehet elpusztítani.
+Bhaerlithet, a Medve Oázisát egy szellem őrzi. A Qahtan kútjának szelleme szerint nagyon erős, de a zhentek ismerik a nevét, ezért engedelmeskedik nekik. [Annabel](npc-jegyzet.md#annabel) szerint segített is nekik, de az egyik [phaerimm](bestiarium.md#phaerimm) valahogy ellenük fordította. Véglegesen nem lehet elpusztítani.
 
 **Ahol találkoztatok vele:** 7. session, Bhaerlith. Annabelre támadt, de [Niemeth](npc-jegyzet.md#niemeth) elé lépett, és az első csapásba belehalt. A zhentekkel együtt győztétek le.
 

@@ -152,6 +152,8 @@ Eligort elf származása megvédi a mágikus altatástól. Feltűnik neki, hogy 
 
 **Az öntözőrendszer.** [Kara](../karakterek/kara.md) megjavítja az oázis öntözőrendszerét. A helyőrség hálás, és Kara kap egy bizonylatot egy későbbi kifizetésről, amelyet a szervezet értéklerakatát őrző helyőrségekben pénzre válthat.
 
+**A shoka.** A zhentek Vuerthylben egy különleges teacserjét is termesztenek. A bedinek shokának, „tüskének” hívják, a zhentek zhokára ferdítették. A levelének lefőzött leve pár órára felélénkíti az embert, a helyőrség gyakorlatilag kávé helyett issza, és rendkívül addiktív. Az ültetvényt strázsáló őrök jutalmul megengedik, hogy Kara vigyen a leveléből.
+
 **Egyéb:**
 
 - [Larryt](../kanon/npc-jegyzet.md#larry) egész nap nem láttátok, de nem is hiányzott különösebben.
@@ -487,12 +489,16 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 **A szérum.** Az egyik zhent katona emlékezteti Annabelt, hogy nem maradhat adós, és „amúgy is le kell tesztelni a szérumot”. Annabel egy fecskendővel Niemeth testébe juttatja. A sebek összeforrnak, és Niemeth azonnal magához tér, az arcán felhőtlen, gyermeki mosollyal. Annabel megnyugtat benneteket, hogy az emlékezetvesztés ismert mellékhatás, pár órán belül elmúlik. De mielőbb tűnjetek el innen, mert a démont nem lehet véglegesen elpusztítani. A szérumból az elesett katonájának is ad.
 
+**Amiért a zhentek itt vannak.** Annabel annyit még elmond, hogy visszaszerezték, amiért elindultak: a szérumot. Azért jöttek Bhaerlithbe, mert tudták, hogy az őrdémon majd segít nekik. Segített is, de az egyik [phaerimm](../kanon/bestiarium.md#phaerimm) valahogy ellenük fordította.
+
+**Niemeth tiszta.** Kara a feltámadása után megvizsgálja Niemethet: a lárvának nyoma sincs benne.
+
 **„Gilwess.”** [Eligor](../karakterek/eligor.md) a nevén szólítja Niemethet, és megkérdezi, jól van-e. Ő értetlenül néz vissza rátok: **„Az kicsoda? Miért így nevezel? Az én nevem Gilwess.”**
 
 **Ahol tartotok:**
 
 - Bhaerlithben álltok, a tó partján. Az őrző legyőzve, de nem végleg, Annabel szerint mielőbb mennetek kell.
-- Niemeth él, de a saját nevére nem ismer rá, és Gilwessnek nevezi magát.
+- Niemeth él, és a lárva eltűnt belőle, de a saját nevére nem ismer rá, és Gilwessnek nevezi magát.
 - [Rashid](../kanon/npc-jegyzet.md#rashid) veletek van, [Larry](../kanon/npc-jegyzet.md#larry) [Nero](../karakterek/nero.md) táskájában.
 - [Harold](../kanon/npc-jegyzet.md#harold), [Barat](../kanon/npc-jegyzet.md#barat) és a kazetta a Qahtan táborban maradt, [Tanzimék](../kanon/npc-jegyzet.md#tanzim) vigyáznak rájuk.
 - A Qahtan törzs befogadott benneteket.

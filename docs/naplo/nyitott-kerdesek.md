@@ -37,7 +37,6 @@
 - **Hova tűnt a Fogoly?** A cellájában már csak a hűlt helyét találtátok.
 - **Ki [Ailanthis](../kanon/npc-jegyzet.md#ailanthis),** és mit kísérletezett az illithiden?
 - **Mit keresett [Rashid](../kanon/npc-jegyzet.md#rashid) Vuerthylben?** A zhentek szerint kémkedett. [Hassan](../kanon/npc-jegyzet.md#hassan-al-murr) szerint egy régi gyermekmese miatt kelt útra, így fogták el. A kiváltása után is körül akart nézni odabent, de nem mondta el, miért.
-- **Milyen tárgyat akar visszaszerezni [Annabel](../kanon/npc-jegyzet.md#annabel)?**
 - **Mit látott [Purmezoth](../kanon/npc-jegyzet.md#purmezoth) a jövőben,** és miért könnyebbült meg tőle?
 
 ---
@@ -63,17 +62,16 @@
 
 ## A Qahtan törzs
 
-- **Mi a [kút szelleme](../kanon/npc-jegyzet.md#a-kut-szelleme),** és ki idézte meg korábban? Azt kérdezte: „Miért idéztél már meg megint!??”
-- **Mi az a szerkezet [Tahnon](../kanon/npc-jegyzet.md#tahnon) nyakában?** [Kara](../karakterek/kara.md) mechanikusnak látta, de nem maradt idő megkérdezni.
+- **Ki vagy mi a [kút szelleme](../kanon/npc-jegyzet.md#a-kut-szelleme)?** [Tahnon](../kanon/npc-jegyzet.md#tahnon) a jelek szerint nem először idézte meg: „Miért idéztél már meg megint!??”
+- **Mi az a szerkezet Tahnon nyakában?** [Kara](../karakterek/kara.md) mechanikusnak látta, de nem maradt idő megkérdezni.
 
 ---
 
 ## Bhaerlith
 
 - **Ki az a Gilwess?** [Niemeth](../kanon/npc-jegyzet.md#niemeth) így nevezi magát, mióta a szérum visszahozta. Csak az emlékezetvesztés beszél belőle?
-- **Mi lesz a lárvával Niemethben?** A [kút szelleme](../kanon/npc-jegyzet.md#a-kut-szelleme) szerint a lárva csak néhány napig marad gyenge.
 - **Miféle szérum az,** amely a halottat is visszahozza, és miért kell tesztelni?
-- **Miért támadt az [oázis őrzője](../kanon/bestiarium.md#bhaerlith-orzoje) egy zhentre,** ha a zhentek ismerik a nevét, és engedelmeskedik nekik?
+- **Hogyan fordította egy [phaerimm](../kanon/bestiarium.md#phaerimm) a zhentek ellen az [oázis őrzőjét](../kanon/bestiarium.md#bhaerlith-orzoje)?** A zhentek ismerik a nevét, és addig segített is nekik.
 - **Miért nem felelt Gond** [Kara](../karakterek/kara.md) imájára?
 
 ---
