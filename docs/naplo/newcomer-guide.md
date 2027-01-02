@@ -210,6 +210,8 @@ További részletek, linkekkel: [Spelljammer-szószedet](../kanon/spelljammer.md
 - **Tárgyalás.** Eligor a kampány egyik legjobb szószólója, Nero megfélemlít.
 - **Felderítés és utazás.** Fenni érzékei és tájékozódása, Kaya nyomozókészsége, Pass without Trace, Tiny Hut.
 
+<a id="hianyok"></a>
+
 ## Ami hiányzik belőle
 
 Ezek a csapat összetételéből adódó rések. Jó tudni róluk, amikor tervezünk, de nem kötelező egyiket sem betömnöd.
@@ -271,7 +273,7 @@ Ami a 3. kiadás után meg fog lepni az 5e 2024-es szabályaiban:
 
 ## Mit tud, és mit nem
 
-Az **Assassin** a rogue egyik alosztálya (*Player's Handbook* 2024). Nem feltétlenül bérgyilkos: lehet kém, fejvadász vagy felderítő is, aki ott csap le, ahol a legjobban fáj. Pont azt hozza, ami a csapatból [hiányzik](#ami-hianyzik-belole): zárakat, csapdákat, lopakodást, és nagy sebzést egyetlen célponton.
+Az **Assassin** a rogue egyik alosztálya (*Player's Handbook* 2024). Nem feltétlenül bérgyilkos: lehet kém, fejvadász vagy felderítő is, aki ott csap le, ahol a legjobban fáj. Pont azt hozza, ami a csapatból [hiányzik](#hianyok): zárakat, csapdákat, lopakodást, és nagy sebzést egyetlen célponton.
 
 - **Erős:** az első kör. Hamar kerül sorra, és aki még nem lépett, azt Advantage-dzsel támadja.
 - **Erős:** a harcon kívül. Betör, álcázza magát, hangot és kézírást utánoz.

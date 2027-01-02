@@ -382,6 +382,8 @@ hide:
 
 <p class="hm-npc-status hm-npc-status--ismeretlen">ismeretlen</p>
 
+<figure class="hm-beast-fig hm-beast-fig--own"><img src="../../assets/images/canon/well-spirit.webp" alt="A kút szelleme" loading="lazy"></figure>
+
 
 **A tábor kútjának szelleme.** Hatalmas, áttetsző, zölden izzó, sakálfejű alak. Primordial nyelven beszél, ezért egyedül [Fenni](../karakterek/fenni.md) értette. Amikor Fenni gondolatban megszólította, egy félszerzet nő alakját vette fel.
 
