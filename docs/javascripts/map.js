@@ -15,7 +15,7 @@
     { pos: [493, 1544], name: "Lakatlan barlang", date: "Mirtul 11–12., éjszaka", text: "Az időugrás utáni éjszakai tábor; a kazetta rúnákat vetít a falra.", link: "../kampanynaplo/#3-session", kind: "done" },
     { pos: [492, 1553], name: "Az illúzió-szikla alatti romok", date: "Mirtul 12–13.", text: "Egy hatalmas illúzió-szikla mögött mélyre vezető létra.", link: "../kampanynaplo/#6-session", kind: "done" },
     { pos: [502, 1549], name: "A Qahtan törzs tábora", date: "Mirtul 13–14.", text: "A bedinek befogadtak benneteket. Harold, Barat és a kazetta itt maradt.", link: "../kampanynaplo/#7-session", kind: "done" },
-    { pos: [484, 1639], name: "Bhaerlith", date: "Mirtul 19. körül", text: "A Medve Oázisa. Öt nap erőltetett menet után értetek ide.", link: "../kampanynaplo/#7-session", kind: "here" },
+    { pos: [484, 1639], name: "Bhaerlith", date: "Mirtul 19., virradat", text: "A Medve Oázisa. Öt nap erőltetett menet után értetek ide.", link: "../kampanynaplo/#7-session", kind: "here" },
     { pos: [445, 1807], name: "Oasis of Vipers", date: "a Black Roadon", text: "Oázis a Black Road keleti szakaszán.", kind: "later" },
     { pos: [415, 2227], name: "Zhentil Keep", date: "végcél", text: "Ide kell eljuttatni a fekete adamantiumkazettát.", kind: "goal" }
   ];

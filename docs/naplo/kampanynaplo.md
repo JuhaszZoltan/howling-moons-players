@@ -472,12 +472,12 @@ Mivel már este van, letáboroztok egy közeli, lakatlan barlangban.
 
 <div class="hm-meta" markdown>
 
-**Időpont:** ötnapos erőltetett menet után, Mirtul 19. körül  
+**Időpont:** Mirtul 19., virradat, ötnapos erőltetett menet után  
 **Helyszín:** Bhaerlith, a Medve Oázisa
 
 </div>
 
-**Az út.** Öt kemény nap, többen kimerülten értek oda. [Niemeth](../kanon/npc-jegyzet.md#niemeth) útközben magához tér, beszélgettek is vele, de semmi fontos nem hangzik el.
+**Az út.** Öt kemény nap, és virradatkor értek oda, többen kimerülten. [Niemeth](../kanon/npc-jegyzet.md#niemeth) útközben magához tér, beszélgettek is vele, de semmi fontos nem hangzik el.
 
 **„Ne gyertek közelebb!”** Az oázis közelében [Annabel](../kanon/npc-jegyzet.md#annabel) rohan ki az egyik házból, és rátok kiált. Későn: egy hatalmas démon már kiemelkedett a tóból, és Annabelre támad. Niemeth egyetlen árnyéklépéssel elé áll. **Az első csapás megöli.**
 
